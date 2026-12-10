@@ -19,9 +19,8 @@ SOURCE is one of:
 A trailing ":digits" is always read as the count, so write the count explicitly
 when the last item itself ends that way ("16:9,4:3":1).
 
-Text files are one item per line. Blank lines and lines starting with '#' are
-ignored; duplicate lines are merged. Inline items cannot contain commas: use a
-file for those.
+Text files are one item per line. Blank lines are ignored and duplicate lines
+are merged. Inline items cannot contain commas: use a file for those.
 
 Output (stdout, JSON), one key per source, named exactly as it was written:
     {"draws": {"colors": ["...", "...", "..."], "fonts": ["..."]}}
@@ -54,7 +53,7 @@ def read_items(path):
     except OSError as exc:
         raise PickError(f"cannot read {path}: {exc.strerror}")
     lines = (line.strip() for line in text.splitlines())
-    items = [line for line in lines if line and not line.startswith("#")]
+    items = [line for line in lines if line]
     return list(dict.fromkeys(items))  # removes duplicates, keeps order
 
 
