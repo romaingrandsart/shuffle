@@ -61,10 +61,15 @@ Output is JSON, `{"draws": {"<source>": [items]}}`. Errors start with `error:`. 
 | `colors/family/<name>` | beige, black, blue, brown, cyan, gray, green, orange, pink, purple, red, white, yellow |
 | `colors/tone/<name>` | dark, muted, pale, vivid |
 | `fonts/<category>` | Google Fonts: display, handwriting, monospace, sans-serif, serif |
+| `gradients` | named CSS gradients, `Name: #hex #hex` |
+| `art-movements`, `architecture-styles` | visual directions (Bauhaus, brick expressionism...) |
+| `techniques` | art and craft techniques (marquetry, linocut...), good for texture |
 | `words` | any English word |
 | `words/nouns/<category>` | animal, artifact-like `man-made`, `natural-object`, location, person, plant, food, substance, phenomenon, feeling, event... |
 | `words/verbs/<category>` | motion, creation, change, perception, contact, social... |
 | `words/adjectives` | descriptive and relational adjectives |
+
+For a **visual style**, draw from `art-movements`, `architecture-styles` or `techniques`. Look up what you do not know instead of falling back on a familiar style.
 
 ## User banks
 

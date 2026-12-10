@@ -39,3 +39,18 @@ Where each bank comes from and under which license. License texts are in `licens
 - **Version:** commit [`6f92e2d`](https://github.com/tinted-theming/schemes/tree/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6) (2026-11-30)
 - **License:** MIT ([full text](licenses/tinted-theming-MIT.txt)). Each scheme names its author in the source.
 - **Changes:** one line per palette (background, text, accents); duplicates between the two formats removed.
+
+## `banks/gradients.txt`
+
+- **Source:** [ghosh/uiGradients](https://github.com/ghosh/uiGradients)
+- **Version:** commit [`afb0184`](https://github.com/ghosh/uiGradients/tree/afb018418e92c3fa4048daa88eb6525a78f5486e) (2026-03-16)
+- **License:** MIT ([full text](licenses/uiGradients-MIT.txt))
+- **Changes:** one gradient per line, as `Name: #colors`.
+
+## `banks/art-movements.txt`, `architecture-styles.txt`, `techniques.txt`
+
+- **Source:** [Wikidata](https://www.wikidata.org/) (classes Q968159, Q32880, Q11177771)
+- **Retrieved:** 2026-12-10
+- **License:** [CC0](https://www.wikidata.org/wiki/Wikidata:Licensing)
+- **Changes:** English labels of subjects with an article in at least 8 languages (5 for
+  techniques); misfits removed by hand.
