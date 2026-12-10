@@ -16,6 +16,9 @@ SOURCE is one of:
     (read from banks/<name>.txt)
   - otherwise a path to a text file (write "./list.txt" for the current folder)
 
+A trailing ":digits" is always read as the count, so write the count explicitly
+when the last item itself ends that way ("16:9,4:3":1).
+
 Text files are one item per line. Blank lines and lines starting with '#' are
 ignored; duplicate lines are merged. Inline items cannot contain commas: use a
 file for those.
@@ -47,7 +50,7 @@ class PickError(Exception):
 def read_items(path):
     """Read a text file into a list of unique items, in file order."""
     try:
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="utf-8-sig")  # also accepts files saved with a BOM
     except OSError as exc:
         raise PickError(f"cannot read {path}: {exc.strerror}")
     lines = (line.strip() for line in text.splitlines())
