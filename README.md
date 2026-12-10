@@ -5,7 +5,7 @@
 Ask an AI for a portfolio and you tend to get the same fonts, the same colors and the same layout.
 Asking it to "be creative" or to "pick at random" does not help much: its random pick is not random.
 `shuffle` takes the open decisions out of the model's hands. A small script draws them from large
-banks (or from options written for your case), and the agent then has to make the result work.
+banks (or from lists found online or written for your case), and the agent then has to make the result work.
 
 It follows the [Agent Skills](https://agentskills.io) format (a `SKILL.md` folder), so it is meant
 to work with Claude Code, Codex, Antigravity and other agents that support it.
@@ -67,6 +67,9 @@ Layout      map to explore    → projects are places on a pannable map
 | `art-movements` | 304 | visual directions |
 | `architecture-styles` | 274 | visual directions |
 | `techniques` | 70 | art and craft techniques |
+
+When no bank fits, the agent can draw from a list it finds online (a Wikipedia list, a glossary) and
+gives you its URL.
 
 ### Your own banks
 
