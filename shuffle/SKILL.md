@@ -1,6 +1,6 @@
 ---
 name: shuffle
-description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user says "shuffle", asks for something original, unique, surprising, random or "not generic / not AI-looking", when asked to decide design or creative choices at random, and when starting an open-ended website, portfolio, landing page, game, story or naming task where the user left the style or theme free. Also use when the user wants to add or remove their own shuffle banks. Do not use when the user has already specified those choices.
+description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user says "shuffle", asks for something original, unique, surprising, random or "not generic / not AI-looking", or asks to decide design or creative choices at random. Also use when the user wants to add or remove their own shuffle banks. Do not use when the user has already specified those choices.
 argument-hint: "[cut|riffle|52-pickup]"
 license: MIT
 ---
@@ -72,6 +72,8 @@ Output is JSON, `{"draws": {"<source>": [items]}}`. Errors start with `error:`. 
 
 For a **visual style**, draw from `art-movements`, `architecture-styles` or `techniques`. Look up what you do not know instead of falling back on a familiar style.
 
+For a **theme** or any other open concept (universe, character, name), do not write a list: it would only hold your usual ideas. Draw words (`words/nouns:2`, or `words/nouns words/adjectives`) and invent from them, using every word drawn.
+
 ## User banks
 
 The user can keep their own banks. They are stored in `~/.shuffle/banks/` (or `$SHUFFLE_HOME/banks/`), outside this skill, so updates do not erase them, and every agent on the machine shares them.
@@ -118,7 +120,7 @@ Always end the reply with this block, after the work is done. Write it in the us
 
 ```text
 SHUFFLE · riffle
-Theme       lighthouse              → the portfolio is a coastline, one beam per project
+Theme       lighthouse, patient     → the portfolio is a coastline, one slow beam per project
 Palette     Nord (dark)             → bg #2e3440, text #e5e9f0, accent #88c0d0
 Title font  Fraunces                → headings only
 Layout      map to explore          → projects are places on a pannable map
