@@ -1,17 +1,36 @@
 ---
 name: shuffle
 description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user says "shuffle", asks for something original, unique, surprising, random or "not generic / not AI-looking", when asked to decide design or creative choices at random, and when starting an open-ended website, portfolio, landing page, game, story or naming task where the user left the style or theme free. Also use when the user wants to add or remove their own shuffle banks. Do not use when the user has already specified those choices.
+argument-hint: "[cut|riffle|52-pickup]"
 ---
 
 # Shuffle
 
 Left to yourself you converge: the same fonts, the same palette, the same layout, the same game. Choosing "randomly" in your head does not help, because that choice is not random either. This skill draws with the operating system's randomness. Your job is to **decide what to draw, accept what comes out, and make it work**.
 
+## Level
+
+How much to draw. Take it from the argument given with the skill, or from the user's words; without one, use `riffle`. Levels add up: each includes the ones before.
+
+| Level | Draw | Website | Game |
+|---|---|---|---|
+| `cut` | the identity | theme, palette, fonts | theme, visual mood |
+| `riffle` (default) | + the structure | layout, navigation, visual style, signature element | mechanic, point of view, constraint, tone |
+| `52-pickup` | + the details | shapes, density, animation, copy voice, imagery, section order | controls, win condition, interface, sound, names |
+
+For other kinds of work (story, naming, slides...), follow the same logic: identity, then structure, then details.
+
+At `52-pickup`, draw **every creative decision you can name**, not only those in the table. When a choice depends on an earlier one (the animation style depends on the layout), draw in several calls. With that many draws, find the one idea that ties them together before building.
+
+No level draws technical choices: code architecture, accessibility, correctness and the user's requirements are never random.
+
+The level applies to the whole task. When the user asks for changes, keep the earlier draws and draw only for what is new.
+
 ## Workflow
 
 1. **Separate fixed from open.** Fixed: what the user asked for, the project's existing design system, accessibility, facts. Never draw those. Open: every choice you would otherwise make by habit (theme, structure, palette, fonts, tone, mechanics...). Write the open list down.
 2. **Choose a source for each open decision**: a bank, or a list you write yourself. Run `--list` once first: the user may have added banks of their own (`user_banks`, with their descriptions). Use them where they fit.
-3. **Draw everything in one call**, asking for exactly the number you will use.
+3. **Draw everything the level covers**, in one call when possible, asking for exactly the number you will use.
 4. **Apply the results** and tell the user what was drawn.
 
 ## Drawing
