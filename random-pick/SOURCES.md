@@ -30,3 +30,10 @@ Where each bank comes from and under which license. License texts are in `licens
   (commit `5faf2ba`, CC BY 4.0), used only to remove words, with our own additions and exceptions.
 - **Changes:** single lowercase words of 3 letters or more; offensive and sensitive words removed;
   each word filed in one category per part of speech, with manual corrections for nouns.
+
+## `banks/palettes/{dark,light}.txt`
+
+- **Source:** [tinted-theming/schemes](https://github.com/tinted-theming/schemes) (base16 and base24)
+- **Version:** commit [`6f92e2d`](https://github.com/tinted-theming/schemes/tree/6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6) (2026-11-30)
+- **License:** MIT ([full text](licenses/tinted-theming-MIT.txt)). Each scheme names its author in the source.
+- **Changes:** one line per palette (background, text, accents); duplicates between the two formats removed.

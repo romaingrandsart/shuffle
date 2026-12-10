@@ -1,0 +1,407 @@
+0x96f (dark): bg #262427, text #fcfcfc, accents #ff7272 #fc9d6f #ffca58 #bcdf59 #aee8f4 #49cae4 #a093e2 #ff8787
+3024 (dark): bg #090300, text #a5a2a2, accents #db2d20 #e8bbd0 #fded02 #01a252 #b5e4f4 #01a0e4 #a16a94 #cdab53
+3024 Night (dark): bg #090300, text #928f8e, accents #db2d20 #fded02 #807d7c #01a252 #b5e4f4 #01a0e4 #a16a94 #6d1610
+Abyssal (dark): bg #000000, text #e0e4e7, accents #ff7518 #ff9f10 #ffcc00 #39aa62 #40e0d0 #01a0e4 #ab5ccb #dd5500
+Adventure Time (dark): bg #1e1c44, text #cdc3bf, accents #bc0013 #e6741d #1896c6 #49b117 #6fa497 #0f49c6 #665992 #5e0009
+Aftertaerm (dark): bg #26282a, text #f0f0f0, accents #ff8878 #ffb88a #fffcb7 #b4fb73 #a2e1f8 #8bbce5 #ffb2fe #d69a8a
+Alien Blood (dark): bg #0f160f, text #5a6f5c, accents #7f2b26 #707f23 #00a9df #2f7e25 #317f76 #2f697f #47577e #3f1513
+Apathy (dark): bg #031a16, text #81b5ac, accents #3e9688 #3e7996 #3e4c96 #883e96 #963e4c #96883e #4c963e #3e965b
+Apprentice (dark): bg #262626, text #bcbcbc, accents #af5f5f #ff8700 #87875f #5f875f #5f8787 #5f87af #5f5f87
+Argonaut (dark): bg #0d0f18, text #d0d0d0, accents #ff000f #ffb900 #0092ff #8ce00a #00d7eb #008df8 #6c43a5 #7f0007
+Arroz con Dulce Dark (dark): bg #21140f, text #f2dfc0, accents #e07a8a #e68a4a #d9a441 #d47a50 #d98276 #b99ac8 #d58ab4 #b97755
+Arthur (dark): bg #1c1c1c, text #a19083, accents #cd5c5c #e8ae5b #87ceeb #86af80 #b0c4de #6495ed #deb887 #662e2e
+Ascendancy (dark): bg #282828, text #d5c7a1, accents #d05000 #fe8019 #ffcc1b #b8bb26 #8f3f71 #458588 #fabd2f #b59b4d
+Ashes (dark): bg #1c2023, text #c7ccd1, accents #c7ae95 #c7c795 #aec795 #95c7ae #95aec7 #ae95c7 #c795ae #c79595
+Atelier Cave (dark): bg #19171c, text #8b8792, accents #be4678 #aa573c #a06e3b #2a9292 #398bc6 #576ddb #955ae7 #bf40bf
+Atelier Dune (dark): bg #20201d, text #a6a28c, accents #d73737 #b65611 #ae9513 #60ac39 #1fad83 #6684e1 #b854d4 #d43552
+Atelier Estuary (dark): bg #22221b, text #929181, accents #ba6236 #ae7313 #a5980d #7d9726 #5b9d48 #36a166 #5f9182 #9d6c7c
+Atelier Forest (dark): bg #1b1918, text #a8a19f, accents #f22c40 #df5320 #c38418 #7b9726 #3d97b8 #407ee7 #6666ea #c33ff3
+Atelier Heath (dark): bg #1b181b, text #ab9bab, accents #ca402b #a65926 #bb8a35 #918b3b #159393 #516aec #7b59c0 #cc33cc
+Atelier Lakeside (dark): bg #161b1d, text #7ea2b4, accents #d22d72 #935c25 #8a8a0f #568c3b #2d8f6f #257fad #6b6bb8 #b72dd2
+Atelier Plateau (dark): bg #1b1818, text #8a8585, accents #ca4949 #b45a3c #a06e3b #4b8b8b #5485b6 #7272ca #8464c4 #bd5187
+Atelier Savanna (dark): bg #171c19, text #87928a, accents #b16139 #9f713c #a07e3b #489963 #1c9aa0 #478c90 #55859b #867469
+Atelier Seaside (dark): bg #131513, text #8ca68c, accents #e6193c #87711d #98981b #29a329 #1999b3 #3d62f5 #ad2bee #e619c3
+Atelier Sulphurpool (dark): bg #202746, text #979db4, accents #c94922 #c76b29 #c08b30 #ac9739 #22a2c9 #3d8fd1 #6679cc #9c637a
+Atlas (dark): bg #002635, text #a1a19a, accents #ff5a67 #f08e48 #ffcc1b #7fc06e #5dd7b9 #14747e #9a70a4 #c43060
+Ayu Dark (dark): bg #0b0e14, text #e6e1cf, accents #f07178 #ff8f40 #ffb454 #aad94c #95e6cb #59c2ff #d2a6ff #e6b450
+Ayu Mirage (dark): bg #1f2430, text #cccac2, accents #f28779 #ffad66 #ffd173 #d5ff80 #95e6cb #73d0ff #d4bfff #f27983
+Aztec (dark): bg #101600, text #ffda51, accents #ee2e00 #ee8800 #eebb00 #63d932 #3d94a5 #5b4a9f #883e9f #a928b9
+Banana Blueberry (dark): bg #191322, text #c6c9cd, accents #ff6a7e #e5c62f #91fff3 #00bc9b #55b6c1 #22e8df #dc3969 #7f353f
+Batman (dark): bg #1b1d1e, text #a7a8a3, accents #e6db43 #f3fd21 #909495 #c8be46 #615f5e #737074 #737271 #736d21
+Berlin (dark): bg #000000, text #cccccc, accents #999999 #bbbbbb #dddddd #cccccc #888888 #aaaaaa #7a7a7a
+Bespin (dark): bg #28211c, text #8a8986, accents #cf6a4c #cf7d34 #f9ee98 #54be0d #afc4db #5ea6ea #9b859d #937121
+Birds Of Paradise (dark): bg #2a1e1d, text #cdbe9b, accents #be2d26 #e99c29 #b8d3ed #6ba08a #74a5ac #5a86ac #ab80a6 #5f1613
+Black Metal (Bathory) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #e78a53 #fbcb97 #888888 #999999 #444444
+Black Metal (Burzum) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #99bbaa #ddeecc #888888 #999999 #444444
+Black Metal (Dark Funeral) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #5f81a5 #d0dfee #888888 #999999 #444444
+Black Metal (Gorgoroth) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #8c7f70 #9b8d7f #888888 #999999 #444444
+Black Metal (Immortal) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #556677 #7799bb #888888 #999999 #444444
+Black Metal (Khold) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #974b46 #eceee3 #888888 #999999 #444444
+Black Metal (Marduk) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #626b67 #a5aaa7 #888888 #999999 #444444
+Black Metal (Mayhem) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #eecc6c #f3ecd4 #888888 #999999 #444444
+Black Metal (Nile) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #777755 #aa9988 #888888 #999999 #444444
+Black Metal (Venom) (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #79241f #f8f7f2 #888888 #999999 #444444
+Black Metal (dark): bg #000000, text #c1c1c1, accents #5f8787 #aaaaaa #a06666 #dd9999 #888888 #999999 #444444
+Blazer (dark): bg #0d1926, text #acacac, accents #b87a7a #b8b87a #bdbddb #7ab87a #7ab8b8 #7a7ab8 #b87ab8 #5c3d3d
+Blue Berry Pie (dark): bg #1c0b28, text #bbb2ad, accents #99236d #e9b8a7 #38163d #5bb0b2 #7e82cc #90a5bc #9d53a7 #4c1136
+Blue Forest (dark): bg #141f2e, text #ffcc33, accents #fffab1 #ff8080 #91ccff #80ff80 #a2cff5 #0099ff #e7e7e7
+Blue Matrix (dark): bg #0f1115, text #afafaf, accents #ff567f #fefc57 #6871ff #00ff9b #75c1fe #00b0fe #d47bfe #7f2b3f
+Blueish (dark): bg #182430, text #c8e1f8, accents #4ce587 #f6a85c #f6cd5c #c3e88d #5fd1ff #82aaff #ff84dd #bbd2e8
+Bluloco Dark (dark): bg #1e2027, text #b1bac9, accents #f71041 #fc7e57 #189ffd #23974a #366f99 #285afe #8c62fd #7b0820
+Bogota (dark): bg #200b0a, text #f7f1ff, accents #fc618d #fea78b #ffed89 #7bd88f #47e6ff #ff9999 #b0705e
+Borland (dark): bg #0000a4, text #d1d1d1, accents #ff6b60 #ffffb6 #b5dcfe #a7ff60 #c6c4fd #96cafd #ff73fd #7f3530
+Bosque (dark): bg #0e1410, text #cfe5d2, accents #e2706a #7dc97a #c8b84a #6fc56e #5fd0b8 #6dae9e #b894d0 #35503e
+Brasa (dark): bg #1a0f0a, text #f0d8c0, accents #f2685a #ff7a4d #f0b23a #b8c24a #6bc8b8 #9aa6e0 #e68aa2 #5a3a28
+Breeze (dark): bg #31363b, text #d3d7d8, accents #ed1515 #f67400 #3daee9 #11d116 #1abc9c #1d99f3 #9b59b6 #760a0a
+Brewer (dark): bg #0c0d0e, text #b7b8b9, accents #e31a1c #e6550d #dca060 #31a354 #80b1d3 #3182bd #756bb1 #b15928
+Bright (dark): bg #000000, text #e0e0e0, accents #fb0120 #fc6d24 #fda331 #a1c659 #76c7b7 #6fb3d2 #d381c3 #be643c
+Broadcast (dark): bg #2b2b2b, text #cbcbcb, accents #da4939 #ffd24a #9fcef0 #519f50 #6e9cbe #6d9cbe #d0d0ff #6d241c
+Brogrammer (dark): bg #1f1f1f, text #4e5ab7, accents #d6dbe5 #de352e #1dd361 #f3bd09 #1081d6 #5350b9 #0f7ddb #ffffff
+Brush Trees Dark (dark): bg #485867, text #b0c5c8, accents #b38686 #d8bba2 #aab386 #87b386 #86b3b3 #868cb3 #b386b2 #b39f9f
+Builtin Dark (dark): bg #000000, text #a1a1a1, accents #bb0000 #bbbb00 #5555ff #00bb00 #00bbbb #0000bb #bb00bb #5d0000
+Builtin Pastel Dark (dark): bg #000000, text #d1d1d1, accents #ff6b60 #ffffb6 #b5dcfe #a7ff60 #c6c4fd #96cafd #ff73fd #7f3530
+Builtin Solarized Dark (dark): bg #002b36, text #b2b8ad, accents #dc322f #b58900 #839496 #859900 #2aa198 #268bd2 #d33682 #6e1917
+Builtin Tango Dark (dark): bg #000000, text #b3b7b0, accents #cc0000 #c4a000 #719ecf #4e9a05 #05989a #3464a4 #74507a #660000
+Cacao (dark): bg #160f0c, text #e8d6c4, accents #e0705c #c77b4a #e8a84a #9ac97a #74c8b0 #a89ad0 #ce8ab0 #4e382a
+Catppuccin Frappe (dark): bg #303446, text #c6d0f5, accents #e78284 #ef9f76 #e5c890 #a6d189 #81c8be #8caaee #ca9ee6 #eebebe
+Catppuccin Macchiato (dark): bg #24273a, text #cad3f5, accents #ed8796 #f5a97f #eed49f #a6da95 #8bd5ca #8aadf4 #c6a0f6 #f0c6c6
+Catppuccin Mocha (dark): bg #1e1e2e, text #cdd6f4, accents #f38ba8 #fab387 #f9e2af #a6e3a1 #94e2d5 #89b4fa #cba6f7 #f2cdcd
+Cerulean Signal Dark (dark): bg #101722, text #dce6f2, accents #ff8a9a #f5a35c #e2c85f #70e1b0 #58d9df #7dd3ff #ff74d4 #d59b7d
+Chalk (dark): bg #151515, text #d0d0d0, accents #fb9fb1 #eda987 #ddb26f #acc267 #12cfc0 #6fc2ef #e1a3ee #deaf8f
+Chalkboard (dark): bg #29262f, text #afafaf, accents #c37372 #c2c372 #aaaadb #72c373 #72c2c3 #7372c3 #c372c2 #613939
+Challenger Deep (dark): bg #1e1c31, text #929bb6, accents #ff5458 #ffb378 #91ddff #62d196 #63f2f1 #65b2ff #906cff #7f2a2c
+Charcoal Dark (dark): bg #0f0b05, text #c3a983, accents #a88c62 #dec8a7 #c3a983 #876e48
+Chicago Night (dark): bg #1e2a24, text #a7b8af, accents #c60c30 #f9461c #f9e300 #009b3a #00a1de #522398 #e27ea6 #62361b
+Chinoiserie Midnight (dark): bg #1d1d1d, text #c4cbcf, accents #ed5a56 #fc8c23 #fbb957 #aeb831 #88b68d #81a2a2 #cf8997 #cd6227
+Chinoiserie Morandi (dark): bg #1d1d1d, text #c4cbcf, accents #c06061 #ff937f #e5bc84 #8ca07b #5e8c9b #839ec9 #98a1d8 #d9cdb4
+Chinoiserie Night (dark): bg #1d1d1d, text #c4cbcf, accents #f07c82 #f4a83a #f4ce69 #b2cf87 #b0d5df #8fb2c9 #be9db9 #b89485
+Ciapre (dark): bg #181c27, text #978f73, accents #800009 #cc8a3e #2f97c6 #48513b #5b4f4a #566d8c #724c7c #400004
+Circus (dark): bg #191919, text #a7a7a7, accents #dc657d #4bb1a7 #c3ba63 #84b97c #639ee4 #b888e2
+Classic Dark (dark): bg #151515, text #d0d0d0, accents #ac4142 #d28445 #f4bf75 #90a959 #75b5aa #6a9fb5 #aa759f #8f5536
+Cobalt Neon (dark): bg #142838, text #cc72a6, accents #ff2320 #e9e75c #3c7dd2 #3aa5ff #8ff586 #781aa0 #7f1110
+Cobalt2 (dark): bg #122637, text #a1a1a1, accents #ff0000 #fee409 #5555ff #37dd21 #00bbbb #1460d2 #ff005d #7f0000
+Codeschool (dark): bg #232c31, text #9ea7a6, accents #2a5491 #43820d #a03b1e #237986 #b02f30 #484d79 #c59820 #c98344
+Colors (dark): bg #111111, text #bbbbbb, accents #ff4136 #ff851b #ffdc00 #2ecc40 #7fdbff #0074d9 #b10dc9 #85144b
+Corduroy (dark): bg #1d1920, text #cdc8d0, accents #e06278 #e99d90 #edb392 #4b8686 #d27f91 #c285b2 #887b8c
+Corduroy Dark (dark): bg #141016, text #ddd8df, accents #e8758a #f0a89b #f0bd9c #55a0a0 #dc92a3 #cf98c4 #9a8d9e
+Crayon Pony Fish (dark): bg #140607, text #5d484e, accents #90002a #aa301b #cfc9ff #579523 #e8a766 #8b87af #682e50 #480015
+Cyberdyne (dark): bg #151144, text #c0c0c0, accents #ff8272 #d2a700 #c1e3fe #00c172 #6bffdc #0071cf #ff8ffd #7f4139
+Da One Black (dark): bg #000000, text #ffffff, accents #fa7883 #ffc387 #ff9470 #98c379 #8af5ff #6bb8ff #e799ff #b3684f
+Da One Gray (dark): bg #181818, text #ffffff, accents #fa7883 #ffc387 #ff9470 #98c379 #8af5ff #6bb8ff #e799ff #b3684f
+Da One Ocean (dark): bg #171726, text #ffffff, accents #fa7883 #ffc387 #ff9470 #98c379 #8af5ff #6bb8ff #e799ff #b3684f
+Da One Sea (dark): bg #22273d, text #ffffff, accents #fa7883 #ffc387 #ff9470 #98c379 #8af5ff #6bb8ff #e799ff #b3684f
+DanQing (dark): bg #2d302f, text #e0f0ef, accents #f9906f #b38a61 #f0c239 #8ab361 #30dff3 #b0a4e3 #cca4e3 #ca6924
+Darcula (dark): bg #2b2b2b, text #a9b7c6, accents #4eade5 #689757 #bbb529 #6a8759 #629755 #9876aa #cc7832 #808080
+Dark Plus (dark): bg #0e0e0e, text #c5c5c5, accents #cd3131 #e5e510 #3b8eea #0dbc79 #11a8cd #2472c8 #bc3fbc #661818
+Dark Violet (dark): bg #000000, text #b08ae6, accents #a82ee6 #bb66cc #f29df2 #4595e6 #40dfff #4136d9 #7e5ce6 #a886bf
+Darktooth (dark): bg #1d2021, text #a89984, accents #fb543f #fe8625 #fac03b #95c085 #8ba59b #0d6678 #8f4673 #a87322
+Decaf (dark): bg #2d2d2d, text #cccccc, accents #ff7f7b #ffbf70 #ffd67c #beda78 #bed6ff #90bee1 #efb3f7 #ff93b3
+Deep Oceanic Next (dark): bg #001c1f, text #d4e1e8, accents #d3464d #e37552 #f3b863 #63b784 #4fb7ae #568ccf #8b66d6 #d0658e
+Default Dark (dark): bg #181818, text #d8d8d8, accents #ab4642 #dc9656 #f7ca88 #a1b56c #86c1b9 #7cafc2 #ba8baf #a16946
+Desert (dark): bg #333333, text #cdbb9b, accents #ff2b2b #f0e68c #87ceff #98fb98 #ffa0a0 #cd853f #ffdead #7f1515
+Digital Rain (dark): bg #000000, text #00ff00, accents #c85a46 #c86428 #a67a50 #64c83c #468c78 #5482af #9472b4 #b37c5e
+Dimmed Monokai (dark): bg #1e1e1e, text #acafac, accents #be3e48 #c4a535 #176ce3 #869a3a #568ea3 #4e76a1 #855b8d #5f1f24
+Dracula (dark): bg #282a36, text #f8f8f2, accents #ff5555 #ffb86c #f1fa8c #50fa7b #8be9fd #bd93f9 #ff79c6 #993333
+ENCOM (dark): bg #000000, text #a1a1a1, accents #9f0000 #ffcf00 #0000ff #008b00 #008b8b #0081ff #bc00ca #4f0000
+Earthsong (dark): bg #282420, text #c5ab93, accents #c84134 #f4ae2e #5ed9ff #84c44b #4f9452 #1397b9 #d0623c #64201a
+Edge Dark (dark): bg #262729, text #afb2b5, accents #e77171 #eba31a #dbb774 #a1bf78 #5ebaa5 #73b3e7 #d390e7
+Eighties (dark): bg #2d2d2d, text #d3d0c8, accents #f2777a #f99157 #ffcc66 #99cc99 #66cccc #6699cc #cc99cc #d27b53
+Eldritch (dark): bg #212337, text #ebfafa, accents #f16c75 #f7c67f #f1fc79 #37f499 #04d1f9 #39ddfd #a48cf2 #f265b5
+Elemental (dark): bg #21211c, text #756f68, accents #97280f #7f7110 #78d8d8 #479942 #387f58 #497f7d #7e4e2e #4b1407
+Elementary (dark): bg #181818, text #c5c5c5, accents #d61b15 #fdb40b #0855fe #59a413 #2594e0 #053a8c #e40038 #6b0d0a
+Embarcadero (dark): bg #252a2f, text #bcbdc0, accents #ed5d86 #ffcb3d #eb824d #20c290 #02efef #4080d0 #a070d0 #50509f
+Embers (dark): bg #16130f, text #a39a90, accents #826d57 #828257 #6d8257 #57826d #576d82 #6d5782 #82576d #825757
+Equilibrium Dark (dark): bg #0c1118, text #afaba2, accents #f04339 #df5923 #bb8801 #7f8b00 #00948b #008dd1 #6a7fd2 #e3488e
+Equilibrium Gray Dark (dark): bg #111111, text #ababab, accents #f04339 #df5923 #bb8801 #7f8b00 #00948b #008dd1 #6a7fd2 #e3488e
+Espresso (dark): bg #2d2d2d, text #cccccc, accents #d25252 #f9a959 #ffc66d #a5c261 #bed6ff #6c99bb #d197d9 #f97394
+Espresso Libre (dark): bg #2a211c, text #b3b7b0, accents #cc0000 #efe43a #43a8ed #1a921c #05989a #0066ff #c5656b #660000
+Eva (dark): bg #2a3b4d, text #9fa2a6, accents #c4676c #ff9966 #ffff66 #66ff66 #4b8f77 #15f4ee #9c6cd3 #bb64a9
+Eva Dim (dark): bg #2a3b4d, text #9fa2a6, accents #c4676c #ff9966 #cfd05d #5de561 #4b8f77 #1ae1dc #9c6cd3 #bb64a9
+Evenok Dark (dark): bg #000000, text #d0d0d0, accents #f5708a #ee8122 #b8a300 #54bc5c #00bab3 #00aff2 #9095ff #d47ada
+Everforest (dark): bg #2d353b, text #d3c6aa, accents #e67e80 #e69875 #dbbc7f #a7c080 #83c092 #7fbbb3 #d699b6 #9da9a0
+Everforest Dark Hard (dark): bg #272e33, text #d3c6aa, accents #e67e80 #e69875 #dbbc7f #a7c080 #83c092 #7fbbb3 #d699b6 #9da9a0
+Everforest Dark Medium (dark): bg #2d353b, text #859289, accents #e67e80 #e69875 #dbbc7f #a7c080 #83c092 #7fbbb3 #d699b6 #514045
+Everforest Dark Soft (dark): bg #333c43, text #d3c6aa, accents #e67e80 #e69875 #dbbc7f #a7c080 #83c092 #7fbbb3 #d699b6 #9da9a0
+Fideloper (dark): bg #282f32, text #b1b1a3, accents #ca1d2c #b7aa9a #7c84c4 #edb7ab #309185 #2e78c1 #c0226e #650e16
+Firefox Dev (dark): bg #0e1011, text #a5acae, accents #e63853 #a57705 #006fc0 #5eb83c #4b73a2 #359ddf #d75cff #731c29
+Fish Tank (dark): bg #222436, text #ccc9c9, accents #c60049 #fdcd5e #b1bdf9 #abf157 #968662 #525fb8 #976f81 #630024
+Flat (dark): bg #2c3e50, text #e0e0e0, accents #e74c3c #e67e22 #f1c40f #2ecc71 #1abc9c #3498db #9b59b6 #be643c
+Flatland (dark): bg #1c1e20, text #c5c6c4, accents #f18238 #f3ef6d #61b8d0 #9ed264 #d53864 #4f96be #695abb #78411c
+Flexoki Dark (dark): bg #100f0f, text #cecdc3, accents #d14d41 #da702c #d0a215 #879a39 #3aa99f #4385be #8b7ec8 #ce5d97
+Floraverse (dark): bg #0e0c15, text #c3af9d, accents #64002c #cd751c #40a4cf #5d731a #42a38c #1d6da1 #b7077e #320016
+Forest Blue (dark): bg #051519, text #b8b1a9, accents #f8818e #1a8d63 #39a7a2 #92d3a2 #31658c #8ed0ce #5e468c #7c4047
+Framer (dark): bg #181818, text #d0d0d0, accents #fd886b #fc4769 #fecb6e #32ccdc #acddfd #20bcfc #ba8cfc #b15f4a
+Front End Delight (dark): bg #1b1b1d, text #98ac9c, accents #f8501a #f9761d #3393c9 #565746 #3ba0a5 #2c70b7 #f02d4e #7c280d
+Fun Forrest (dark): bg #241200, text #c5ab60, accents #d5252b #bd8a13 #7cc9ce #909b00 #d98112 #4698a2 #8c4231 #6a1215
+Galaxy (dark): bg #1c2836, text #a1a1a1, accents #f9555f #fdba29 #fdf029 #20af89 #1e9ee6 #589cf5 #934d95 #7c2a2f
+Gigavolt (dark): bg #202126, text #e9e7e1, accents #ff661a #19f988 #ffdc2d #f2e6a9 #fb6acb #40bfff #ae94f9 #6187ff
+Github Dark (dark): bg #0d1117, text #d1d7e0, accents #ff7b72 #ffa657 #d29922 #3fb950 #39c5cf #58a6ff #be8fff #ffa198
+Github Dark Colorblind (dark): bg #0d1117, text #d1d7e0, accents #f0883e #ffa657 #d29922 #58a6ff #39c5cf #be8fff
+Github Dark Dimmed (dark): bg #0d1117, text #d1d7e0, accents #f47067 #f69d50 #c69026 #57ab5a #39c5cf #539bf5 #b083f0 #ff938a
+Github Dark High Contrast (dark): bg #0d1117, text #d1d7e0, accents #ff9492 #ffb757 #f0b72f #28d751 #39c5cf #71b7ff #cb9eff #ffb1af
+Google Dark (dark): bg #1d1f21, text #c5c8c6, accents #cc342b #f96a38 #fba922 #198844 #3971ed #a36ac7
+Gotham (dark): bg #0c1014, text #599cab, accents #c23127 #d26937 #edb443 #33859e #2aa889 #195466 #888ca6 #4e5166
+Grape (dark): bg #161423, text #8c8a92, accents #ec2160 #8ddc1f #a9bbeb #1fa91b #3added #487cf4 #8c35c8 #761030
+Grayscale Dark (dark): bg #101010, text #b9b9b9, accents #7c7c7c #999999 #a0a0a0 #8e8e8e #868686 #686868 #747474 #5e5e5e
+Green Screen (dark): bg #001100, text #00bb00, accents #007700 #009900 #00bb00 #005500
+Gruber (dark): bg #181818, text #f4f4ff, accents #f43841 #c73c3f #ffdd33 #73c936 #95a99f #96a6c8 #9e95c7 #cc8c3c
+Gruvbox Dark Medium (Forest) (dark): bg #282828, text #d5c4a1, accents #fb4934 #fe8019 #fabd2f #b8bb26 #5f6c1f #96bda2 #d65d0e
+Gruvbox Material Dark, Hard (dark): bg #202020, text #ddc7a1, accents #ea6962 #e78a4e #d8a657 #a9b665 #89b482 #7daea3 #d3869b #bd6f3e
+Gruvbox Material Dark, Medium (dark): bg #292828, text #ddc7a1, accents #ea6962 #e78a4e #d8a657 #a9b665 #89b482 #7daea3 #d3869b #bd6f3e
+Gruvbox Material Dark, Soft (dark): bg #32302f, text #ddc7a1, accents #ea6962 #e78a4e #d8a657 #a9b665 #89b482 #7daea3 #d3869b #bd6f3e
+Gruvbox dark (dark): bg #282828, text #ebdbb2, accents #cc241d #d65d0e #d79921 #98971a #689d6a #458588 #b16286 #9d0006
+Gruvbox dark, hard (dark): bg #1d2021, text #d5c4a1, accents #fb4934 #fe8019 #fabd2f #b8bb26 #8ec07c #83a598 #d3869b #d65d0e
+Gruvbox dark, medium (dark): bg #282828, text #d5c4a1, accents #fb4934 #fe8019 #fabd2f #b8bb26 #8ec07c #83a598 #d3869b #d65d0e
+Gruvbox dark, pale (dark): bg #262626, text #dab997, accents #d75f5f #ff8700 #ffaf00 #afaf00 #85ad85 #83adad #d485ad #d65d0e
+Gruvbox dark, soft (dark): bg #32302f, text #d5c4a1, accents #fb4934 #fe8019 #fabd2f #b8bb26 #8ec07c #83a598 #d3869b #d65d0e
+Hacktober (dark): bg #141414, text #bfbdb7, accents #b34538 #d08949 #5389c5 #587744 #ac9166 #206ec5 #864651 #59221c
+Hardcore (dark): bg #212121, text #cdcdcd, accents #f92672 #fd971f #e6db74 #a6e22e #708387 #66d9ef #9e6ffe #e8b882
+Hardhacker (dark): bg #211e2a, text #e4dee9, accents #e965a5 #f4b870 #ebde76 #b1f2a7 #b3f4f3 #95a6f4 #ff79c6 #bd93f9
+Harmonic16 Dark (dark): bg #0b1c2c, text #cbd6e2, accents #bf8b56 #bfbf56 #8bbf56 #56bf8b #568bbf #8b56bf #bf568b #bf5656
+Heetch Dark (dark): bg #190134, text #bdb6c5, accents #27d9d5 #5ba2b6 #8f6c97 #c33678 #f80059 #bd0152 #82034c #470546
+Helios (dark): bg #1d2021, text #d5d5d5, accents #d72638 #eb8413 #f19d1a #88b92d #1ba595 #1e8bac #be4264 #c85e0d
+Highway (dark): bg #212224, text #c8c5c4, accents #cf0d17 #ffca3d #4fc2fd #128033 #384563 #006ab3 #6a2674 #67060b
+Hipster Green (dark): bg #0f0a05, text #a8a8a8, accents #b6204a #bebe00 #0000ff #00a600 #00a6b2 #246db2 #b200b2 #5b1025
+Hivacruz (dark): bg #132537, text #8c92ac, accents #c94922 #c08b30 #898ea4 #ac9739 #22a2c9 #3d8fd1 #6679cc #642411
+Homebrew (dark): bg #000000, text #a8a8a8, accents #990000 #999900 #0000ff #00a600 #00a6b2 #0000b2 #b200b2 #4c0000
+Hopscotch (dark): bg #322931, text #b9b5b8, accents #dd464c #fd8b19 #fdcc59 #8fc13e #149b93 #1290bf #c85e7c #b33508
+Horizon Dark (dark): bg #1c1e26, text #cbced0, accents #e93c58 #e58d7d #efb993 #efaf8e #24a8b4 #df5273 #b072d1 #e4a382
+Horizon Terminal Dark (dark): bg #1c1e26, text #cbced0, accents #e95678 #fab795 #fac29a #29d398 #59e1e3 #26bbd9 #ee64ac #f09383
+Humanoid dark (dark): bg #232629, text #f8f8f2, accents #f11235 #ff9505 #ffb627 #02d849 #0dd9d6 #00a6fb #f15ee3 #b27701
+Hurtado (dark): bg #000000, text #a1a1a1, accents #ff1b00 #fbe74a #89bdff #a5df55 #85e9fe #486387 #fc5ef0 #7f0d00
+Hybrid (dark): bg #161718, text #8f9190, accents #b74d50 #e3b55e #4b6b88 #b3be5a #7fbeb3 #6d90b0 #a07eab #5b2628
+IC-Green-PPL (dark): bg #2c2c2c, text #add5b6, accents #fe2635 #76a830 #2efaeb #41a638 #3ca078 #2ec3b9 #50a096 #7f131a
+IC-Orange-PPL (dark): bg #262626, text #d9a971, accents #c03900 #caae00 #ffbd54 #a3a900 #f79400 #bd6c00 #fb5d00 #601c00
+IR Black (dark): bg #000000, text #b5b3aa, accents #ff6c60 #e9c062 #ffffb6 #a8ff60 #c6c5fe #96cbfe #ff73fd #b18a3d
+Icy Dark (dark): bg #021012, text #095b67, accents #16c1d9 #b3ebf2 #80deea #4dd0e1 #26c6da #00bcd4 #00acc1 #0097a7
+Idea (dark): bg #202020, text #515151, accents #fb5255 #ccb343 #6c9bed #98b61b #248886 #437ee6 #9d73b0 #7d292a
+Idle Toes (dark): bg #323232, text #c7c7c5, accents #d25252 #ffc66d #5eb7f7 #7fe173 #bed6ff #4098ff #f57fff #692929
+Isotope (dark): bg #000000, text #d0d0d0, accents #ff0000 #ff9900 #ff0099 #33ff00 #00ffff #0066ff #cc00ff #3300ff
+Jabuti (dark): bg #292a37, text #c0cbe3, accents #ec6a88 #efb993 #e1c697 #3fdaa4 #ff7eb6 #3fc6de #be95ff #8b8da9
+Jackie Brown (dark): bg #2c1c15, text #a8a8a8, accents #ef5734 #bdbe00 #0000ff #2baf2b #00acee #246db2 #cf5ec0 #772b1a
+Japanesque (dark): bg #1d1d1d, text #d0d2ce, accents #ce3e60 #e8b32a #135879 #7bb75b #389aac #4c99d3 #a57fc4 #671f30
+Jellybeans (dark): bg #121212, text #d5d5d5, accents #ffa1a1 #ffba7b #ffdca0 #bddeab #1ab2a8 #b1d8f6 #fbdaff #713939
+Jet Brains Darcula (dark): bg #202020, text #979797, accents #fa5355 #c2c300 #6d9df1 #126e00 #33c2c1 #4581eb #fa54ff #7d292a
+Kanagawa (dark): bg #1f1f28, text #dcd7ba, accents #c34043 #ffa066 #c0a36e #76946a #6a9589 #7e9cd8 #957fb8 #d27e99
+Kanagawa Dragon (dark): bg #181616, text #c5c9c5, accents #c4746e #b6927b #c4b28a #8a9a7b #8ea4a2 #8ba4b0 #a292a3 #b98d7b
+Katy (dark): bg #292d3e, text #959dcb, accents #6e98e1 #f78c6c #e0a557 #78c06e #83b7e5 #82aaff #c792ea #ff5370
+Kibble (dark): bg #0e100a, text #c0b3c0, accents #c70031 #d8e30e #97a4f7 #29cf13 #0798ab #3449d1 #8400ff #630018
+Kimber (dark): bg #222222, text #dedee7, accents #c88c8c #476c88 #d8b56d #99c899 #78b4b4 #537c9c #86cacd #704f4f
+Kissa Macchiato (dark): bg #1f1c16, text #faf0e6, accents #e87777 #da9050 #eac67a #8cb870 #6ab8b0 #7fa8d4 #b094cc #cc88aa
+Lab Fox (dark): bg #2e2e2e, text #cfd0d0, accents #fc6d26 #fca121 #db501f #3eb383 #6e49cb #db3b21 #380d75 #7e3613
+Lahabana (dark): bg #19191a, text #f7f1ff, accents #fc618d #f0b095 #e5ff9d #7bd88f #5ad4e6 #fd9353 #948ae3 #a57b6a
+Laser (dark): bg #030d18, text #d8d8d8, accents #ff8272 #09b4bd #f92883 #b4fa72 #d0d1fe #fed300 #ff8ffd #7f4139
+Later This Evening (dark): bg #212121, text #a6a6a6, accents #d35a5f #e5af89 #e5d289 #afba66 #91beb6 #a0b9d5 #bf92d5 #692d2f
+Lavandula (dark): bg #050014, text #645d6f, accents #7c1525 #7f6f49 #8e86df #337e6f #57767f #4f4a7f #593f7e #3e0a12
+Lavense (dark): bg #4c143e, text #bca3b2, accents #f49ab6 #f3a286 #deb250 #80d16e #54d1bc #a3b7f3 #d0a4f0 #ec9ad1
+Lichen Chartreuse Dark (dark): bg #151613, text #e0e5da, accents #e28b82 #d5ad73 #b2d084 #83bda5 #9cc6c9 #78adc4 #bfa6d4 #d2a0b2
+Linux VT (dark): bg #000000, text #aaaaaa, accents #aa0000 #ff5555 #ffff55 #00aa00 #00aaaa #5555ff #ff55ff #aa5500
+London Tube (dark): bg #231f20, text #d9d8d8, accents #ee2e24 #f386a1 #ffd204 #00853e #85cebc #009ddc #98005d #b06110
+Lovelace (dark): bg #1d1f28, text #ceced3, accents #f37f97 #f2a272 #556fff #5adecd #79e6f3 #8897f4 #c574dd #793f4b
+Lumina Aurora Dark (dark): bg #041212, text #d6e3e2, accents #d86f66 #fcb07c #e9d487 #6cd79d #84d2db #c5d8ed #bf9ef1 #e7ade1
+Lumina Canopy Dark (dark): bg #0c1b10, text #d8e3d6, accents #d57068 #f6ae7c #d1cca8 #99d0a4 #86cfd7 #9acaf1 #bfb8f3 #e2acdd
+Lumina Cherenkov Dark (dark): bg #021129, text #d7e7f5, accents #db6c64 #fba26f #ead293 #9ad8a6 #8fe7fd #4ca1ff #c7aefe #ecafe6
+Lumina Dusk Dark (dark): bg #1a1825, text #e0dcea, accents #d0746c #f5b284 #efcb7b #a0d1a9 #90cfd7 #9bbef2 #c1bbf0 #e1b0dc
+Lumina Ember Dark (dark): bg #171511, text #e4ddd0, accents #cb7870 #e59b7c #e5cc88 #a9cc97 #91c7cd #94bedc #bbb5e3 #d7a2c6
+Lumina Espresso Dark (dark): bg #1e150e, text #e5dfd6, accents #cd766e #d9bfa6 #efca86 #95d3b1 #90cad1 #96bfe9 #c7ade7 #dbadd6
+Lumina Harbor Dark (dark): bg #0d111d, text #dde1eb, accents #d0756c #f4b285 #eace8c #9bd8b4 #91cfd6 #91c5ea #c1bbef #d3a9dd
+Lumina Lagoon Dark (dark): bg #042930, text #d7e6e7, accents #d3726a #f9b283 #e7cf94 #9fd4a9 #5ad3d6 #8ec3f9 #c8baf6 #e5b0df
+Lumina Nebula Dark (dark): bg #161826, text #dde1ec, accents #d57068 #fab17e #f3c085 #8fdcba #88d2da #c6d6e8 #b0a4f8 #e5aedf
+Lumina Olive Dark (dark): bg #1a1b0c, text #e1dfce, accents #d3726a #ffc39b #ebc27c #b5d5c6 #8bcfd7 #a2c4f0 #c0baf2 #d5a2d0
+Lumina Oxblood Dark (dark): bg #200f16, text #e8d6dc, accents #db6c63 #fbac74 #f9c875 #7dc797 #6fcad4 #9ac3f8 #bfb6f9 #ddb7ed
+Lumina Parchment Dark (dark): bg #2a2116, text #efe5d0, accents #d47169 #ffbd90 #e0ba6a #92d3b9 #85cbd3 #97bdf4 #bcb5ee #d4a3dc
+Lumina Polaire Dark (dark): bg #0f1a21, text #d7e1e8, accents #cd776f #f4c59d #e2c682 #a9d6b1 #8cd9f4 #aeccf2 #bfbaf7 #e6b8e1
+Lumina Quartz Dark (dark): bg #161719, text #ccd0d3, accents #c57c74 #f6be9a #dfcfb0 #9dd7b7 #a8d5db #b6ceed #cbb4ef #e4bddf
+Lumina Rayleigh Dark (dark): bg #091d30, text #d4dfeb, accents #d96d65 #faac77 #f1cc79 #96d2a2 #afdee6 #6fc3ff #bf9ef1 #eea3c9
+Lumina Vitrail Dark (dark): bg #070912, text #f1eee6, accents #ff763b #ff9e56 #fbca3f #76d983 #4de0f7 #7299ff #b8acff #d19cdf
+Macintosh (dark): bg #000000, text #c0c0c0, accents #dd0907 #ff6403 #fbf305 #1fb714 #02abea #0000d3 #4700a5 #90713a
+Marrakesh (dark): bg #201602, text #948e48, accents #c35359 #b36144 #a88339 #18974e #75a738 #477ca1 #8868b3 #b3588e
+Materia (dark): bg #263238, text #cdd3de, accents #ec5f67 #ea9560 #ffcc00 #8bd649 #80cbc4 #89ddff #82aaff
+Material (dark): bg #263238, text #eeffff, accents #f07178 #f78c6c #ffcb6b #c3e88d #89ddff #82aaff #c792ea #ff5370
+Material Dark (dark): bg #222221, text #c3c3c3, accents #b7141e #f5971d #53a4f3 #457b23 #0e707c #134eb2 #550087 #5b0a0f
+Material Darker (dark): bg #212121, text #eeffff, accents #f07178 #f78c6c #ffcb6b #c3e88d #89ddff #82aaff #c792ea #ff5370
+Material Palenight (dark): bg #292d3e, text #959dcb, accents #f07178 #f78c6c #ffcb6b #c3e88d #89ddff #82aaff #c792ea #ff5370
+Material Vivid (dark): bg #202124, text #80868b, accents #f44336 #ff9800 #ffeb3b #00e676 #00bcd4 #2196f3 #673ab7 #8d6e63
+Mathias (dark): bg #000000, text #cacaca, accents #e52222 #fc951e #5555ff #a6e32d #67d9f0 #c48dff #fa2573 #721111
+Measured Dark (dark): bg #00211f, text #dcdcdc, accents #ce7e8e #dca37c #bfac4e #56c16f #62c0be #88b0da #b39be0 #d89aba
+Medallion (dark): bg #1d1808, text #aea578, accents #b54c00 #d2bd25 #abb8ff #7c8a16 #906b25 #606baf #8b5990 #5a2600
+Mellow Purple (dark): bg #1e0528, text #ffeeff, accents #00d9e9 #aa00a3 #955ae7 #05cb0d #b900b1 #550068 #8991bb #4d6fff
+Mezcal (dark): bg #13110e, text #e0d8c8, accents #da6e54 #d9a441 #a8b84a #6fc8ae #8aa6c0 #c28aa8 #4e462c
+Miami (dark): bg #000000, text #f7f1ff, accents #ff4c8b #ff926c #ffd84c #7fffd4 #47cfff #00ffa8 #d36cff #a65f46
+Mission Brogue (dark): bg #283139, text #93a5b4, accents #efa9a9 #f2db78 #e0b88a #8cd4b0 #93dfec #a2c5fd #ccb7db #8e9ecb
+Misterioso (dark): bg #2d3743, text #bebebd, accents #ff4242 #ffad29 #23d7d7 #74af68 #338f86 #9413e5 #7f2121
+Mocha (dark): bg #3b3228, text #d0c8c6, accents #cb6077 #d28b71 #f4bc87 #beb55b #7bbda4 #8ab3b5 #a89bb9 #bb9584
+Molokai (dark): bg #121212, text #a1a1a1, accents #fa2573 #dfd460 #00afff #97e123 #42a7cf #0f7fcf #8700ff #7d1239
+Mona Lisa (dark): bg #110b0d, text #dab14e, accents #9b281b #c26e27 #9eb2b3 #626132 #588056 #515b5c #9b1d29 #4d140d
+Monokai (dark): bg #272822, text #f8f8f2, accents #f92672 #fd971f #f4bf75 #a6e22e #a1efe4 #66d9ef #ae81ff #cc6633
+Monokai Vivid (dark): bg #121212, text #dfdfdf, accents #fa2834 #fec50a #fef20a #97e123 #01b6ed #0442fe #f800f8 #7d141a
+Moonlight (dark): bg #212337, text #a3ace1, accents #ff5370 #f67f81 #ffc777 #2df4c0 #04d1f9 #40ffff #b994f1 #ecb2f0
+Mountain (dark): bg #0f0f0f, text #cacaca, accents #ac8a8c #ceb188 #aca98a #8aac8b #8aabac #8f8aac #ac8aac
+Nebula (dark): bg #22273b, text #a4a6a9, accents #777abc #94929e #4f9062 #6562a8 #226f68 #4d6bb6 #716cae #8c70a7
+Neovim Dark (dark): bg #14161b, text #e0e2ea, accents #ffc0b9 #ffa500 #fce094 #b3f6c0 #8cf8f7 #a6dbff #ffcaff #cd853f
+Night Lion V1 (dark): bg #000000, text #a1a1a1, accents #bb0000 #f2f067 #5555ff #5ede8f #00d9df #266ad7 #bb00bb #5d0000
+Night Lion V2 (dark): bg #171717, text #a1a1a1, accents #bb0000 #f2f067 #62cae7 #03f622 #00d9df #63d0f0 #ce6fda #5d0000
+Noche (dark): bg #0c0e16, text #cbd4ec, accents #e2727e #82a6e0 #d8c062 #7cc596 #6dd8d0 #7aa0e8 #b79ae0 #3a4260
+Nocturnal Winter (dark): bg #0d0d17, text #dcdcdc, accents #f12d52 #f5f079 #6095fe #08cd7d #09c87a #3081df #fe2a6c #781629
+Nord (dark): bg #2e3440, text #e5e9f0, accents #bf616a #d08770 #ebcb8b #a3be8c #88c0d0 #81a1c1 #b48ead #5e81ac
+Nova (dark): bg #3c4c55, text #c5d4dd, accents #83afe5 #7fc1ca #a8ce93 #f2c38f #9a93e1
+Obsidian (dark): bg #273032, text #a1a1a1, accents #a50001 #fecc22 #a0d6ff #00bb00 #00bbbb #399bda #bb00bb #520000
+Ocean (dark): bg #2b303b, text #c0c5ce, accents #bf616a #d08770 #ebcb8b #a3be8c #96b5b4 #8fa1b3 #b48ead #ab7967
+Oceanic Material (dark): bg #1c262b, text #989898, accents #ee2a29 #fee92e #53a4f3 #3fa33f #16aec9 #1d80ef #8800a0 #771514
+OceanicNext (dark): bg #1b2b34, text #c0c5ce, accents #ec5f67 #f99157 #fac863 #99c794 #5fb3b3 #6699cc #c594c5 #ab7967
+Ocote (dark): bg #14100c, text #e7dcc6, accents #e8635a #e8843a #e8b43a #7dc97a #6dd8c8 #82a6e0 #c58ae0 #4a3e2c
+Ollie (dark): bg #212024, text #7e7789, accents #ab2e30 #ab4200 #4487ff #31ab60 #1fa5ab #2c56ab #af8427 #551718
+One Black (dark): bg #000000, text #abb2bf, accents #e05561 #d18f52 #e6b965 #8cc265 #42b3c2 #4aa5f0 #c162de #bf4034
+One Dark (dark): bg #282c34, text #abb2bf, accents #e05561 #d18f52 #e6b965 #8cc265 #42b3c2 #4aa5f0 #c162de #bf4034
+One Half Light (dark): bg #2a2b32, text #cfd0d2, accents #e45649 #c08400 #c0aa00 #4fa14f #0996b3 #0084bc #a625a4 #722b24
+OneDark (dark): bg #282c34, text #abb2bf, accents #e06c75 #d19a66 #e5c07b #98c379 #56b6c2 #61afef #c678dd #be5046
+OneDark Dark (dark): bg #000000, text #abb2bf, accents #ef596f #d19a66 #e5c07b #89ca78 #2bbac5 #61afef #d55fde #be5046
+Operator Mono Dark (dark): bg #191919, text #c0c4c0, accents #ca372d #d4d697 #89d3f6 #4d7b3a #72d4c6 #4387cf #b86cb4 #651b16
+Oslo (dark): bg #3f4451, text #abb2bf, accents #e05561 #d8725a #d18f52 #8cc265 #42b3c2 #4aa5f0 #c162de #a26257
+Outrun Dark (dark): bg #00002a, text #d0d0fa, accents #ff4242 #fc8d28 #f3e877 #59f176 #0ef0f0 #66b0ff #f10596 #f003ef
+Oxocarbon Dark (dark): bg #161616, text #f2f4f8, accents #ee5396 #ff7eb6 #ff6f00 #42be65 #3ddbd9 #33b1ff #be95ff #82cfff
+PaperColor Dark (dark): bg #1c1c1c, text #9e9e9e, accents #ff5faf #d7af5f #ffaf00 #5faf5f #00afaf #5fafd7 #af87d7 #af005f
+Paraiso (dark): bg #2f1e2e, text #a39e9b, accents #ef6155 #f99b15 #fec418 #48b685 #5bc4bf #06b6ef #815ba4 #e96ba8
+Paris (dark): bg #1a0a30, text #f7f1ff, accents #fc618d #fca37a #fce566 #7bd88f #a3f3ff #c4bdff #ad6d60
+Pasque (dark): bg #271c3a, text #dedcdf, accents #a92258 #918889 #804ead #c6914b #7263aa #8e7dc6 #953b9d #59325c
+Pastelón de Amarillos Dark (dark): bg #180d18, text #ffe0a3, accents #ff646a #f99a32 #ffc84a #3ccb83 #35c4b6 #5a9fe6 #d978cf #e2764a
+Paul Millr (dark): bg #000000, text #a5a5a5, accents #ff0000 #e7bf00 #709aed #79ff0f #66ccff #386bd7 #b349be #7f0000
+Pencil Dark (dark): bg #212121, text #b3b3b3, accents #c30771 #a89c14 #20bbfc #10a778 #20a5ba #008ec4 #523c79 #610338
+Penumbra Dark (dark): bg #2c2e31, text #8b8b8b, accents #ba616a #b3763e #948a1d #4f9158 #008986 #0081b4 #7176ae #9c67a1
+Penumbra Dark Contrast Plus (dark): bg #1d2024, text #999999, accents #cd6b76 #c58145 #a39720 #58a061 #009894 #008fc6 #7d82c0 #ac72b2
+Penumbra Dark Contrast Plus Plus (dark): bg #101317, text #a9a9a9, accents #e17782 #d88f4c #b4a724 #62b06c #00a8a4 #009edb #8a90d4 #be7fc4
+PhD (dark): bg #061229, text #b8bbc2, accents #d07346 #f0a000 #fbd461 #99bf52 #72b9bf #5299bf #9989cc #b08060
+Pico (dark): bg #000000, text #5f574f, accents #ff004d #ffa300 #fff024 #00e756 #29adff #83769c #ff77a8 #ffccaa
+Pnevma (dark): bg #1c1c1c, text #aeaead, accents #a36666 #d7af87 #a1bdce #90a57d #8adbb4 #7fa5bd #c79ec4 #513333
+Pop (dark): bg #000000, text #d0d0d0, accents #eb008a #f29333 #f8ca12 #37b349 #00aabb #0e5a94 #b31e8d #7a2d00
+Porple (dark): bg #292c36, text #d8d8d8, accents #f84547 #d28e5d #efa16b #95c76f #64878f #8485ce #b74989 #986841
+Praha (dark): bg #1a1a1a, text #ffffff, accents #ff5555 #ff9c7c #ffe4a3 #b8e6a0 #8be9fd #bd93f9 #ff9aa2 #af6e5a
+Precious Dark Eleven (dark): bg #1c1e20, text #b8b7b6, accents #ff8782 #ea9755 #d0a543 #95b658 #42bda7 #68b0ee #b799fe #f382d8
+Precious Dark Fifteen (dark): bg #23262b, text #bab9b6, accents #ff8782 #e99857 #cfa546 #95b659 #42bda7 #66b0ef #b799ff #f382d8
+Primer Dark (dark): bg #010409, text #b1bac4, accents #ff7b72 #f0883e #d29922 #3fb950 #a5d6ff #58a6ff #f778ba #bd561d
+Primer Dark Dimmed (dark): bg #1c2128, text #909dab, accents #f47067 #e0823d #c69026 #57ab5a #96d0ff #539bf5 #e275ad #ae5622
+Pro (dark): bg #000000, text #a8a8a8, accents #990000 #999900 #0000ff #00a600 #00a6b2 #1f08db #b200b2 #4c0000
+Purple Rain (dark): bg #20084a, text #d3d4d4, accents #ff260d #ffc400 #00a5ff #9ae204 #00ddef #00a1f9 #805bb5 #7f1306
+Purpledream (dark): bg #100510, text #ddd0dd, accents #ff1d0d #ccae14 #f000a0 #14cc64 #0075b0 #00a0f0 #b000d0 #6a2a3c
+Purplepeter (dark): bg #2a1a4a, text #c38e69, accents #ff786c #efdeab #79daed #98b481 #b98cff #66d9ef #e68ecd #7f3c36
+Qualia (dark): bg #101010, text #c0c0c0, accents #efa6a2 #a3b8ef #e6a3dc #80c990 #c8c874 #50cacd #e0af85 #808080
+Railscasts (dark): bg #2b2b2b, text #e6e1dc, accents #da4939 #cc7833 #ffc66d #a5c261 #519f50 #6d9cbe #b6b3eb #bc9458
+Rebecca (dark): bg #292a44, text #f1eff8, accents #a0a0c5 #efe4a1 #ae81ff #6dfedf #8eaee0 #2de0a7 #7aa5ff #ff79c6
+Red Alert (dark): bg #762423, text #aaaaaa, accents #d52e4d #beb86b #65a9f0 #71be6b #6bbeb8 #479bed #e878d6 #6a1726
+Red Planet (dark): bg #222222, text #a4998c, accents #8c3432 #e8bf6a #60827e #728271 #5b8390 #69809e #896492 #461a19
+Red Sands (dark): bg #79241e, text #a1a1a1, accents #ff3f00 #e7b000 #0071ae #00bb00 #00bbbb #0071ff #bb00bb #7f1f00
+Rippedcasts (dark): bg #2b2b2b, text #a8a8a8, accents #cdaf95 #bfbb1f #86bdc9 #a7ff60 #59647e #75a5b0 #ff73fd #66574a
+Rosé Pine (dark): bg #191724, text #e0def4, accents #eb6f92 #f6c177 #ebbcba #31748f #9ccfd8 #c4a7e7 #524f67
+Rosé Pine Moon (dark): bg #232136, text #e0def4, accents #eb6f92 #f6c177 #ea9a97 #3e8fb0 #9ccfd8 #c4a7e7 #56526e
+Royal (dark): bg #100814, text #49425a, accents #90274b #b49d27 #8fb9f9 #23801c #8aaabd #6480af #664d96 #481325
+SAGA (dark): bg #05080a, text #dce2f7, accents #ffd4e9 #fbcbae #fbebc8 #f7ddff #c5edc1 #c9fff7 #dcc3f9 #f6dddd
+Sandcastle (dark): bg #282c34, text #a89984, accents #83a598 #a07e3b #528b8b #d75f5f #a87322
+Scarlet Protocol (dark): bg #1b153c, text #afafaf, accents #ff0051 #faf945 #6871ff #00dc84 #00c5c7 #0271b6 #c930c7 #7f0028
+Sea Shells (dark): bg #08131a, text #b79c7e, accents #d15023 #fca02f #1bbcdd #027c9b #50a3b5 #1e4950 #68d3f1 #682811
+Seafoam Pastel (dark): bg #243434, text #cacaca, accents #825d4d #ada16d #79c3cf #718c61 #719393 #4d7b82 #8a7167 #412e26
+Sequoia Monochrome Dark (dark): bg #0f1014, text #868690, accents #999eb2 #d3d5de #626983 #b6bac8 #7c829d
+Sequoia Moonlight Dark (dark): bg #0f1014, text #868690, accents #f58ee0 #9898a6 #8eb6f5 #ffbb88 #c58fff
+Sequoia Retro Dark (dark): bg #0f1014, text #868690, accents #829fa7 #da674b #648f68 #a27e57 #5c87a4
+Serendipity Midnight (dark): bg #151726, text #dee0ef, accents #ee8679 #a78bfa #5ba2d0 #f8d2c9 #94b8ff
+Serendipity Sunset (dark): bg #202231, text #dee0ef, accents #d1918f #a392dc #709bbd #d6b4b4 #a0b6e8
+Seti UI (dark): bg #151718, text #d6d6d6, accents #cd3f45 #db7b55 #e6cd69 #9fca56 #55dbbe #55b5db #a074c4 #8a553f
+ShadeSmear Dark (dark): bg #232323, text #dbdbdb, accents #cc5450 #a64270 #307878 #71983b #c57d42 #376388 #d7ab54 #6d6d6d
+Shades of Purple (dark): bg #1e1e3f, text #c7c7c7, accents #d90429 #f92a1c #ffe700 #3ad900 #00c5c7 #6943ff #ff2c70 #79e8fb
+Shaman (dark): bg #001014, text #3d5053, accents #b12f2c #5d8aa9 #61d4b9 #00a940 #5c7e19 #449985 #00599c #581716
+Silk Dark (dark): bg #0e3c46, text #c7dbdd, accents #fb6953 #fcab74 #fce380 #73d8ad #3fb2b9 #46bddd #756b8a #9b647b
+Slate (dark): bg #212121, text #42d3e8, accents #e1a7bf #c4c9bf #79afd2 #80d778 #14ab9c #254a49 #a380d3 #70535f
+Sleepy Hollow (dark): bg #121213, text #968684, accents #b93934 #b45600 #8085ef #90773e #8eaea9 #5e62b4 #a07c7b #5c1c1a
+Smyck (dark): bg #1b1b1b, text #969696, accents #b74131 #c4a400 #8dcff0 #7da900 #207383 #62a3c4 #b98acc #5b2018
+Snazzy (dark): bg #282a36, text #e2e4e5, accents #ff5c57 #ff9f43 #f3f99d #5af78e #9aedfe #57c7ff #ff6ac1 #b2643c
+Solar Flare (dark): bg #18262f, text #a6afb8, accents #ef5253 #e66b2b #e4b51c #7cc844 #52cbb0 #33b5e1 #a363d5 #d73c9a
+Solarized Dark (dark): bg #002b36, text #93a1a1, accents #dc322f #cb4b16 #b58900 #859900 #2aa198 #268bd2 #6c71c4 #d33682
+Solarized Dark Higher Contrast (dark): bg #001e26, text #aec2ba, accents #d01b24 #a57705 #178dc7 #6bbe6c #259185 #2075c7 #c61b6e #680d12
+Solarized Dark Patched (dark): bg #001e26, text #c0c0b0, accents #d01b24 #a57705 #708183 #728905 #259185 #2075c7 #c61b6e #680d12
+Space Gray Eighties (dark): bg #212121, text #c7c6c2, accents #ec5f67 #fdc253 #4d83d0 #80a763 #57c2c0 #5485c0 #bf83c0 #762f33
+Space Gray Eighties Dull (dark): bg #212121, text #9a9fa6, accents #b14956 #c6725a #5485c0 #91b377 #7fcccb #7b8fa4 #a5779e #58242b
+Spaceduck (dark): bg #16172d, text #ecf0c1, accents #e33400 #e39400 #f2ce00 #5ccc96 #00a3cc #7a5ccc #b3a1e6 #ce6f8f
+Spacedust (dark): bg #0a1e24, text #cdc7a6, accents #e35a00 #e3cd7b #67a0cd #5cab96 #06afc7 #0e548b #712d00
+Spacemacs (dark): bg #1f2022, text #a3a3a3, accents #f2241f #ffa500 #b1951d #67b11d #2d9574 #4f97d7 #a31db1 #b03060
+Sparky (dark): bg #072b31, text #f4f5f0, accents #ff585d #ff8f1c #fbdd40 #78d64b #2dccd3 #4698cb #d59ed7 #9b704d
+Spiderman (dark): bg #1b1d1e, text #d3d3cd, accents #e60712 #e24655 #1d4fff #e22828 #3255ff #2b3fff #2435db #730309
+Square (dark): bg #1a1a1a, text #bababa, accents #e9897c #ecebbe #b6defb #b6377d #c9caec #a9cdeb #75507b #74443e
+Stella (dark): bg #2b213c, text #998bad, accents #c79987 #8865c6 #c7c691 #acc79b #9bc7bf #a5aad4 #c594ff #c7ab87
+Stranger Theme Dimension X (dark): bg #1e1a1a, text #e8d5d5, accents #ff6b6b #d19a66 #8fae7e #7fb5b0 #c678dd #ff55aa #d74343
+Stranger Theme Hawkins (dark): bg #2c2218, text #e8dcc8, accents #bf616a #d08770 #ebcb8b #a3be8c #88c0d0 #81a1c1 #b48ead #a85f48
+Stranger Theme Starcourt (dark): bg #1a1a2e, text #eaeaea, accents #ff6b6b #ffb347 #ffd700 #00fa9a #00ced1 #ba55d3 #ff1493 #d78b1f
+Stranger Theme The Lab (dark): bg #1a1d26, text #e0e5ec, accents #ff4136 #ff851b #ffdc00 #2ecc40 #39cccc #7fdbff #b10dc9 #d75d00
+Stranger Theme Tigers (dark): bg #181e18, text #f5f5f5, accents #cc6666 #de935f #f0c674 #b5bd68 #8abeb7 #81a2be #b294bb #b66b37
+Stranger Theme Upside Down (dark): bg #0d1117, text #f8f8f2, accents #e06c75 #d19a66 #e5c07b #98c379 #56b6c2 #61afef #c678dd #a9723e
+Summerfruit Dark (dark): bg #151515, text #d0d0d0, accents #ff0086 #fd8900 #aba800 #00c918 #1faaaa #3777e6 #ad00a1 #cc6633
+Sundried (dark): bg #1a1818, text #a9a9a7, accents #a6463d #9c5f2a #7898f7 #577644 #9c814e #485a98 #854551 #53231e
+Swamp Dark (dark): bg #242015, text #d2c3a4, accents #db930d #ebe0bb #a82d56 #7a7653 #c1666b #91506c #61a0a8
+Synth Midnight Terminal Dark (dark): bg #050608, text #c1c3c4, accents #b53b50 #ea770d #c9d364 #06ea61 #42fff9 #03aeff #ea5ce2 #cd6320
+Tango (dark): bg #2e3436, text #d3d7cf, accents #cc0000 #ef2929 #c4a000 #4e9a06 #06989a #3465a4 #75507b #34e2e2
+Terracotta Dark (dark): bg #241d1a, text #b8a59d, accents #f6998f #ffa888 #ffc37a #b6c68a #c0bcdb #b0a4c3 #d8a2b0 #f1ae97
+Thayer Bright (dark): bg #1b1d1e, text #adada9, accents #f92672 #f3fd21 #3f78ff #4df740 #37c8b4 #2656d6 #8c54fe #7c1339
+The Hulk (dark): bg #1b1d1e, text #b6b6b1, accents #259d1a #62e456 #4f6a95 #13ce2f #378ca9 #2424f4 #641e73 #124e0d
+Tinta (dark): bg #101012, text #d8d6d0, accents #d0726a #e8843a #c8b86a #9aa890 #80b8b4 #8a9ab0 #b0a0b8 #4a4a50
+Tokio (dark): bg #1c1c1d, text #f7f1ff, accents #fc618d #fca37a #fce566 #7bd88f #5ad4e6 #fd9353 #948ae3 #ae7459
+Tokyo City Dark (dark): bg #171d23, text #d8e2ec, accents #f7768e #ff9e64 #b7c5d3 #9ece6a #89ddff #7aa2f7 #bb9af7
+Tokyo City Terminal Dark (dark): bg #171d23, text #d8e2ec, accents #d95468 #ff9e64 #ebbf83 #8bd49c #70e1e8 #539afc #b62d65 #dd9d82
+Tokyo Night Dark (dark): bg #1a1b26, text #a9b1d6, accents #c0caf5 #a9b1d6 #0db9d7 #9ece6a #b4f9f8 #2ac3de #bb9af7 #f7768e
+Tokyo Night Moon (dark): bg #222436, text #828bb8, accents #ff757f #ffc777 #ffdf77 #c3e88d #86e1fc #82aaff #fca7ea #c53b53
+Tokyo Night Storm (dark): bg #24283b, text #a9b1d6, accents #c0caf5 #a9b1d6 #0db9d7 #9ece6a #b4f9f8 #2ac3de #bb9af7 #f7768e
+Tokyo Night Terminal Dark (dark): bg #16161e, text #787c99, accents #f7768e #ff9e64 #e0af68 #41a6b5 #7dcfff #7aa2f7 #bb9af7 #d18616
+Tokyo Night Terminal Storm (dark): bg #24283b, text #787c99, accents #f7768e #ff9e64 #e0af68 #41a6b5 #7dcfff #7aa2f7 #bb9af7 #d18616
+Tokyodark (dark): bg #11121d, text #a0a8cd, accents #ee6d85 #f6955b #d7a65f #95c561 #9fbbf3 #7199ee #a485dd #773440
+Tokyodark Terminal (dark): bg #11121d, text #a0a8cd, accents #ee6d85 #f6955b #d7a65f #95c561 #38a89d #7199ee #a485dd #773440
+Tomorrow Night (dark): bg #1d1f21, text #c5c8c6, accents #cc6666 #de935f #f0c674 #b5bd68 #8abeb7 #81a2be #b294bb #a3685a
+Tomorrow Night Eighties (dark): bg #2d2d2d, text #cccccc, accents #f2777a #f99157 #ffcc66 #99cc99 #66cccc #6699cc #cc99cc #a3685a
+Toy Chest (dark): bg #23364a, text #27b684, accents #be2d26 #da8e26 #33a5d9 #199171 #35a08f #325d96 #8a5ddb #5f1613
+Treehouse (dark): bg #191919, text #695d47, accents #b1270e #a9810b #85cfec #44a900 #b2591d #578499 #96363c #581307
+Twilight (dark): bg #1e1e1e, text #a7a7a7, accents #cf6a4c #cda869 #f9ee98 #8f9d6a #afc4db #7587a6 #9b859d #9b703f
+Ubuntu (dark): bg #300a24, text #b3b7b0, accents #cc0000 #c4a000 #729fcf #4e9a06 #06989a #3465a4 #75507b #660000
+Ultra Violet (dark): bg #242728, text #c1c2c2, accents #ff0090 #fff727 #7febff #b5ff00 #0effbb #47dffb #d630ff #7f0048
+Under The Sea (dark): bg #001015, text #3d5053, accents #b12f2c #58809c #61d4b9 #00a940 #5c7e19 #449985 #00599c #581716
+Unikitty Dark (dark): bg #2e2a31, text #bcbabe, accents #d8137f #d65407 #dc8a0e #17ad98 #149bda #796af5 #bb60ea #c720ca
+Unikitty Reversible (dark): bg #2e2a31, text #c3c2c4, accents #d8137f #d65407 #dc8a0e #17ad98 #149bda #7864fa #b33ce8 #d41acd
+UwUnicorn (dark): bg #241b26, text #eed5d9, accents #877bb6 #de5b44 #a84a73 #c965bf #9c5fce #6a9eb5 #78a38f #a3a079
+Valua (dark): bg #131f1f, text #98c1a3, accents #d7586e #e6b466 #dfe754 #59d678 #76dbd2 #4ed2d2 #a874e0 #c05a8f
+Vesper (dark): bg #101010, text #b7b7b7, accents #de6e6e #dab083 #ffc799 #5f8787 #60a592 #8eaaaa #d69094 #876c4f
+Vibrant Ink (dark): bg #000000, text #cdcdcd, accents #ff6600 #ffcc00 #0000ff #ccff04 #44b3cc #9933cc #7f3300
+Violet Dark (dark): bg #1b1d1f, text #a7a59f, accents #c94c22 #b4881d #2075c7 #85981c #32a198 #2e8bce #d13a82 #642611
+Warm Neon (dark): bg #3f3f3f, text #dcc9ba, accents #e24345 #dae145 #7a90d5 #38b139 #29bad3 #4260c5 #f81ffb #712122
+Wez (dark): bg #000000, text #aeaeae, accents #cc5555 #cdcd55 #5555ff #55cc55 #7acaca #5455cb #cc55cc #662a2a
+Wild Cherry (dark): bg #1f1626, text #bfe1d8, accents #d94085 #ffd16f #2f8bb9 #2ab250 #c1b8b7 #883cdc #ececec #6c2042
+Windows 10 (dark): bg #0c0c0c, text #cccccc, accents #e74856 #c19c00 #f9f1a5 #16c60c #61d6d6 #3b78ff #b4009e #13a10e
+Windows 95 (dark): bg #000000, text #a8a8a8, accents #fc5454 #a85400 #fcfc54 #54fc54 #54fcfc #5454fc #fc54fc #00a800
+Windows High Contrast (dark): bg #000000, text #c0c0c0, accents #fc5454 #808000 #fcfc54 #54fc54 #54fcfc #5454fc #fc54fc #008000
+Windows NT (dark): bg #000000, text #c0c0c0, accents #ff0000 #808000 #ffff00 #00ff00 #00ffff #0000ff #ff00ff #008000
+Wombat (dark): bg #171717, text #b2afa6, accents #ff605a #ead89c #a5c7ff #b1e869 #82fff6 #5da9f6 #e86aff #7f302d
+Woodland (dark): bg #231e18, text #cabcb1, accents #d35c5c #ca7f32 #e0ac16 #b7ba53 #6eb958 #88a4d3 #bb90e2 #b49368
+Wryan (dark): bg #101010, text #768488, accents #8c4665 #7c7c99 #477ab3 #287373 #31658c #395573 #5e468c #462332
+X (dark): bg #050505, text #f7f1ff, accents #fc618d #fca37a #fce566 #7bd88f #5ad4e6 #fd9353 #948ae3 #a66c51
+XCode Dusk (dark): bg #282b35, text #939599, accents #b21889 #786dc5 #438288 #df0002 #00a0be #790ead #c77c48
+Yesterday (dark): bg #1d1f21, text #d6d6d6, accents #c82829 #f5871f #eab700 #718c00 #3e999f #4271ae #8959a8 #7f2a1d
+Yesterday Bright (dark): bg #343d46, text #dfe1e8, accents #d54e53 #e78c45 #e7c547 #b9ca4a #70c0b1 #7aa6da #c397d8 #9a806d
+Yesterday Night (dark): bg #343d46, text #dfe1e8, accents #cc6666 #de935f #f0c674 #b5bd68 #8abeb7 #81a2be #b294bb #a3685a
+Zenbones (dark): bg #191919, text #b279a7, accents #3d3839 #e8838f #8bae68 #d68c67 #61abda #cf86c1 #65b8c1 #8e8e8e
+Zenburn (dark): bg #383838, text #dcdccc, accents #dca3a3 #dfaf8f #e0cf9f #5f7f5f #93e0e3 #7cb8bb #dc8cc3 #000000
+boo-shnickle (dark): bg #191914, text #bdbd97, accents #ffbfa5 #ffdc99 #fff299 #e7ff99 #bfffc5 #bfbfd9 #f2bfd9 #e5d6a6
+carbonfox (dark): bg #161616, text #f2f4f8, accents #ee5396 #3ddbd9 #08bdba #25be6a #33b1ff #78a9ff #be95ff #ff7eb6
+caroline (dark): bg #1c1213, text #a87569, accents #c24f57 #a63650 #f28171 #806c61 #6b6566 #684c59 #893f45
+darkmoss (dark): bg #171e1f, text #c7c7a5, accents #ff4658 #e6db74 #fdb11f #499180 #66d9ef #498091 #9bc0c8 #d27b53
+deep (dark): bg #080808, text #bcbcbc, accents #d60005 #d9bc25 #9fa8fe #1cd815 #4fd2d9 #5665fe #af51d9 #6b0002
+duskfox (dark): bg #232136, text #e0def4, accents #eb6f92 #ea9a97 #f6c177 #a3be8c #9ccfd8 #569fba #c4a7e7 #eb98c3
+eris (dark): bg #0a0920, text #606bac, accents #f768a3 #f78968 #f7d668 #a2faa8 #a2faf0 #258fc4 #c368f7 #b85600
+iA Dark (dark): bg #1a1a1a, text #cccccc, accents #d88568 #d86868 #b99353 #83a471 #7c9cae #8eccdd #b98eb2 #8b6c37
+lime (dark): bg #1a1a2f, text #818175, accents #ff662a #ff773a #ffd15e #8cd97c #4cad83 #2b926f #1b825f #b4d97c
+nightfox (dark): bg #192330, text #cdcecf, accents #c94f6d #f4a261 #dbc074 #81b29a #63cdcf #719cd6 #9d79d6 #d67ad2
+nordfox (dark): bg #2e3440, text #cdcecf, accents #bf616a #c9826b #ebcb8b #a3be8c #88c0d0 #81a1c1 #b48ead #bf88bc
+pandora (dark): bg #131213, text #f15c99, accents #b00b69 #ff9153 #ffcc00 #9ddf69 #714ca6 #008080 #a24030
+pinky (dark): bg #171517, text #f5f5f5, accents #ffa600 #00ff66 #20df6c #ff0066 #6600ff #00ffff #007fff #df206c
+selenized-black (dark): bg #181818, text #b9b9b9, accents #ed4a46 #e67f43 #dbb32d #70b433 #3fc5b7 #368aeb #a580e2 #eb6eb7
+selenized-dark (dark): bg #103c48, text #adbcbc, accents #fa5750 #ed8649 #dbb32d #75b938 #41c7b9 #4695f7 #af88eb #f275be
+standardized-dark (dark): bg #222222, text #c0c0c0, accents #e15d67 #fc804e #e1b31a #5db129 #21c992 #00a3f2 #b46ee0 #b87d28
+summercamp (dark): bg #1c1810, text #736e55, accents #e35142 #fba11b #f2ff27 #5ceb5a #5aebbc #489bf0 #ff8080 #f69be7
+tarot (dark): bg #0e091d, text #aa556f, accents #c53253 #ea4d60 #ff6565 #a68e5a #8c9785 #6e6080 #a45782 #984d51
+tender (dark): bg #282828, text #eeeeee, accents #f43753 #dc9656 #ffc24b #c9d05c #73cef4 #b3deef #d3b987 #a16946
+terafox (dark): bg #152528, text #e6eaea, accents #e85c51 #ff8349 #fda47f #7aa4a1 #a1cdd8 #5a93aa #ad5c7c #cb7985
+vice (dark): bg #17191e, text #8b9cbe, accents #ff29a8 #85ffe0 #f0ffaa #0badff #8265ff #00eaff #00f6d9 #ff3d81
+vulcan (dark): bg #041523, text #5b778c, accents #818591 #9198a3 #adb4b9 #977d7c

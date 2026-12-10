@@ -1,0 +1,139 @@
+3024 Day (light): bg #f7f7f7, text #928f8e, accents #db2d20 #fded02 #807d7c #01a252 #b5e4f4 #01a0e4 #a16a94 #6d1610
+Alucard (light): bg #fffbeb, text #1f1f1f, accents #cb3a2a #a34d14 #846e15 #14710a #036a96 #644ac9 #a3144d #792219
+Arroz con Dulce (light): bg #fff8e7, text #4a2c20, accents #a11d48 #a3470a #855500 #a2380c #98263e #5940a0 #8c1f68 #653221
+Atelier Cave Light (light): bg #efecf4, text #585260, accents #be4678 #aa573c #a06e3b #2a9292 #398bc6 #576ddb #955ae7 #bf40bf
+Atelier Dune Light (light): bg #fefbec, text #6e6b5e, accents #d73737 #b65611 #ae9513 #60ac39 #1fad83 #6684e1 #b854d4 #d43552
+Atelier Estuary Light (light): bg #f4f3ec, text #5f5e4e, accents #ba6236 #ae7313 #a5980d #7d9726 #5b9d48 #36a166 #5f9182 #9d6c7c
+Atelier Forest Light (light): bg #f1efee, text #68615e, accents #f22c40 #df5320 #c38418 #7b9726 #3d97b8 #407ee7 #6666ea #c33ff3
+Atelier Heath Light (light): bg #f7f3f7, text #695d69, accents #ca402b #a65926 #bb8a35 #918b3b #159393 #516aec #7b59c0 #cc33cc
+Atelier Lakeside Light (light): bg #ebf8ff, text #516d7b, accents #d22d72 #935c25 #8a8a0f #568c3b #2d8f6f #257fad #6b6bb8 #b72dd2
+Atelier Plateau Light (light): bg #f4ecec, text #585050, accents #ca4949 #b45a3c #a06e3b #4b8b8b #5485b6 #7272ca #8464c4 #bd5187
+Atelier Savanna Light (light): bg #ecf4ee, text #526057, accents #b16139 #9f713c #a07e3b #489963 #1c9aa0 #478c90 #55859b #867469
+Atelier Seaside Light (light): bg #f4fbf4, text #5e6e5e, accents #e6193c #87711d #98981b #29a329 #1999b3 #3d62f5 #ad2bee #e619c3
+Atelier Sulphurpool Light (light): bg #f5f7ff, text #5e6687, accents #c94922 #c76b29 #c08b30 #ac9739 #22a2c9 #3d8fd1 #6679cc #9c637a
+Ayu Light (light): bg #f8f9fa, text #5c6166, accents #f07171 #fa8d3e #f2ae49 #6cbf49 #4cbf99 #399ee6 #a37acc #e6ba7e
+Bluloco Light (light): bg #f7f7f7, text #38383a, accents #c80d41 #d44d16 #1085d9 #208839 #1e4d7a #1d44dd #6d1bed #640620
+Brush Trees (light): bg #e3efef, text #6d828e, accents #b38686 #d8bba2 #aab386 #87b386 #86b3b3 #868cb3 #b386b2 #b39f9f
+Builtin Light (light): bg #ffffff, text #a1a1a1, accents #bb0000 #bbbb00 #5555ff #00bb00 #00bbbb #0000bb #bb00bb #5d0000
+Builtin Solarized Light (light): bg #fdf6e3, text #b2b8ad, accents #dc322f #b58900 #839496 #859900 #2aa198 #268bd2 #d33682 #6e1917
+Builtin Tango Light (light): bg #ffffff, text #b3b7b0, accents #cc0000 #c4a000 #719ecf #4e9a05 #05989a #3464a4 #74507a #660000
+CLRS (light): bg #ffffff, text #9a9b9a, accents #f72729 #f96f1c #156ffe #32895c #32c2c0 #125ccf #9f00bc #7b1314
+Catppuccin Latte (light): bg #eff1f5, text #4c4f69, accents #d20f39 #fe640b #df8e1d #40a02b #179299 #1e66f5 #8839ef #dd7878
+Cerulean Signal Light (light): bg #f7f9fc, text #232b38, accents #b4233d #9a4f00 #6f6300 #17795e #00727e #006fa8 #a0007d #7a4e3c
+Charcoal Light (light): bg #cabda0, text #382e1b, accents #382e1b #110e06 #251e0f #4b3e26
+Chicago Day (light): bg #e8f0ea, text #364c40, accents #c60c30 #f9461c #968400 #009b3a #00a1de #522398 #e27ea6 #62361b
+Chinoiserie (light): bg #ffffff, text #4a4035, accents #c04851 #fb8b05 #d6a01d #428675 #2b73af #815c94 #c08eaf #945833
+Classic Light (light): bg #f5f5f5, text #303030, accents #ac4142 #d28445 #f4bf75 #90a959 #75b5aa #6a9fb5 #aa759f #8f5536
+Cupcake (light): bg #fbf1f2, text #8b8198, accents #d57e85 #ebb790 #dcb16c #a3b367 #69a9a7 #7297b9 #bb99b4 #baa58c
+Cupertino (light): bg #ffffff, text #404040, accents #c41a15 #eb8500 #826b28 #007400 #318495 #0000ff #a90d91
+Da One Paper (light): bg #faf0dc, text #181818, accents #de5d6e #ff9470 #b3684f #76a85d #64b5a7 #5890f8 #c173d1
+Da One White (light): bg #ffffff, text #181818, accents #de5d6e #ff9470 #b3684f #76a85d #64b5a7 #5890f8 #c173d1
+DanQing Light (light): bg #fcfefd, text #5a605d, accents #f9906f #b38a61 #f0c239 #8ab361 #30dff3 #b0a4e3 #cca4e3 #ca6924
+Default Light (light): bg #f8f8f8, text #383838, accents #ab4642 #dc9656 #f7ca88 #a1b56c #86c1b9 #7cafc2 #ba8baf #a16946
+Edge Light (light): bg #fafafa, text #474752, accents #db7070 #eba31a #ebcc1a #7c9f4b #509c93 #6587bf #b870ce
+Embers Light (light): bg #dbd6d1, text #433b32, accents #826d57 #828257 #6d8257 #57826d #576d82 #6d5782 #82576d #825757
+Equilibrium Gray Light (light): bg #f1f1f1, text #474747, accents #d02023 #bf3e05 #9d6f00 #637200 #007a72 #0073b5 #4e66b6 #c42775
+Equilibrium Light (light): bg #f5f0e7, text #43474e, accents #d02023 #bf3e05 #9d6f00 #637200 #007a72 #0073b5 #4e66b6 #c42775
+Everforest Light (Hard) (light): bg #fffbef, text #5c6a72, accents #f85552 #f57d26 #dfa000 #8da101 #35a77c #3a94c5 #df69ba #829181
+Everforest Light (Medium) (light): bg #fdf6e3, text #5c6a72, accents #f85552 #f57d26 #dfa000 #8da101 #35a77c #3a94c5 #df69ba #829181
+Everforest Light (Soft) (light): bg #f3ead3, text #5c6a72, accents #f85552 #f57d26 #dfa000 #8da101 #35a77c #3a94c5 #df69ba #829181
+Flexoki Light (light): bg #fffcf0, text #403e3c, accents #af3029 #bc5215 #ad8301 #66800b #24837b #205ea6 #5e409d #a02f6f
+Fruit Soda (light): bg #f1ecf1, text #515151, accents #fe3e31 #fe6d08 #f7e203 #47f74c #0f9cfd #2931df #611fce #b16f40
+Github (light): bg #ffffff, text #454c54, accents #cf222e #953800 #9a6700 #116329 #1b7c83 #0969da #8250df #a40e26
+Github Light Colorblind (light): bg #ffffff, text #454c54, accents #bc4c00 #953800 #9a6700 #0550ae #1b7c83 #0969da #8250df
+Github Light High Contrast (light): bg #ffffff, text #454c54, accents #a0111f #702c00 #603700 #024c1a #1b7c83 #0349b4 #622cbc #86061d
+Google Light (light): bg #ffffff, text #373b41, accents #cc342b #f96a38 #fba922 #198844 #3971ed #a36ac7
+Grayscale Light (light): bg #f7f7f7, text #464646, accents #7c7c7c #999999 #a0a0a0 #8e8e8e #868686 #686868 #747474 #5e5e5e
+Gruvbox Light (light): bg #fbf1c7, text #3c3836, accents #cc241d #d65d0e #d79921 #98971a #689d6a #458588 #b16286 #9d0006
+Gruvbox Material Light, Hard (light): bg #f9f5d7, text #654735, accents #c14a4a #c35e0a #b47109 #6c782e #4c7a5d #45707a #945e80 #e78a4e
+Gruvbox Material Light, Medium (light): bg #fbf1c7, text #654735, accents #c14a4a #c35e0a #b47109 #6c782e #4c7a5d #45707a #945e80 #e78a4e
+Gruvbox Material Light, Soft (light): bg #f2e5bc, text #654735, accents #c14a4a #c35e0a #b47109 #6c782e #4c7a5d #45707a #945e80 #e78a4e
+Gruvbox light, hard (light): bg #f9f5d7, text #504945, accents #9d0006 #af3a03 #b57614 #79740e #427b58 #076678 #8f3f71 #d65d0e
+Gruvbox light, medium (light): bg #fbf1c7, text #504945, accents #9d0006 #af3a03 #b57614 #79740e #427b58 #076678 #8f3f71 #d65d0e
+Gruvbox light, soft (light): bg #f2e5bc, text #504945, accents #9d0006 #af3a03 #b57614 #79740e #427b58 #076678 #8f3f71 #d65d0e
+Harmonic16 Light (light): bg #f7f9fb, text #405c79, accents #bf8b56 #bfbf56 #8bbf56 #56bf8b #568bbf #8b56bf #bf568b #bf5656
+Heetch Light (light): bg #feffff, text #5a496e, accents #f80059 #bd0152 #bd9701 #5bb66a #47f9f5 #5ba2b6 #8f6c97 #58425d
+Helsinki (light): bg #f8fafe, text #544d40, accents #1faa9e #268da6 #2e70ad #733d9a #bd4c3d #b55a0f #3e9d21 #1b6374
+Horizon Light (light): bg #fdf0ed, text #403c3d, accents #f7939b #f6661e #fbe0d9 #94e1b0 #dc3318 #da103f #1d8991 #e58c92
+Horizon Terminal Light (light): bg #fdf0ed, text #403c3d, accents #e95678 #f9cec3 #fadad1 #29d398 #59e1e3 #26bbd9 #ee64ac #f9cbbe
+Humanoid light (light): bg #f8f8f2, text #232629, accents #b0151a #ff3d00 #ffb627 #388e3c #008e8e #0082c9 #700f98 #b27701
+Kissa Latte (light): bg #f5f4f0, text #1f1c16, accents #9e3e3e #8f5d22 #7d6820 #387050 #287070 #3468a8 #6438a0 #943a68
+Lichen Chartreuse Light (light): bg #f5f7f2, text #2d302b, accents #a34740 #8b5d27 #506b29 #2f7462 #356569 #356e8a #6e5689 #8a4f67
+London (light): bg #ffffff, text #333333, accents #333333 #444444 #555555 #888888 #666666 #777777 #303030
+Lumina Aurora Light (light): bg #f2faf9, text #163236, accents #942a28 #985022 #9f6116 #026d43 #007386 #425b7a #754fa5 #894c84
+Lumina Canopy Light (light): bg #f1f9ef, text #1e3323, accents #860c2c #7b3c12 #905705 #337545 #007184 #046aa7 #65599e #864c82
+Lumina Cherenkov Light (light): bg #f5f8ff, text #1f2e53, accents #a32224 #b54a04 #a35f00 #227a3e #087181 #0a4fcc #7849c1 #90478a
+Lumina Dusk Light (light): bg #f6f3fe, text #2e2945, accents #872423 #8c491d #9e611b #357545 #007185 #3163ad #7b46a4 #874d82
+Lumina Ember Light (light): bg #f9f4ea, text #372b1e, accents #811d1d #864315 #a06116 #437329 #007285 #256b99 #6559a1 #96437b
+Lumina Espresso Light (light): bg #fcf0e3, text #39261b, accents #842120 #89461a #6d4e36 #15744d #007083 #2868a3 #7049a1 #864b81
+Lumina Harbor Light (light): bg #fbf5ec, text #1c2d4f, accents #8c1c1d #9f501d #a25f06 #19784d #046871 #0468a4 #6758a8 #8b499a
+Lumina Lagoon Light (light): bg #e9fafa, text #0b323b, accents #8f2121 #924918 #a1600d #2e6147 #006e71 #185ca9 #7153b5 #894984
+Lumina Nebula Light (light): bg #f8f4ff, text #2d2c46, accents #932222 #934916 #955b01 #007650 #016e90 #3f5777 #5d40b1 #894884
+Lumina Olive Light (light): bg #f7f6e5, text #302e16, accents #8a1f1f #a24113 #a16010 #30624e #006f83 #3264a3 #6355a0 #8e4c89
+Lumina Oxblood Light (light): bg #fef2f4, text #42222f, accents #9b2827 #9e511f #a1600a #237742 #087380 #3166a6 #6556a3 #82469d
+Lumina Parchment Light (light): bg #f9efda, text #352516, accents #912918 #654935 #2d7341 #006e81 #2e5fb0 #62559d #87418e
+Lumina Polaire Light (light): bg #f0f9fa, text #17323f, accents #882322 #8d481c #965a1c #327645 #06677c #3e5372 #6754bb #884c84
+Lumina Quartz Light (light): bg #f5f7fa, text #30353b, accents #7d2b28 #874c2a #9a642c #217550 #007092 #446894 #7653a5 #82527e
+Lumina Rayleigh Light (light): bg #edf8ff, text #1d2f47, accents #94171b #a14e14 #a35f00 #1e773b #056271 #0160a7 #7244a9 #8d4487
+Lumina Vitrail Light (light): bg #fcfaf4, text #0f141d, accents #752200 #4c1f00 #7c4700 #00490f #005b72 #1729b2 #49318e #62127e
+Madrid (light): bg #fafafa, text #1a1a1a, accents #990026 #923217 #8a6408 #007a28 #007a9e #4d2699 #662310
+Man Page (light): bg #fef49c, text #b2b2b2, accents #cc0000 #999900 #0000ff #00a600 #00a6b2 #0000b2 #b200b2 #660000
+Material Lighter (light): bg #fafafa, text #80cbc4, accents #ff5370 #f76d47 #ffb62c #91b859 #39adb5 #6182b8 #7c4dff #e53935
+Measured Light (light): bg #fdf9f5, text #292929, accents #ac1f35 #ad5601 #645a00 #0c680c #01716f #0158ad #6645c2 #a81a66
+Mexico Light (light): bg #f8f8f8, text #383838, accents #ab4642 #dc9656 #f79a0e #538947 #4b8093 #7cafc2 #96609e #a16946
+Neovim Light (light): bg #e0e2ea, text #14161b, accents #590008 #8b4513 #6b5300 #005523 #007373 #004c73 #470045 #a52a2a
+Night Owlish Light (light): bg #ffffff, text #585b5b, accents #d3423e #daaa01 #dac801 #2aa298 #08916a #4876d6 #403f53 #69211f
+Nord Light (light): bg #e5e9f0, text #2e3440, accents #99324b #ac4426 #9a7500 #4f894c #398eac #3b6ea8 #97365b #5272af
+One Light (light): bg #fafafa, text #383a42, accents #ca1243 #d75f00 #c18401 #50a14f #0184bc #4078f2 #a626a4 #986801
+Oxocarbon Light (light): bg #f2f4f8, text #525f70, accents #ff7eb6 #ee5396 #ff6f00 #42be65 #673ab7 #0f62fe #be95ff #803800
+Papel (light): bg #f5efe2, text #3a2e20, accents #c0392b #c25c1f #a8761a #5e7a28 #2a8a7a #2c6ca0 #9b4d8e #6e6353
+PaperColor Light (light): bg #eeeeee, text #5e5e5e, accents #d70000 #d75f00 #008700 #0087af #005f87 #8700af #af0000
+Pastelón de Amarillos (light): bg #fff4d6, text #432c3b, accents #bd3548 #ad570f #946400 #167451 #007270 #1e5da8 #8d3f89 #7c3528
+Pencil Light (light): bg #f1f1f1, text #b3b3b3, accents #c30771 #a89c14 #20bbfc #10a778 #20a5ba #008ec4 #523c79 #610338
+Penumbra Light (light): bg #efe8dd, text #8b8b8b, accents #bb626b #b4763e #958a1c #509259 #008a87 #0082b5 #7177b0 #9d68a2
+Piatto Light (light): bg #ffffff, text #515151, accents #b23771 #cd6f34 #cda434 #66781e #1e7878 #3c5ea8 #a454b2 #591b38
+Precious Light Warm (light): bg #fff5e5, text #4e5359, accents #b14745 #a25600 #876500 #557300 #0e7767 #246da5 #7a50c6 #a83f92
+Precious Light White (light): bg #ffffff, text #555555, accents #af4947 #a0570d #876500 #557301 #087767 #186daa #7b4ecb #a93e93
+Primer Light (light): bg #fafbfc, text #2f363d, accents #d73a49 #f66a0a #ffd33d #28a745 #79b8ff #0366d6 #ea4aaa #a04100
+Pro Light (light): bg #feffff, text #4f4f4f, accents #e4492b #c58e40 #c5c340 #50d048 #4ed1dd #3a75ff #ec65e7 #722415
+Rosé Pine Dawn (light): bg #faf4ed, text #575279, accents #b4637a #ea9d34 #d7827e #286983 #56949f #907aa9 #cecacd
+Sagelight (light): bg #f8f8f8, text #383838, accents #fa8480 #ffaa61 #ffdc61 #a0d2c8 #a2d6f5 #a0a7d2 #c8a0d2 #d2b2a0
+Sakura (light): bg #feedf3, text #564448, accents #df2d52 #f6661e #c29461 #2e916d #1d8991 #006e93 #5e2180 #ba0d35
+Sequoia Monochrome Light (light): bg #edeef2, text #282930, accents #525666 #50535e #2e3038 #454752 #5f6370
+Sequoia Moonlight Light (light): bg #edeef2, text #282930, accents #c94da8 #6a6a78 #4a85d4 #d9884a #9a5fd9
+Sequoia Retro Light (light): bg #edeef2, text #282930, accents #5f7982 #bf5238 #4a704e #8a6539 #456a82
+Serendipity Morning (light): bg #f6f7fb, text #3f4363, accents #c25a4d #785fd0 #2f7aab #e58678 #6288d8
+ShadeSmear Light (light): bg #dbdbdb, text #232323, accents #cc5450 #a64270 #307878 #71983b #c57d42 #376388 #d7ab54 #6d6d6d
+Shapeshifter (light): bg #f9f9f9, text #102015, accents #e92f2f #e09448 #dddd13 #0ed839 #23edda #3b48e3 #f996e2 #69542d
+Silk Light (light): bg #e9f1ef, text #385156, accents #cf432e #d27f46 #cfad25 #6ca38c #329ca2 #39aac9 #6e6582 #865369
+Solar Flare Light (light): bg #f5f7fa, text #586875, accents #ef5253 #e66b2b #e4b51c #7cc844 #52cbb0 #33b5e1 #a363d5 #d73c9a
+Solarized Light (light): bg #fdf6e3, text #586e75, accents #dc322f #cb4b16 #b58900 #859900 #2aa198 #268bd2 #6c71c4 #d33682
+Still Alive (light): bg #f0f0f0, text #4c383b, accents #d80000 #f0d848 #fff018 #30a860 #36d3ff #365eff #9036ff #140c0d
+Summerfruit Light (light): bg #ffffff, text #101010, accents #ff0086 #fd8900 #aba800 #00c918 #1faaaa #3777e6 #ad00a1 #cc6633
+Swamp Light (light): bg #f1e3d1, text #64513e, accents #d09700 #64513e #993333 #908d6a #bf7979 #9e5581 #75858c
+Synth Midnight Terminal Light (light): bg #dddfe0, text #28292a, accents #b53b50 #ea770d #c9d364 #06ea61 #42fff9 #03aeff #ea5ce2 #cd6320
+Tango Adapted (light): bg #feffff, text #4f4f4f, accents #ff0000 #ef9b00 #efca00 #59d500 #00d0d6 #00a1ff #c17ecb #7f0000
+Tango Half Adapted (light): bg #feffff, text #4f4f4f, accents #ff0000 #e28400 #e2bf00 #4cc300 #00bdc3 #008df5 #a86bb2 #7f0000
+Terminal Basic (light): bg #ffffff, text #a8a8a8, accents #990000 #999900 #0000ff #00a600 #00a6b2 #0000b2 #b200b2 #4c0000
+Terracotta (light): bg #efeae8, text #473731, accents #a75045 #bd6942 #ce943e #7a894a #847f9e #625574 #8d5968 #b07158
+Tokyo City Light (light): bg #fbfbfd, text #343b59, accents #8c4351 #965027 #4c505e #485e30 #34548a #5a4a78
+Tokyo City Terminal Light (light): bg #fbfbfd, text #28323a, accents #8c4351 #965027 #8f5e15 #33635c #0f4b6e #34548a #5a4a78 #7e5140
+Tokyo Night Light (light): bg #d5d6db, text #343b59, accents #343b58 #965027 #166775 #485e30 #3e6968 #34548a #5a4a78 #8c4351
+Tokyo Night Terminal Light (light): bg #d5d6db, text #4c505e, accents #8c4351 #965027 #8f5e15 #33635c #0f4b6e #34548a #5a4a78 #655259
+Tomorrow (light): bg #ffffff, text #373b41, accents #c82829 #f5871f #eab700 #718c00 #3e999f #4271ae #8959a8 #a3685a
+Unikitty (light): bg #ff7ad3, text #b9b1b8, accents #a80f20 #eeaa4b #eedf4b #bafc8b #6bd0bc #145fcd #ff36a2 #540710
+Unikitty Light (light): bg #ffffff, text #6c696e, accents #d8137f #d65407 #dc8a0e #17ad98 #149bda #775dff #aa17e6 #e013d0
+Violet Light (light): bg #fcf4dc, text #afaea9, accents #c94c22 #b4881d #2075c7 #85981c #32a198 #2e8bce #d13a82 #642611
+Windows 10 Light (light): bg #f2f2f2, text #767676, accents #c50f1f #f9f1a5 #c19c00 #13a10e #3a96dd #0037da #881798 #16c60c
+Windows 95 Light (light): bg #fcfcfc, text #545454, accents #a80000 #fcfc54 #a85400 #00a800 #00a8a8 #0000a8 #a800a8 #54fc54
+Windows High Contrast Light (light): bg #fcfcfc, text #545454, accents #800000 #fcfc54 #808000 #008000 #008080 #000080 #800080 #54fc54
+Windows NT Light (light): bg #ffffff, text #808080, accents #800000 #ffff00 #808000 #008000 #008080 #000080 #800080 #00ff00
+boo-shnickle-light (light): bg #ffffcc, text #5b5b49, accents #ffbfa5 #ffdc99 #fff299 #e7ff99 #bfffc5 #bfbfd9 #f2bfd9 #e5d6a6
+dawnfox (light): bg #faf4ed, text #575279, accents #b4637a #d7827e #ea9d34 #618774 #56949f #286983 #907aa9 #d685af
+dayfox (light): bg #f6f2ee, text #3d2b5a, accents #a5222f #955f61 #ac5402 #396847 #287980 #2848a9 #6e33ce #a440b5
+dirtysea (light): bg #e0e0e0, text #000000, accents #840000 #006565 #755b00 #730073 #007300 #000090
+emil (light): bg #efefef, text #313145, accents #f43979 #d22a8b #ff669b #0073a8 #2155d6 #471397 #6916b6 #8d17a5
+iA Light (light): bg #f6f6f6, text #181818, accents #9c5a02 #c43e18 #c48218 #38781c #2d6bb1 #48bac2 #a94598 #8b6c37
+selenized-light (light): bg #fbf3db, text #53676d, accents #cc1729 #bc5819 #a78300 #428b00 #00978a #006dce #825dc0 #c44392
+selenized-white (light): bg #ffffff, text #474747, accents #bf0000 #ba3700 #af8500 #008400 #009a8a #0054cf #6b40c3 #dd0f9d
+standardized-light (light): bg #ffffff, text #444444, accents #d03e3e #d7691d #ad8200 #31861f #00998f #3173c5 #9e57c2 #895025
