@@ -5,9 +5,9 @@
 
 Writes, one word per line:
 
-    random-pick/banks/words/nouns/<category>.txt
-    random-pick/banks/words/verbs/<category>.txt
-    random-pick/banks/words/adjectives/{descriptive,relational}.txt
+    shuffle/banks/words/nouns/<category>.txt
+    shuffle/banks/words/verbs/<category>.txt
+    shuffle/banks/words/adjectives/{descriptive,relational}.txt
 
 Which words are kept
   - single lowercase words of 3 letters or more (no proper nouns, no phrases);
@@ -31,7 +31,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL_DIR = ROOT / "random-pick"
+SKILL_DIR = ROOT / "shuffle"
 BANKS_DIR = SKILL_DIR / "banks" / "words"
 EXTRA_BLOCKLIST = ROOT / "tools" / "words_blocklist.txt"
 ALLOWLIST = ROOT / "tools" / "words_allowlist.txt"

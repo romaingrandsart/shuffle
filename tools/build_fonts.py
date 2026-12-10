@@ -7,12 +7,12 @@ Fetches only the METADATA.pb files of a pinned commit, keeps the families
 meant for the Latin alphabet, drops utility and overused fonts, and writes one
 bank per Google Fonts category, one family name per line:
 
-    random-pick/banks/fonts/{display,handwriting,monospace,sans-serif,serif}.txt
+    shuffle/banks/fonts/{display,handwriting,monospace,sans-serif,serif}.txt
 
 A family with two categories appears in both banks. Serif and sans-serif banks
 are meant for body text: titling variants (small caps, "Display"...) go to the
 display bank instead.
-To update the banks: change COMMIT, run again, then update random-pick/SOURCES.md.
+To update the banks: change COMMIT, run again, then update shuffle/SOURCES.md.
 This script is a development tool; it is not part of the published skill.
 """
 
@@ -23,7 +23,7 @@ from pathlib import Path
 
 REPO = "https://github.com/google/fonts.git"
 COMMIT = "1179807583d55291a13604e30b6affd988d08bb4"  # 2026-12-07
-BANKS_DIR = Path(__file__).resolve().parent.parent / "random-pick" / "banks" / "fonts"
+BANKS_DIR = Path(__file__).resolve().parent.parent / "shuffle" / "banks" / "fonts"
 CATEGORIES = {
     "DISPLAY": "display",
     "HANDWRITING": "handwriting",

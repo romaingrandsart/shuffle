@@ -1,9 +1,9 @@
 ---
-name: random-pick
-description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user asks for something original, unique, surprising, random or "not generic / not AI-looking", when asked to decide design or creative choices at random, and when starting an open-ended website, portfolio, landing page, game, story or naming task where the user left the style or theme free. Do not use when the user has already specified those choices.
+name: shuffle
+description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user says "shuffle", asks for something original, unique, surprising, random or "not generic / not AI-looking", when asked to decide design or creative choices at random, and when starting an open-ended website, portfolio, landing page, game, story or naming task where the user left the style or theme free. Do not use when the user has already specified those choices.
 ---
 
-# Random pick
+# Shuffle
 
 Left to yourself you converge: the same fonts, the same palette, the same layout, the same game. Choosing "randomly" in your head does not help, because that choice is not random either. This skill draws with the operating system's randomness. Your job is to **decide what to draw, accept what comes out, and make it work**.
 

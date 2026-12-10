@@ -6,14 +6,14 @@
 Downloads a pinned version of the source (so the build is reproducible), keeps
 the colors the source flags as "good name", and writes:
 
-    random-pick/banks/colors/family/<family>.txt   blue, brown, gray...
-    random-pick/banks/colors/tone/<tone>.txt       dark, muted, vivid, pale
-    random-pick/licenses/color-names-MIT.txt       the source license
+    shuffle/banks/colors/family/<family>.txt   blue, brown, gray...
+    shuffle/banks/colors/tone/<tone>.txt       dark, muted, vivid, pale
+    shuffle/licenses/color-names-MIT.txt       the source license
 
 Lines are "Name #rrggbb". Every color is in exactly one family AND one tone,
 both computed from its hex value (see family_of and tone_of).
 
-To update the bank: change COMMIT, run again, then update random-pick/SOURCES.md.
+To update the bank: change COMMIT, run again, then update shuffle/SOURCES.md.
 This script is a development tool; it is not part of the published skill.
 """
 
@@ -27,7 +27,7 @@ from pathlib import Path
 
 COMMIT = "3fbb7b5f5d2a7eaf97b76f2404711281445298d9"  # 2026-12-04
 BASE_URL = f"https://raw.githubusercontent.com/meodai/color-names/{COMMIT}"
-SKILL_DIR = Path(__file__).resolve().parent.parent / "random-pick"
+SKILL_DIR = Path(__file__).resolve().parent.parent / "shuffle"
 HEX = re.compile(r"^#[0-9a-f]{6}$")
 
 
