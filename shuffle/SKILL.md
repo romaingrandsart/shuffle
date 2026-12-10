@@ -1,6 +1,6 @@
 ---
 name: shuffle
-description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user says "shuffle", asks for something original, unique, surprising, random or "not generic / not AI-looking", when asked to decide design or creative choices at random, and when starting an open-ended website, portfolio, landing page, game, story or naming task where the user left the style or theme free. Do not use when the user has already specified those choices.
+description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user says "shuffle", asks for something original, unique, surprising, random or "not generic / not AI-looking", when asked to decide design or creative choices at random, and when starting an open-ended website, portfolio, landing page, game, story or naming task where the user left the style or theme free. Also use when the user wants to add or remove their own shuffle banks. Do not use when the user has already specified those choices.
 ---
 
 # Shuffle
@@ -10,7 +10,7 @@ Left to yourself you converge: the same fonts, the same palette, the same layout
 ## Workflow
 
 1. **Separate fixed from open.** Fixed: what the user asked for, the project's existing design system, accessibility, facts. Never draw those. Open: every choice you would otherwise make by habit (theme, structure, palette, fonts, tone, mechanics...). Write the open list down.
-2. **Choose a source for each open decision**: a bank (below), or a list you write yourself.
+2. **Choose a source for each open decision**: a bank, or a list you write yourself. Run `--list` once first: the user may have added banks of their own (`user_banks`, with their descriptions). Use them where they fit.
 3. **Draw everything in one call**, asking for exactly the number you will use.
 4. **Apply the results** and tell the user what was drawn.
 
@@ -46,6 +46,21 @@ Output is JSON, `{"draws": {"<source>": [items]}}`. Errors start with `error:`. 
 | `words/nouns/<category>` | animal, artifact-like `man-made`, `natural-object`, location, person, plant, food, substance, phenomenon, feeling, event... |
 | `words/verbs/<category>` | motion, creation, change, perception, contact, social... |
 | `words/adjectives` | descriptive and relational adjectives |
+
+## User banks
+
+The user can keep their own banks. They are stored in `~/.shuffle/banks/` (or `$SHUFFLE_HOME/banks/`), outside this skill, so updates do not erase them, and every agent on the machine shares them.
+
+```bash
+python3 <this skill's folder>/scripts/banks.py add NAME --description "What it is for" --from "a,b,c"
+python3 <this skill's folder>/scripts/banks.py add NAME --description "What it is for" --file items.txt
+python3 <this skill's folder>/scripts/banks.py remove NAME
+```
+
+- Add or remove a bank only when the user asks. Use their items as given; write the description in one line, so that you will know later when to draw from it.
+- Use `--file` if an item contains a comma.
+- `fonts/mine` joins the `fonts` folder: drawing from `fonts` then includes it.
+- Built-in banks cannot be removed or replaced. To change a user bank, edit its `.txt` file.
 
 ## Your own lists
 

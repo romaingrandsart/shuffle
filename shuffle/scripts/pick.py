@@ -13,13 +13,16 @@ the same favourites), so the draw is done here, outside the model.
 Each source is SOURCE[:N]: N items are drawn from it (default 1), all distinct.
 SOURCE is one of:
   - an inline list, if it contains a comma: "red,green,blue"
-  - a bank, if it is a valid bank name such as "colors" or "colors/warm"
+  - a bank, if it is a valid bank name such as "colors" or "fonts/serif"
     (read from banks/<name>.txt). A folder of banks is a bank too: "words" or
     "words/nouns" draws from all the banks inside it, each item counted once
   - otherwise a path to a text file (write "./list.txt" for the current folder)
 
 A trailing ":digits" is always read as the count, so write the count explicitly
 when the last item itself ends that way ("16:9,4:3":1).
+
+Banks come from two places, merged: the skill's own banks/ folder, and the
+user's ~/.shuffle/banks/ (set SHUFFLE_HOME to move it), managed with banks.py.
 
 Text files are one item per line. Blank lines are ignored and duplicate lines
 are merged. Inline items cannot contain commas: use a file for those.
@@ -31,13 +34,16 @@ Errors go to stderr as "error: ..." with exit code 2.
 
 import argparse
 import json
+import os
 import re
 import secrets
 import sys
 from pathlib import Path
 
-# Banks live next to the scripts folder: <skill>/banks/<name>.txt
+# Built-in banks live next to the scripts folder: <skill>/banks/<name>.txt
 BANKS_DIR = Path(__file__).resolve().parent.parent / "banks"
+# The user's banks live outside the skill, so that updating it never erases them.
+USER_BANKS_DIR = Path(os.environ.get("SHUFFLE_HOME") or Path.home() / ".shuffle") / "banks"
 # Bank names are lowercase words, optionally nested: "colors" or "colors/warm".
 BANK_NAME = re.compile(r"^[a-z0-9_-]+(/[a-z0-9_-]+)*$")
 
@@ -66,31 +72,53 @@ def load_source(name):
         return list(dict.fromkeys(item for item in items if item))
     if not BANK_NAME.match(name):
         return read_items(Path(name).expanduser())
-    path = BANKS_DIR / f"{name}.txt"
-    if path.is_file():
-        return read_items(path)
-    folder = BANKS_DIR / name
-    if folder.is_dir():
-        return read_folder(folder)
-    raise PickError(f"unknown bank '{name}' (run with --list to see the banks)")
+    items = load_bank(name)
+    if items is None:
+        raise PickError(f"unknown bank '{name}' (run with --list to see the banks)")
+    return items
 
 
-def read_folder(folder):
-    """The unique items of every bank in a folder and its subfolders."""
-    items = (item for path in sorted(folder.rglob("*.txt")) for item in read_items(path))
-    return list(dict.fromkeys(items))
+def load_bank(name):
+    """Unique items of everything found under a bank name, or None if nothing.
+
+    A name matches a bank file (<name>.txt) and/or a folder of banks, in both
+    the built-in and the user's banks.
+    """
+    paths = []
+    for root in (BANKS_DIR, USER_BANKS_DIR):
+        if (root / f"{name}.txt").is_file():
+            paths.append(root / f"{name}.txt")
+        if (root / name).is_dir():
+            paths.extend(sorted((root / name).rglob("*.txt")))
+    if not paths:
+        return None
+    return list(dict.fromkeys(item for path in paths for item in read_items(path)))
+
+
+def bank_names(root):
+    """Names of the banks and bank folders found under one root."""
+    names = set()
+    for path in root.rglob("*") if root.is_dir() else ():
+        name = path.relative_to(root).with_suffix("").as_posix()
+        if (path.is_dir() or path.suffix == ".txt") and BANK_NAME.match(name):
+            names.add(name)
+    return names
+
+
+def description_of(name):
+    """The one-line description of a user bank ('' if it has none)."""
+    path = USER_BANKS_DIR / f"{name}.md"
+    lines = path.read_text(encoding="utf-8-sig").strip().splitlines() if path.is_file() else []
+    return lines[0] if lines else ""
 
 
 def list_banks():
-    """Map each bank name, folders included, to its number of items."""
-    banks = {}
-    for path in BANKS_DIR.rglob("*"):
-        name = path.relative_to(BANKS_DIR).with_suffix("").as_posix()
-        if path.is_dir():
-            banks[name] = len(read_folder(path))
-        elif path.suffix == ".txt":
-            banks[name] = len(read_items(path))
-    return dict(sorted(banks.items()))
+    """All banks with their size, plus the user's banks with their description."""
+    names = sorted(bank_names(BANKS_DIR) | bank_names(USER_BANKS_DIR))
+    banks = {name: len(load_bank(name)) for name in names}
+    user_banks = {name: description_of(name) for name in sorted(bank_names(USER_BANKS_DIR))
+                  if (USER_BANKS_DIR / f"{name}.txt").is_file()}
+    return {"banks": banks, "user_banks": user_banks, "user_banks_folder": str(USER_BANKS_DIR)}
 
 
 # --- Drawing ----------------------------------------------------------------
@@ -133,7 +161,7 @@ def build_parser():
 
 def run(args):
     if args.list:
-        return {"banks": list_banks()}
+        return list_banks()
     if not args.sources:
         raise PickError("nothing to draw from: give a bank, a file or an inline list (or use --list)")
 
