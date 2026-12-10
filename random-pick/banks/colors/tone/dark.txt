@@ -1,0 +1,611 @@
+20000 Leagues Under the Sea #191970
+3AM Breakup #330404
+Abyssal #404c57
+Abyssal Waters #005765
+Acai #48295b
+Aegean Blue #1b416f
+After Dark #3c3535
+After Midnight #38393f
+Alligator Gladiator #444411
+Alone in the Dark #000066
+Ancient Pine #444b43
+Anthracite #28282d
+Arcane Red #6a2f2f
+Armadillo #484a46
+Arsenic #3b444b
+Artist’s Charcoal #37393e
+Asphalt #130a06
+Astral Nomad #203943
+Atlantic Navy #13336f
+Aubergine #372528
+Avocado Stone #4e3e1f
+Aztec #293432
+Azulado #211d49
+Back in Black #16141c
+Balsamico #130d07
+Barbera #8b031c
+Barolo #71000e
+Batch Brew #45392f
+Bats Cloak #1f1518
+Beet Red #7e203f
+Belladonna #220011
+Below the Surface #0a2f7c
+Beyond the Stars #0a3251
+Bitter Chocolate #4f2923
+Bitter Liquorice #262926
+Black #000000
+Black Box #0f282f
+Black Cherry #2c1620
+Black Chocolate #441100
+Black Hole #010203
+Black Knight #010b13
+Black Magic #4f4554
+Black Market #222244
+Black Metal #060606
+Black Olive #3b3c36
+Black Panther #424242
+Black Pearl #1e272c
+Black Sabbath #220022
+Black Sea Night #052462
+Black Sheep #0f0d0d
+Black Stallion #0e191c
+Black Truffle #463d3e
+Black Turmeric #2c4364
+Black Velvet #222233
+Black Wash #0c0c0c
+Black-Hearted #3e1825
+Blackberry #43182f
+Blackened Sun #77150e
+Blackmail #220066
+Blackn’t #020f03
+Blackout #0e0702
+Blood Brother #770011
+Blood of Zeus #640f09
+Bloodlust #6b1c1a
+Bloodthirsty #880011
+Blue Funk #2d4470
+Blue Hour #0034ab
+Blue Screen of Death #0033bb
+Blue Whale #1e3442
+Bluebell #333399
+Bluedgeons #324c64
+Bohemian Blue #0000aa
+Bonne Nuit #3a4866
+Bordeaux #7b002c
+Botanical Night #12403c
+Brick Red #8f1402
+British Racing Green #05480d
+Brown #653700
+Brown Coffee #4a2c2a
+Bruised Plum #3b1921
+Brunette #664238
+Buried Lust #772200
+Burned #520b00
+Burnt Coffee #271b10
+Busty Blue #3300cc
+Byzantine Robe #602f6b
+Café Noir #4b3621
+Call It a Night #42364c
+Cape Verde #01554f
+Capital Blue #1a4157
+Caponata #822a10
+Carbon #333333
+Carbon Fibre #2e2e2e
+Cascade Twilight #234893
+Castro #44232f
+Caviar #2b2c30
+Charcoal #343837
+Cherry Picking #620b15
+Chestnut #742802
+Child of the Night #220077
+Chinotto #554747
+Chocolate Castle #452207
+Chocolate Escape #623d2e
+Chocolate Fantasies #5c3612
+Chocolate Kiss #3c1421
+Chocolate Rush #4e1b0b
+Chocolate Truffle #612e32
+Cinder #242a2e
+Clairvoyant #480656
+Cloak and Dagger #550055
+Close but No Cigar #361d0a
+Coal Hard Truth #3b3b3d
+Coal Mine #220033
+Cobalt #030aa7
+Coco’s Black #1c1c1a
+Cola #3c2f23
+Cold and Dark #154250
+Cold Press Coffee #6c2e09
+Corbeau #111122
+Cosmic Bit Flip #001000
+Cosmic Explorer #551155
+Cotinga Purple #340059
+Couch #4e2a20
+Count Chocula #5e2d10
+Cover of Night #494e4f
+Cowboy #443736
+Creatures of the Night #3b193f
+Creole #393227
+Crow #180614
+Cuba Libre #73383c
+Cursed Black #131313
+Dampened Black #4a4747
+Dark #1b2431
+Dark & Stormy #353f51
+Dark Charcoal #333232
+Dark Crypt #3f4551
+Dark Dreams #332266
+Dark Eclipse #112244
+Dark Galaxy #0018a8
+Dark Knight #151931
+Dark Matter #110101
+Dark Moon #161718
+Dark Olive #373e02
+Dark Orchestra #251b19
+Dark Prom Queen #2b0f2e
+Dark Purple #35063e
+Dark Red #840000
+Dark Rift #060b14
+Dark Roast #4a2d2f
+Dark Rum #45362b
+Dark Sanctuary #3f012c
+Dark Sapphire #082567
+Dark Serpent #113311
+Dark Soul #112255
+Dark Space #414a4c
+Dark Veil #141311
+Dark Void #151517
+Darkest Dungeon #660011
+Darkest Forest #223311
+Darth Vader #27252a
+Dead Forest #434b4f
+Dead Pixel #3b3a3a
+Deadly Depths #111144
+Death by Chocolate #60443f
+Deep Blue #040273
+Deep Forest #3c463e
+Deep Forestial Escapade #335500
+Deep Green #02590f
+Deep Night #494c55
+Deep Pond #014420
+Deep Sea Base #2c2c57
+Deep Sea Nightmare #002366
+Deep Space Rodeo #332277
+Deep Space Royal #223382
+Deepest Nightmare #44413c
+Deepsea Kraken #082599
+Délicieux au Chocolat #412010
+Depths of Night #2c319b
+Depths of the Nile #253f4e
+Diesel #322c2b
+Dire Wolf #282828
+Do Not Disturb #363b43
+Donegal Green #115500
+Dragonfly #314a76
+Dramatic Blue #240093
+Dreamless Sleep #111111
+Drip Coffee #7a280a
+Drops of God #571e2f
+Duck Hunt #005800
+Dwarf Fortress #1d0200
+Dying Storm Blue #111166
+Ebony #313337
+Eclipse #3f3939
+Eclipse Elixir #1f2133
+Eggplant #430541
+Eigengrau #16161d
+Eight Ball #03050a
+Elegant Purple Gown #552367
+Elite Teal #133337
+Emerald Forest #224347
+Endless Galaxy #000044
+English Breakfast #441111
+English Walnut #3e2b23
+Espresso #4e312d
+Espresso Bar #5b3f34
+Espresso Macchiato #4f4744
+Eternal Darkness #1c2841
+Ethereal Espresso #3e2723
+Evening Magic #363e7d
+Everglade #264334
+Everlasting Night #000099
+Evil Cigar #522000
+Evil Empire #4c022f
+Evil Forces #770022
+Explorer of the Galaxies #3a1f76
+Extraviolet #661188
+Fabric of Space #341758
+Fading Horizon #442266
+Festive Bordeaux #6e0f12
+Fibonacci Blue #112358
+Film Noir #473933
+Flirt #7a2e4d
+Florida’s Alligator #664422
+Fly-by-Night #1c1e4d
+Forbidden Passion #661020
+Forest #0b5509
+Forestry #2f441f
+Forlorn Cruise #34466c
+Freshly Roasted Coffee #663322
+Galactic Civilization #442288
+Galactic Compass #48357b
+Galactic Cruise #111188
+Galactic Federation #330077
+Galactic Highway #3311bb
+Galactic Purple #472e97
+Galaxea #2e305e
+Genie #3e4364
+Gentian Blue #312297
+Glimpse Into Space #121210
+Glossy Black #110011
+Go to Hell Black #342c21
+Godzilla #3c4d03
+Good Karma #333c76
+Grape #6c3461
+Grapest #880066
+Graphite #383428
+Graphite Black #262a2b
+Green Not Found #404404
+Grilled #633f2e
+Gun Powder #484753
+Hairy Heath #633528
+Haiti #2c2a35
+Haunted Forest #032e0e
+Haunted Hills #003311
+Havana #3b2b2c
+Heavy Heart #771122
+Heavy Metal #46473e
+Hellbound #710101
+Her Fierceness #6f123c
+Her Highness #432e6f
+Highlander #3a533d
+Hōjicha #424f3b
+Hollow Knight #330055
+Holy Crow #332f2c
+Hot Chocolate #683939
+Hot Fudge #5e2912
+Hunter #33534b
+Illicit Darkness #00022e
+Imperial Purple #5b3167
+In the Dark #3b3c41
+Indian Red #850e04
+Indie Go #2e2364
+Indiglow #301885
+Indigo #4b0082
+Indigo Static #4b0183
+Inescapable Lover #820e3b
+Infinite Inkwell #2f1064
+Infinite Night #071037
+Infinity #222831
+Ink Black #252024
+Inkblot #393f4b
+Inkwell Inception #1e1e21
+Insomniac Blue #110077
+Intergalactic Cowboy #222266
+Intergalactic Highway #273287
+Intergalactic Settlement #5b1e8b
+International Klein Blue #002fa6
+Interstellar Blue #001155
+Into the Night #1e3642
+Irish Coffee #62422b
+Isolation #494d55
+Italian Grape #413d4b
+Italian Roast #221111
+Jaguar #29292f
+Jazz #5f2c2f
+Jedi Night #041108
+Jet Black #353337
+Juggernaut #255367
+Jungle Jam #115511
+Jungle King #4f4d32
+Kenyan Copper #6c322e
+Kilimanjaro #3a3532
+King Kong #161410
+Kingfisher Daisy #583580
+Kiss of a Vampire #8a0009
+Knight Rider #0f0707
+Lacquered Liquorice #383838
+Lapis on Neptune #1f22d2
+Lava Stone #3c4151
+Lead #212121
+Lights Out #3d474b
+Lincoln Green #195905
+Lindworm Green #172808
+Liquid Denim #2d3796
+Liquorice #0a0502
+Liquorice Red #740900
+Little Mermaid #2d454a
+Lonely Chocolate #4a0a00
+Lonestar #522426
+Long Passionate Night #5b365e
+Long-Haul Flight #002277
+Lost in Heaven #002489
+Lost in Space #03386a
+Lost in the Woods #014426
+Macabre #880033
+Madonna #3f4250
+Madras #473e23
+Maharaja #3f354f
+Majestic Eggplant #443388
+Mallard #254855
+Maniac Mansion #004058
+Marine #042e60
+Maritime Outpost #1e4581
+Maroon #800000
+Marshland #2b2e26
+Matt Black #151515
+Matterhorn #524b4b
+Meatloaf #663311
+Mediaeval Blue #2e3858
+Medium Roast #3c2005
+Melancholia #12390d
+Melanzane #342931
+Memorial Black #091101
+Merguez #650021
+Merlot #730039
+Merlot Fields #712735
+Mermaid Blues #004477
+Meteorite #4a3b6a
+Metropolitan Silhouette #3e4244
+Midnight #03012d
+Midnight Crest #112473
+Midnight Dreams #002233
+Midnight Edition #0c121b
+Midnight Escapade #2b3458
+Midnight Express #21263a
+Midnight in Tokyo #000088
+Midnight Interlude #32496f
+Midnight Masquerade #2c2e47
+Midnight Melancholia #002266
+Midnight Mirage #001f3f
+Midnight Monarch #1c0f33
+Midnight Ocean #0f2d4d
+Midnight Oil #0b0c14
+Midnight Pie #372d52
+Midnight Pines #17240b
+Midnight Serenade #41434e
+Midnight Sky #424753
+Midnight Velvet #2a2243
+Minotaur Hide #4a120d
+Minotaurus Brown #882211
+Moelleux au Chocolat #553311
+Mole #392d2b
+Monkey Island #553b39
+Moonless Mystery #1e2433
+Moonless Night #3c393d
+Moonless Sky #444b4a
+Moor-Monster #1f5429
+Mountain View #394c3b
+Murasaki #4f284b
+Myrtle #21421e
+Mysterious Depths #060929
+Mysterious Mixture #0f521a
+Mysterious Waters #27454a
+Mystic Nights #4b2c74
+Mystical Shadow #352b30
+Mythical Night #1c2e63
+Napoleonic Blue #2c4170
+Narwhal Grey #080813
+Nautical #2e4a7d
+Nautilus #273c5a
+Naval Adventures #072688
+Naval Blue #384b6b
+Naval Night #011c39
+Neptune’s Dream #003368
+Nero #252525
+Nether #2e0303
+Netherworld #881111
+Night Demons #201b20
+Night Fever #572e89
+Night Rider #332e2e
+Night Sky #292b31
+Night Watch #3c4f4e
+Nightlife #27426b
+Nightly Expedition #221188
+Nightly Voyager #391531
+Nightly Walk #544563
+Nightmare #112211
+Nightmare Fuel #293135
+Nightwalker #161d3b
+Noble Black #202124
+Nocturnal Expedition #114c5a
+Nocturne #344d58
+Noir #312b27
+Noir Fiction #150811
+Noir Mystique #1f180a
+Nordic Noir #003344
+Nuit Blanche #1e488f
+O Tannenbaum #005522
+Oblivion #000435
+Obscure Ogre #771908
+Obsidian Shard #060313
+Occult #4b1e87
+Oceanic Noir #172b36
+Oil #313330
+Old Study #431705
+Olive Leaf #4e4b35
+One Minute to Midnight #003388
+One Year of Rain #29465b
+Onyx #464544
+Opulent Purple #673362
+Orbital Kingdom #220088
+Outer Space #314e64
+Oxblood #800020
+Oxford by Night #001b2e
+Pacific Depths #004488
+Pacific Navy #25488a
+Palm Leaf #36482f
+Paprika #7c2d37
+Pāua #2a2551
+PCB Green #002d04
+Peat Brown #5a3d29
+Perfect Dark #313390
+Petrol Slumber #243640
+Phantom Ship #2f3434
+Pi #314159
+Piano Black #17171a
+Pine Needle #334d41
+Pineapple #563c0d
+Pitch Black #483c41
+Pitch-Black Forests #003322
+Plum #66386a
+Plum Cheese #670728
+Plunge #035568
+Plunged Into Darkness #431c53
+Poseidon #143c5d
+Pretty in Prune #6b295a
+Pretty Twilight Night #254770
+Professor Plum #393540
+Prune #701c11
+Pure Blue #0203e2
+Purple Noir #322c56
+Purple Patch #5c2e88
+Purple Prose #543254
+Purple Protégé #593569
+Purple Seduction #522a6f
+Purple Velour #581a57
+Purple Void #442244
+Queen of the Night Shift #3d4585
+Queen of Trees #1c401f
+Queens of the Dead #652793
+Quiet Abyss #160435
+Raging Thunderstorm #004f63
+Rampant Rhubarb #603231
+Raven #0b0b0b
+Raven’s Coat #030205
+Ravenclaw #0a0555
+Realm of the Underworld #114411
+Red Devil #860111
+Red Octopus #773243
+Red Reign #800707
+Red Rumour #693f43
+Rich Black #004040
+Roasted Pepper #890a01
+Roastery #692302
+Romanic Scene #3b0346
+Rosewood #65000b
+Royal #0c1793
+Royal Crown #4f325e
+Royal Decree #403547
+Royal Neptune #1c3b42
+Royal Night #2b3191
+Ruined Smores #0f1012
+Sacramental Red #5e0e0b
+Sacrifice Altar #850101
+Salami #820000
+Sanctum of Shadows #3c2f4e
+Sanguine #6c110e
+Sapphire Siren #662288
+Sapphire Splendour #2425b9
+Satin Chocolate #773344
+Satin Deep Black #1c1e21
+Scandinavian Liquorice #1a1110
+Scoville Highness #900405
+Sea of Stars #0b334d
+Sea Paint #00507a
+Seafarer #204d68
+Secret Passage #372a05
+Secret Scarlet #7a0e0e
+Shadow of Night #2a4f61
+Shadow Play #2d1403
+Shadow Purple #4e334e
+Shady Character #4c4b4c
+Shot in the Dark #1d0d1d
+Shuriken #333344
+Silent Orbit #231c4d
+Silent Sea #3a4a63
+Silent Twilight #0f084b
+Sinister #12110e
+Siren #69293b
+Six Feet Under #3d322e
+Smalt #003399
+Smoked Black Coffee #3b2f2f
+Smoky Charcoal #34282c
+Sneaky Devil #840014
+Sombre Night #161e34
+Sooty #141414
+Sooty Lashes #474d52
+Soul Anchor #5c1c39
+Soulless #1b150d
+Space Battle Blue #440099
+Space Cadet #1d2951
+Space Colonisation #150f5b
+Space Dust #002299
+Space Exploration #001199
+Space Missions #324471
+Spacescape #222255
+Spikey Red #600000
+Squid’s Ink #041330
+Stargazing #414549
+Starless Night #3e4855
+Starlit Night #3b476b
+Stay the Night #314662
+Storm #000b44
+Storm Is Coming #3d3d63
+Stormy Night #372354
+Subnautical #012253
+Sunken Harbour #1c3d44
+Sunken Mystery #23505a
+Sunken Ship #10252a
+Swamp Monster #005511
+Swamp Thing #162825
+Tamahagane #3b3f40
+Tardis Blue #003b6f
+Tempest in a Teapot #303a40
+Terminal Black #2b322d
+The Count’s Black #102030
+The End #2a2a2a
+The Vast of Night #110066
+Too Dark Tonight #0011bb
+Torrefacto Roast #4e241e
+Total Eclipse #303543
+Trapped Darkness #0e1d32
+Treetop Cathedral #2f4a15
+Tropical Forest #024a43
+True Blue #010fcc
+Tuna #46494e
+Turtle #523f31
+Tuxedo #3f3c43
+Twilight Express #1c3378
+Twilight Zone #191916
+Ultraberry #770088
+Umbra #211e1f
+Underworld #1e231c
+Urban Chic #424c4a
+Vampire Hunter #610507
+Van Dyke Brown #664228
+Velvet #750851
+Velvet Black #241f20
+Velvet Cosmos #441144
+Velvet Vortex #540d6e
+Very Coffee #664411
+Vibrant Vine #4b373a
+Vienna Roast #330022
+Violet Void #1a161d
+Void #050d25
+Void Wellness Coach #41373a
+Voldemort #2d135f
+Voodoo #443240
+Vulcan #36383c
+Vulcanised #424443
+Wasabi Nori #333300
+Wet Concrete #353838
+What We Do in the Shadows #441122
+Whiskey and Wine #49463f
+Whisky Cola #772233
+Wicked Purple #37115c
+Wild Thing #654243
+Wild Violet #63209b
+Wine and Unwind #772c30
+Wine Tasting #492a34
+Wine Tour #653b66
+Wineberry #663366
+Witchcraft #474c50
+Witches Cauldron #35343f
+Wonka Purple #4a2559
+Wood Bark #302621
+Woodland Grass #004400
+Worcestershire Sauce #572b26
+Young Night #232323
+Your Darkness #220044
+Zucchini #17462e

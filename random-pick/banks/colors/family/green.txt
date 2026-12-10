@@ -1,0 +1,603 @@
+A State of Mint #88ffcc
+Acid #00ff22
+Acid Green #8ffe09
+Airy Fields #dbe0c4
+Alarming Slime #2ce335
+Alien Abduction #0cff0c
+Alienated #00cc55
+Alligator Alley #c5d17b
+Aloe Tip #8a9480
+Aloe Vera #678779
+Always Greener #11aa00
+Amazon #387b54
+Ambrosia #c6e1bc
+Animal Kingdom #bcc09e
+April Showers #dadeb5
+Aromatic Herbs #98c945
+Around the Gills #a1b670
+Artichoke #8f9779
+Arugula #75ad5b
+Asian Spice #118822
+Asparagus #77ab56
+Asparagus Sultan #6a8e22
+Atomic Lime #b9ff03
+Augustus Asparagus #90aa0b
+Autumn Crocodile #447744
+Avocado #568203
+Backyard #879877
+Badass Grass #b4da55
+Banana Flash #eefe02
+Bancha #666a47
+Basil #879f84
+Basil Smash #b7e1a1
+Basswood Green #839e83
+Battletoad #11cc55
+Bavarian Green #749a54
+Beanpole #4e8747
+Beau Monde #7db39e
+Becquerel #4bec13
+Beige and Sage #bbc199
+Bejewelled #25a26f
+Bergamot #95c703
+Bermudagrass #6bc271
+Beyond the Pines #688049
+Big Spender #acddaf
+Bimi Green #54682b
+BioShock #889900
+Bitter Leaf #669841
+Bitter Lemon #d2db32
+Bleached Olive #55bb88
+Blinking Terminal #66cc00
+Bok Choy #bccab3
+Bold Irish #2a814d
+Botanical #4d6e2f
+Botanical Garden #44aa11
+Botanist #9ad28c
+Breath of Celery #dce7cb
+British Racing Green #05480d
+Broccoli #87b364
+Broccoli Green #4b5338
+Broccoli Paradise #008833
+Buckingham Gardens #89a068
+Bucolic #1b6634
+Bud Green #79b465
+Bullfrog #8a966a
+Bulma Hair #359e6b
+Busy Bee #f4ff00
+Cactus #5b6f55
+Camping Grounds #b4c2a2
+Candy Green #33cc00
+Cathode Green #00ff55
+Catnip #80aa95
+Celadon #ace1af
+Celadon Porcelain #7ebea5
+Celery #b4c04c
+Celery Mousse #c1fd95
+Center Field #008b56
+Chartreuse #c1f80a
+Cheerly Kiwi #bccb08
+Chorus of Frogs #8c9632
+Citrus #9fb70a
+Clouded Pine #628468
+Clover #008f00
+Conifer #b1dd52
+Cool as a Cucumber #c6d86b
+Copper Patina #9db4a0
+Corrosive Green #54d905
+Cosmic Green #30a877
+Creamy Avocado #d8f19c
+Creamy Mint #aaffaa
+Crispy Crunch #7a8f68
+Crude Banana #21c40e
+Crystal Gem #79d0a7
+Cucumber #006400
+Cucumber Bomber #bbdd11
+Cucumber Milk #c2f177
+Cucumber Queen #3c773c
+Cyber Neon Green #00ff26
+Cypress #585d40
+Dark Olive #373e02
+Dark Serpent #113311
+Darkest Forest #223311
+Deep Forestial Escapade #335500
+Deep Green #02590f
+Deep Pond #014420
+Delta Mint #c5e6cf
+Demeter Green #02cc02
+Densetsu Green #889911
+Devil’s Grass #44aa55
+Dill #6f7755
+Dollar Bill #85bb65
+Donegal Green #115500
+Duck Hunt #005800
+Eau de Nil #bfffcf
+Ecological #677f70
+Edamame #9ca389
+EGA Green #01ff07
+Electra #55b492
+Electric Laser Lime #26ff2a
+Electric Lettuce #7bd181
+Elf #1b8a6b
+Emerald #028f1e
+Emerald City #6a7e5f
+Emerald Glitter #66bb00
+Emerald Ice Palace #2af589
+Emerald Rain #80c872
+Enchanted Emerald #7ed89a
+Enchanted Forest #5c821a
+Enchanted Glen #166d29
+Endive #cee1c8
+Endo #5da464
+Envy #8ba58f
+Envy’s Love #2dd78d
+Estragon #a5af76
+Estrogreen #2dfe54
+Ethereal Woods #3e5e4e
+Eucalyptus #329760
+Everglade #264334
+Exhilarating Green #81c784
+Exit Light #55bb33
+Experimintal Green #4cff7b
+Extra Life #6ab417
+Fairy Tale Green #88cc55
+Feels Good Man #7ca25a
+Feijoa #a5d785
+Fennel Fiasco #00aa44
+Fennel Fiesta #00bb77
+Fennelly #9a9e80
+Fern #548d44
+Ferntastic #71ab62
+Fertility Green #66fc00
+Ficus #3b593a
+Ficus Elastica #006131
+Fiddle-Leaf Fig #a6c875
+Final Departure #f1f5db
+Fine Pine #008800
+Fizz #b1dbaa
+Flora #73fa79
+Fluorescence #89d178
+Fluorescent Green #08ff08
+Foliage #95b388
+Fool’s Gold #cad175
+Forest #0b5509
+Forest Empress #3d7016
+Forest Serenade #336644
+Forester #9aa77c
+Forestial #007733
+Forestial Outpost #556611
+Forestry #2f441f
+Four Leaf Clover #738f5d
+Frankenstein #7ba05b
+Fresh Cut Grass #91cb7d
+Frog #58bc08
+Frog on a Log #8fb943
+Frog Pond #73b683
+Frog Prince #bbd75a
+Frogger #8cd612
+Froggy Pond #7fba9e
+Frosted Fir #b4d5bd
+Frosted Mint Hills #ccffc2
+Frozen Forest #cfe8b6
+Funky Frog #98bd3c
+Furious Frog #55ee00
+Futon #edf6db
+Gale of the Wind #007844
+Gallant Green #99aa66
+Gameboy Screen #8bac0f
+Garden Goddess #99cea0
+Garden of Eden #7fa771
+Gargoyle #abb39e
+Gecko’s Dream #669900
+German Hop #89ac27
+Ghoul #667744
+Glaucous Green #b3e8c2
+Glorious Green Glitter #aaee11
+Glow in the Dark #befdb7
+Glow Worm #bed565
+Godzilla #3c4d03
+Goldzilla #cdd80d
+Golf Course #5a9e4b
+Gossip #9fd385
+Grape Green #a8e4a0
+Grass #5cac2d
+Grass Is Greener #3f9b0b
+Grasshopper #77824a
+Greasy Greens #117755
+Green #00ff00
+Green Bell Pepper #228800
+Green Envy #77aa00
+Green Glimmer #00bb00
+Green Glint #dcf1c7
+Green Goblin #11bb33
+Green Goddess #76ad83
+Green Mana #26b467
+Green Not Found #404404
+Green Ooze #e1fe52
+Green Priestess #11dd55
+Green Relict #7b8762
+Green Revolution #009944
+Green Screen #22ff00
+Green Symphony #66aa22
+Green Tea Mochi #90a96e
+Green Thumb #779900
+Green Venom #b8f818
+Green With Envy #22bb33
+Greenhorn #b2cc9a
+Greenhouse #3e6334
+Greenivorous #cae03b
+Grinch Green #93b83d
+Grotesque Green #64e986
+Guardian of Gardens #88aa22
+Gum Leaf #acc9b2
+Hanging Gardens of Babylon #11aa44
+Haunted Forest #032e0e
+Haunted Hills #003311
+Heavy Green #49583e
+Hedged Garden #00aa11
+Hello Spring #44dd66
+Herbal #29ab87
+Herbal Vapours #ddffcc
+Herbalist #969e86
+Herbalist’s Garden #119900
+Herbes de Provence #3a5f49
+Herbivore #88ee77
+Hidden Paradise #5e8b3d
+Hidden Valley #689938
+High Grass #bbdd00
+High Voltage #eeff11
+Highlander #3a533d
+Hint of Mint #dff1d6
+Hinterland #616c51
+Hōjicha #424f3b
+Homegrown #63884a
+Hulk #008000
+Hyperpop Green #17f9a6
+Hypnotic Green #73e608
+Ice Ice #baebae
+Illicit Green #56fca2
+Illuminati Green #419168
+In Good Taste #b6d4a0
+Inchworm #b2ec5d
+Indica #588c3a
+Into the Green #0d6c49
+Intoxicate #11bb55
+Irish Clover #53734c
+Irish Spring #90cca3
+Islamic Green #009900
+Isle of Dreams #bcccb5
+Italian Basil #5f6957
+Jade #00a86b
+Jade Palace #d0eed7
+Jade Sea #b8e0d0
+Jewel #136843
+Jewel Beetle #8cc90b
+Jittery Jade #77eebb
+John Lemon #eeff22
+Jovial Jade #88ddaa
+Jubilant Jade #44aa77
+Jubilant Meadow #7bb92b
+Juicy Lime #b1cf5d
+June Bud #bdda57
+June Ivy #416858
+Jungle #00a466
+Jungle Jam #115511
+Jungle Jewels #58a64b
+Jungle Look #727736
+Jurassic Park #3c663e
+Kale #648251
+Kashmir #6f8d6a
+Kelp #4d503c
+Kelp Forest #448811
+Kermit Green #5cb200
+King Lime #add900
+King Lizard #77dd22
+Kiwi #749e4e
+Kiwi Crush #7bc027
+Kiwi Kiss #eef9c1
+Koopa Green Shell #58d854
+Kryptonite Green #439946
+La Palma #428929
+Last of Lettuce #aadd66
+Lasting Lime #88ff00
+Later Gator #008a51
+Lawn Green #4da409
+Leaf #71aa34
+Leafy #679b6a
+Leafy Canopy #aacc11
+Leafy Greens #80bb66
+Leafy Lemon #c0f000
+Leafy Lush #08690e
+Leafy Woodland #aabb11
+Leapfrog #41a94f
+Leek #98d98e
+Lethal Lime #88ff11
+Lichen #8ebaa6
+Light Green #76ff7b
+Light Mint #b6ffbb
+Lily Pads #6db083
+Lima #a9f971
+Lime #aaff32
+Lime Fizz #cfe838
+Lime It or Leave It #8ca94a
+Lime Mist #ddffaa
+Lime Punch #c0d725
+Lime Twist #c6d624
+Lime Zest #ddff00
+Limestoned #a7cca4
+Limolicious #97b73a
+Limonana #11dd66
+Limoncello #bfff00
+Lincoln Green #195905
+Lindworm Green #172808
+Liquid Lime #cdf80c
+Liquid Neon #c8ff00
+Lone Hunter #94c84c
+Lost Golfer #74af54
+Lost in the Woods #014426
+Loud Lime #88ff22
+Lucky Clover #008400
+Luigi #4cbb17
+Lurid Lettuce #b4f319
+Luscious Lemongrass #517933
+Lush Bamboo #afbb33
+Lush Fields #88aa77
+Lush Garden #008811
+Lush Grass #468d45
+Lush Green #bbee00
+Lush Paradise #2e7d32
+Lush Plains #22bb22
+Lusty Lizard #00bb11
+Luxurious Lime #88ee22
+Macau #46c299
+Machu Picchu Gardens #99bb33
+Magical Malachite #22cc88
+Maison Verte #e5f0d9
+Makin It Rain #88bb55
+Mana Tree #4f7942
+Maniac Green #009000
+Mantis #74c365
+Marble Grape #dee2c7
+Maroccan Tea #d0f0c0
+Marsh Fog #c6d8c7
+Master Chief #507d2a
+Matcha Mecha #9faf6c
+Matt Green #39ad48
+May Green #4c9141
+McNuke #33ff11
+Meadow Morn #aebea6
+Medusa #559260
+Melancholia #12390d
+Mellow Mint #ddedbd
+Mermaid Tears #d9e6a6
+Mermaid’s Kiss #59c8a5
+Midnight Pines #17240b
+Midori #2a603b
+Militant Vegan #229955
+Milk Foam #f6ffe8
+Mindaro #daea6f
+Mint #3eb489
+Mint Bliss #7effba
+Mint to Be #98ff97
+Mint-o-licious #b6e9c8
+Mintastic #afffd5
+Minted Elegance #6ec9a3
+Minty Paradise #00ffbb
+Mistletoe #8aa282
+Mochito #8efa00
+Money #7b9a6d
+Monster Monstera #2f8351
+Monstera #5f674b
+Monstrous Green #22cc11
+Moor-Monster #1f5429
+Morris Leaf #c2d3af
+Moss #009051
+Moss Gardens #768b59
+Mosslands #779966
+Mossy Glossy #789b4a
+Mother Earth #849c8d
+Mother Nature #bde1c4
+Mountain View #394c3b
+Muddy Green #657432
+Muddy Olive #4b5d46
+Muted Green #5fa052
+Myrtle #21421e
+Mysterious Mixture #0f521a
+Mystery Mint #bbefd3
+Natural Orchestra #4c9c77
+Natural Order #77b033
+Nature #bfd5b3
+Neo Mint #aaffcc
+Neon Green #39ff14
+Neon Yellow #cfff04
+Neptune Green #7fbb9e
+Nightmare #112211
+Nile #afb982
+Norway #a4b88f
+Noxious #89a203
+Nuclear Acid #ecf474
+Nuclear Blast #bbff00
+Nuclear Meltdown #44ee00
+Nuclear Throne #00de00
+O Tannenbaum #005522
+Oh Pistachio #abca99
+OMGreen #8ca891
+Onsen #66eebb
+Opal Green #157954
+Opulent Lime #88dd11
+Out of Left Field #2ced2b
+Over the Hills #4d6d08
+Overgrown #88dd00
+Overgrown Mausoleum #448833
+Overgrown Temple #116611
+Overgrowth #88cc33
+Palm Leaf #36482f
+Parisian Patina #7d9b89
+Parsley Sprig #3d7049
+Pastel Green #77dd77
+Pastel Mint #cef0cc
+Pastel Pea #bee7a5
+Paying Mantis #70916c
+PCB Green #002d04
+Pea #a4bf20
+Pear #d1e231
+Peppermint #d7e7d0
+Pestering Pesto #119922
+Pesto Alla Genovese #558800
+Pesto di Pistacchio #a7c437
+Pesto di Rucola #748a35
+Pharmaceutical Green #087e34
+Phosphor Green #00aa00
+Pick Your Poison #bff128
+Pickled Pineapple #eeff33
+Pine #2b5d34
+Pine Needle #334d41
+Pisco Sour #beeb71
+Pistachio #93c572
+Pitch-Black Forests #003322
+Planet Earth #daddc3
+Plantation #3e594c
+Plastic Veggie #22ff22
+Plutonium #35fa00
+Poblano #077f1b
+Poison Ivy #00ad43
+Poisonous #55ff11
+Poisonous Dart #77ff66
+Poisonous Mints #8fd400
+Poisonous Pesto #cae80a
+Poisonous Pistachio #88ee11
+Poisonous Potion #99dd33
+Prairie #0b9d6a
+Pressing My Luck #00cc11
+Primal Green #11875d
+Primavera #6fa77a
+Queen of Gardens #bbdd55
+Queen of Trees #1c401f
+Quiet Jade #b1e2cb
+Quiet Thicket #aaad94
+Race the Sun #eef3d0
+Radiant Foliage #659c35
+Radiant Hulk #10f144
+Radioactive #89fe05
+Rainforest #009a70
+Realm of the Underworld #114411
+Resplendent Growth #3d8b37
+Rooftop Garden #9ead92
+Rosemarried #819b4f
+Ruins of Civilization #cadece
+Ruminant’s Paradise #5ca904
+Sacro Bosco #229911
+Sage #87ae73
+Sage Sensation #b2e191
+Salvia #a8b59e
+Sapling #a3c05a
+Satin Lime #33ee00
+Savage Garden #5c9f59
+Screamin’ Green #66ff66
+Seafoam Splashes #b0efce
+Seaweed #18d17b
+Secret Garden #11aa66
+Seedling #c0cba1
+Serpent Sceptre #bbcc00
+Serrano Pepper #556600
+Shadows of Time #018466
+Shamrock #009e60
+Shenron Green #8ccd4c
+Shepherd’s Green #5a8643
+Shivering Green #24dd7e
+Signal Green #33ff00
+Silky Mint #d7ecd9
+Sinsemilla #b6bd4a
+Sleepy Hollow #839c6d
+Slime Girl #00bb88
+Smell the Mint #bef7cf
+Snakes in the Grass #889717
+Snarky Mint #9ae37d
+Snowy Mint #d6f0cd
+So Sour #00ff11
+Soon to Be Hay #7bb369
+Sour #e5edb5
+Sour Apple Candy #aaee22
+Sour Apple Rings #33bb00
+Sour Green #c1e613
+Sour Lime #acc326
+Sour Yellow #eeff04
+Splashdown #d4e8d8
+Sprig of Sage #f2f6db
+Spring Bud #a7fc00
+Spring Forth #11bb22
+Springtide Melodies #9aa955
+Succulent Greenhouse #8ba477
+Succulents #007744
+Sugar Mint #c0e2c5
+Swamp Monster #005511
+Swamp Sessions #93977f
+Sweet Mint Pesto #bbee99
+Sweet Venom #b6ff1a
+Tadorna Teal #7ad7ad
+Tender Shoot #accb35
+Tennis Ball #dfff4f
+The Legend of Green #558844
+The Matrix #70f15e
+Thrilling Lime #8cc34b
+Thyme and Place #6f8770
+Toad #748d70
+Toad King #3d6c54
+Topiary Green #667700
+Totally Broccoli #909853
+Toxic Boyfriend #ccff11
+Toxic Frog #98fb98
+Toxic Latte #e1f8e7
+Toxic Sludge #00bb33
+Toxic Steam #c1fdc9
+Traffic Green #55ff22
+Tree of Life #595d45
+Treetop Cathedral #2f4a15
+Tropical Funk #55dd00
+Try Your Luck #34b334
+Tunic Green #00cc00
+Turf #415b36
+Turf Master #009922
+Turtle Warrior #35b76d
+Two Peas in a Pod #a5ca4f
+Ultra Green #7eba4d
+Ultra Mint #a3efb8
+Ultra Moss #d1f358
+Under the Radar #476e42
+Underclover #428c49
+Vegetarian #22aa00
+Vegetation #5ccd97
+Venom Dart #01ff01
+Venomous Green #66ff22
+Venomous Sting #c6ec7a
+Verdant Haven #84a97c
+Verde #7fb383
+Verminal #55cc11
+Victorian Garden #558e4c
+Vineyard #819e84
+Viridian #1e9167
+Virtual Golf #c1ee13
+Vitality #8f9b5b
+Vivid Green #2fef10
+Volt #ceff00
+Walk in the Park #88bb11
+Walled Garden #11cc44
+Wasabi #afd77f
+Whispering Willow #919c81
+Whole Nine Yards #03c03c
+Wicked Green #9bca47
+Wicked Witch #5b984f
+Wild Forest #38914a
+Woodland Grass #004400
+Woodland Soul #127a49
+Woodland Wonder #0d6323
+Wreath #76856a
+Yoda #53a079
+Yoshi #55aa00
+Yuzukoshō #d4de49
+Zen Garden #d1dac0
+Zen Garden Olive #445533
+Zeus’s Bolt #eeff00
+Zoodles #b8bf71
+Zucchini #17462e
+Zucchini Noodles #c8d07f
+Zunda Green #6bc026

@@ -1,0 +1,505 @@
+24 Karat #dfc685
+Alligator Gladiator #444411
+Amaretto Sour #c09856
+Amazon Queen #948f54
+Amber #ffbf00
+Ancient Treasure #e7d082
+Angel’s Trumpet #f6dd34
+Angry Pasta #ffcc55
+Anna Banana #f5d547
+Aurora #ebd147
+Ayahuasca Vine #665500
+Backroom Ember #a19250
+Baklava #efb435
+Banan-Appeal #faf3a6
+Banana #fffc79
+Banana Bandanna #f8f739
+Banana Bombshell #f7e82e
+Banana Bread #ffcf73
+Banana Brick #e8d82c
+Banana Cream #fff49c
+Banana Drama #f1d548
+Banana King #fffb08
+Banana Milk #fff7ad
+Banana Pepper #fdd630
+Banana Propaganda #f3db00
+Banana Republic #ffe292
+Bat-Signal #feff00
+Beat Around the Bush #6e6a44
+Bee Yellow #feff32
+Beekeeper #f6e491
+Beloved Sunflower #ffba24
+Big Yellow Taxi #ffff33
+Biohazard Suit #fbfb4c
+Bitter Melon #cfd1b2
+Bollywood Gold #fffbab
+Bonsai #787b54
+Bonsai Garden #9e9e7c
+Bountiful Gold #e4c36c
+Brass #b5a642
+Brass Buttons #dfac4c
+Bread and Butter #ffd182
+Broom #eecc24
+Buddha’s Love Handles #ffbb33
+Bumblebee #ffc82a
+Buried Gold #dbbc4b
+Butter #ffff81
+Buttercup Glow #f1f458
+Buttered Popcorn #fff0a4
+Buttermilk #fffee4
+Butterscotch Cake #f1c882
+Buttery Croissant #f6e19c
+Buzz #f0c641
+Caduceus Staff #eedd22
+Cakepop Sorbet #f8c649
+Camel #c69f59
+Camel Cardinal #cc9944
+Canadian Maple #cab266
+Canary #fdff63
+Candlelight #fcd917
+Candy Corn #fcfc5d
+Cantaloupe #ffd479
+Captain Kirk #9b870c
+Caramel Essence #e3af64
+Caramel Finish #ffd59a
+Cardamom #aaaa77
+Casino Lights #f9f2b3
+Celery Sceptre #e1df9a
+Celestial Crown #ead97c
+Chanterelle #ffc66e
+Cheese It Up #fdde45
+Cheese Wiz #dfad51
+Cheesecake #fffcda
+Cheesus #ffcc77
+Cheesy Cheetah #eeb033
+Cheesy Frittata #f0e093
+Chickadee #ffcf65
+Chickery Chick #fbe98e
+Chipmunk #cfa14a
+Choux à la Crème #ebcf7d
+Citrus Splash #ffc400
+Clotted Cream #f3efcd
+Cookie Crust #e3b258
+Corn #fbec5d
+Cornflake #f0e68c
+Corona #ffb437
+Countryside #a4a404
+Court-Bouillon #cecb97
+Couscous #ffe29b
+Crash Dummy #eeee66
+Cream #ffffc2
+Cream and Butter #feeea5
+Creamy Sweet Corn #f7c34c
+Crème Brûlée #ffe39b
+Crème Pâtissière #fdd77a
+Crisps #e2bd67
+Crocodile Style #767437
+Crusade King #dbc364
+Crystal Palace #d3cfab
+Cup Noodles #fedd7d
+Curry #d6a332
+Curry Bubbles #f5b700
+Currywurst #ddaa33
+Cyber Yellow #ffd400
+Daffodil #ffff31
+Daisy Desi #fcdf8a
+Dandelion #fedf08
+Deadly Mustard #dead11
+Deep Fried Sunrays #f6c75e
+Delayed Yellow #fdf901
+Deli Yellow #e8b523
+Delicate Lemon #eedd77
+Desert #ccad60
+Desert Locust #a9a450
+Deviled Eggs #fecd82
+Dijon Mustard #e2ca73
+Dolly #f5f171
+Dorn Yellow #fff200
+Dragon’s Gold #e7e04e
+Dream of Spring #f7cf26
+Drover #fbeb9b
+Duck Butter #ddc75b
+Duckling Fluff #fafc5d
+Dune Crest #eace6a
+Eat Your Greens #696845
+Egg Toast #f2c911
+Egg Yolk #ffce81
+Eggnog #fdea9f
+Electric Banana #fbff00
+Electric Yellow #fffc00
+Emoji Yellow #ffde34
+End of Summer #cc8f15
+Endless Summer #f7cf00
+Espresso Crema #d09c43
+Eternal Summer #f7e504
+Evening Glow #fdd792
+Exploding Star #fed83a
+Faint Gold #b59410
+Farmer’s Market #8f917c
+Fat Gold #e6bc00
+Finger Banana #e1c12f
+Firefly Glow #fff3a1
+First Day of Summer #f1e798
+Fizzy & Dizzy #f7f5c8
+Fizzy Peach #f7bc5c
+Flame Seal #f4e25a
+Flaming June #eebb66
+Fluffy Duckling #fcdf39
+Force of Nature #d5ce69
+Formosan Green #a69a51
+French Fry #ebc263
+Freshly Baked #e9c180
+Frost #e1e4c5
+Fuzzy Duckling #ffea70
+Gangsters Gold #ffdd22
+Garden of Earthly Delights #a09f5b
+Garlic Butter #eddf5e
+Garlic Toast #dddd88
+Gatsby Glitter #eed683
+Gecko #9d913c
+Giggle #eff0d3
+Ginger Ale #c9a86a
+Ginger Lemon Tea #ffffaa
+Gingerbread House #ca994e
+Giraffe #fefe33
+Glistening Dawn #f6ba25
+Glitter Is Not Gold #fedc57
+Glowing Lantern #fbb736
+Glowlight #fff6b9
+Gold #ffd700
+Gold Digger #d1b075
+Gold Grillz #ece086
+Gold of Triumph #e2b051
+Gold Tooth #dbb40c
+Gold Vein #d6b956
+Gold Winged #e6d682
+Goldbricker #c5a049
+Golden Boy #ffdd44
+Golden Churro #f4ce74
+Golden Coin #fcd975
+Golden Eye #ffd789
+Golden Fizz #ebde31
+Golden Frame #e2b31b
+Golden Ginkgo #f9f525
+Golden Glitter Storm #ead771
+Golden Goose #ffd34e
+Golden Harvest #cccc11
+Golden Hour #f1b457
+Golden Kingdom #e0c84b
+Golden Lion #f3ca6c
+Golden Mean #c49b35
+Golden Opportunity #f7c070
+Golden Period #fedb2d
+Golden Relic #e8ce49
+Golden Spell #fecc36
+Golden Sprinkles #f6d263
+Golden Ticket #f5cc23
+Goldenrod #fdcb18
+Goldfinch #f8e462
+Goldfinger #eebb11
+Goldie #c89d3f
+Goldilocks #fff39a
+Good Morning #fcfcda
+Grand Casino Gold #edcd62
+Greedy Gecko #aa9922
+Green Commando #828039
+Green Olive #8d8b55
+Green Tea #b5b68f
+Greenfinch #bda928
+Gremlin #a79954
+Groovy Giraffe #eeaa11
+Groovy Lemon Pie #d6be01
+Guacamole #95986b
+Habañero Gold #fecf3c
+Harvest Gold #eab76a
+Hay Day #dacd81
+Haystack #cfac47
+Herbal Whispers #6b6d4e
+Here Comes the Sun #fcdf63
+Hey Pesto #bea932
+Hippie Trail #c6aa2b
+Hippy #eae583
+Hit the Hay #efc872
+Hive #ffff77
+Hollandaise #ffee44
+Holy Grail #e8d720
+Honey and Thyme #aaaa00
+Honey Crisp #e9c160
+Honey Do #ededc7
+Honey Glow #e8b447
+Honeycomb #ddaa11
+Honeydew Sand #eece8d
+Honeyed Glow #efc488
+Honeypot #ffc863
+Honeysuckle #e8ed69
+Hot Butter #e69d00
+Hot Sand #ccaa00
+Hyper Beam #f6f677
+Iguana #878757
+Illuminate Me #eaa601
+Illuminating #eeee77
+Imperial Yellow #ffb200
+Inca Yellow #ffd301
+Indian Pale Ale #d5bc26
+Instant Noodles #f4d493
+Jalapeño #9a8d3f
+Jungle Civilization #69673a
+Jungle King #4f4d32
+Kaiser Cheese #eed484
+King Nacho #ffb800
+King’s Field #f2e887
+Kings Yellow #ead665
+Kiss a Frog #bec187
+La Luna #ffffe5
+Lamb’s Wool #ffffe3
+Lanky Lemon #d9c948
+Laser Lemon #ffff66
+Lazy Daisy #f6eba1
+Lazy Lizard #9c9c4b
+Le Bon Dijon #e4cb6b
+Lemon #fff700
+Lemon Burst #fed67e
+Lemon Curd #ffee11
+Lemon Meringue #f6e199
+Lemon Tart #ffdd66
+Lemon Zest #f9d857
+Lemonade #efe499
+Light Yellow #fffe7a
+Lighthouse Glow #f8d568
+Lightning Bug #efde74
+Limon #f7eb73
+Lion #c19a62
+Liquid Gold #fdc675
+Lit #fffed8
+Local Curry #cb9e34
+Lucky #ab9a1c
+Luxurious #d4b75d
+Macaroni #f3d085
+Maize #f4d054
+Maizena #fbec5e
+Mamba Yellow #fdd014
+Mangeto #fcb001
+Mango Latte #ffbb4d
+Maple Syrup #bb9351
+Marigold #fcc006
+Marsupilami #fdf200
+Martian #aea132
+Master Key #ddcc88
+Master Nacho #ffb81b
+Matt White #ffffd4
+Mayan Treasure #ce9844
+Meadow Yellow #f7da90
+Medlar #d5d7bf
+Mellow Dandelion #f8de7f
+Mellow Drama #ffc65f
+Mikado Yellow #ffc40c
+Mille-Feuille #efc87d
+Minion Yellow #fece4e
+Minions #f3dd51
+Mom’s Pancake #f5c553
+Montezuma Gold #eecc44
+Moon Glow #f5f3ce
+Moon Sugar #f5f5da
+Mortal Yellow #dead00
+Motherland #bcb667
+Muddy Yellow #bfac05
+Munsell Yellow #efcc00
+Mustard #ceb301
+Mustard Musketeers #d5a129
+Mustard Seed #c69f26
+Muted Lime #d0c678
+Nacho #ffcb5d
+Nacho Cheese #ffbb00
+Naked Noodle #f7cb6e
+Naples Yellow #fada5f
+Nattō #c79843
+Nectar Jackpot #f0d38f
+Negishi Green #938b4b
+New Gold #ead151
+Nicotine Gold #eebb33
+№5 #f8d68b
+Not Yo Cheese #ffc12c
+Nugget #bc9229
+NYC Taxi #f7b731
+Oh Em Ghee #e3c81c
+Oh My Gold #eebb55
+Old Gold #cfb53b
+Old Whiskey #ddaa55
+Oldies but Goldies #d6b63d
+Olive #808010
+Olive Leaf #4e4b35
+Olive Tree #aba77c
+Orange Delight #ffc355
+Orangina #fec615
+Orb of Harmony #eedd44
+Overgrown Citadel #888844
+Pac-Man #ffe737
+Packing Paper #ba9b5d
+Paella #dcc61f
+Paid in Full #8c8e65
+Pale Canary #f1efa6
+Palm #afaf5e
+Pancake #f7d788
+Papyrus #999911
+Parchment #fefcaf
+Parmesan #ffffdd
+Party Sponge Cake #eedf91
+Pasta Luego #fae17f
+Pasta Rasta #eec474
+Pastel de Nata #f2c975
+Pastel Yellow #fdfd96
+Paved With Gold #e8d284
+Peas Please #8c7f3c
+Peppy Pineapple #ffff44
+Pesto #c1b23e
+Pharaoh’s Gold #ead765
+Pickled #b3a74b
+Pika Yellow #eee92d
+Pilsener #f8f753
+Pineapple Gold #ffc72c
+Pineapple High #ebeb57
+Pineapple Perfume #eeee88
+Pineapple Sorbet #f7f4da
+Pineapple Whip #ead988
+Pirate Treasure #ddca69
+Plastic Cheese #ffcc04
+Poached Egg #f5d893
+Polenta #efc47f
+Pollen #eeeeaa
+Pollination #eedd66
+Popcorn #f7d07a
+Pot of Gold #f6cd23
+Potato Chip #fddc57
+Praise the Sun #f3f4d9
+Promenade #f8f6df
+Prospector’s Find #bf961f
+Protoss #e0c778
+Pure Sunshine #ffee15
+Quack Quack #ffe989
+Quercitron #e5b03d
+Quiche Lorraine #fed56f
+Quince #d4cb60
+Radiant Sunrise #eebe1b
+Rapeseed #c19a13
+Ravioli al Limone #fade79
+Reptile Revenge #5e582b
+Retro Vibe #cb9711
+Rising Star #f7f6d5
+Royal Star #fede4f
+Rubber Ducky #facf58
+Rural Green #8d844d
+Saffron #f4c430
+Sailor Moon #ffee00
+Sailor Moonlight #f6f1a9
+Salsa Verde #cec754
+Sand #e2ca76
+Sandstorm #ecd540
+Sandworm #fce883
+Sassy Lime #dfe289
+Savannah Grass #babc72
+School Bus #ffd800
+Secret Path #737054
+Shallot Peel #eec378
+Silken Gold #fce17c
+Silkworm #eeeecc
+Silver Fern #e1ddbf
+Smiley Face #ffc962
+Soaked in Sun #f7d163
+Soda Pop #c3c67e
+Soft Boiled #ffb737
+Solar Power #f4b435
+Solar Relic #d2ab51
+Sorreno Lemon #f1d058
+Sour Lemon #ffeea5
+Sour Veil #ffffbf
+Soviet Gold #ffd900
+Spaghetti Monster #eecc88
+Spätzle Yellow #ffee88
+Spectacular Saffron #edd924
+Spicy Sweetcorn #f6ac00
+Sprouted #f3d48b
+Star #ffe500
+Steampunk Gold #c39c55
+Steamy Dumpling #eae9b4
+Straw Gold #fcf679
+Succulent Lime #dcdd65
+Sulphur #cab012
+Sulphur Pit #e5cc69
+Sulphuric #eeed56
+Sultan Gold #f6ac17
+Sun City #fffed9
+Sun Flooded Woods #d0d418
+Sunbathed #f5dd98
+Sunbathed Beach #fad28f
+Sunbeam #f5edb2
+Sunflower #ffc512
+Sunflower Island #ffcd01
+Sunflower Mango #ffb700
+Sunflower Valley #fdbd27
+Sunken Gold #b29700
+Sunken Treasure #cccf86
+Sunny Disposition #dba637
+Sunny Yellow #fff917
+Sunray #e3ab57
+Sunset Gold #f6c362
+Sunshine Mellow #f5c20b
+Sunspill #ddc283
+Super Banana #fffe71
+Super Saiyan #ffdd00
+Superstar #ffcc11
+Sweet Butter #fffcd7
+Sweet Corn #f9e176
+Templar’s Gold #f2e688
+The Weight of Gold #cdbb63
+Thunderdome #f6f3a7
+Tonkatsu #edac36
+Torched Custard #ffe19d
+Traffic Yellow #fedc39
+Transcendence #f8f4d8
+Treasury #dbd186
+Tree Hugger #79774a
+Triforce #f0f00f
+Trumpet Gold #e9b413
+Tuscan Sun #ffd84d
+Under the Sun #efd100
+Va Va Voom #e3b34c
+Valkyrie #eecc22
+Vegas Gold #c5b358
+Venus #eed053
+Verdant Leaf #817c4a
+Vibrant Honey #ffbd31
+Vibrant Yellow #ffda29
+Virgin Olive Oil #e2dcab
+Waffle Cone #e2c779
+Walking on Sunshine #fcfc9d
+Wasabi Nori #333300
+Wax #ddbb33
+Waxy Corn #f8b500
+Wedding in White #fffee5
+Wheat #fbdd7e
+Whisky Sour #eeaa33
+White Asparagus #eceabe
+Willow Leaf #a1a46d
+Winter Duvet #ffffe0
+Witch Brew #888738
+Witch Hazel #fbf073
+Wu-Tang Gold #f8d106
+Xanthic #f4e216
+Yakitori #ecab3f
+Yell for Yellow #fffe00
+Yellow #ffff00
+Yellow Brick Road #eac853
+Yellow Buzzing #eedd11
+Yellow Chalk #f5f9ad
+Yellow Mana #fdfcbf
+Yellow Mellow #f0d31e
+Yellow Press #e6e382
+Yellow Submarine #ffff14
+Yellow Tang #ffd300
+Yellow-Bellied #ffee33
+Yellowish #faee66
+Yippie Ya Yellow #f9f59f
+Yolk #eec701
+Yuma Gold #ffd678
+Yuzu Marmalade #ffd766
+Zombie #dadead
