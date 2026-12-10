@@ -2,6 +2,7 @@
 name: shuffle
 description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user says "shuffle", asks for something original, unique, surprising, random or "not generic / not AI-looking", when asked to decide design or creative choices at random, and when starting an open-ended website, portfolio, landing page, game, story or naming task where the user left the style or theme free. Also use when the user wants to add or remove their own shuffle banks. Do not use when the user has already specified those choices.
 argument-hint: "[cut|riffle|52-pickup]"
+license: MIT
 ---
 
 # Shuffle

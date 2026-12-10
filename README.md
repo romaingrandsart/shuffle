@@ -131,4 +131,5 @@ python3 tools/build_design.py    # corrections: tools/design_exclude.txt
 The data in the banks comes from other projects, each under its own license: see
 [shuffle/SOURCES.md](shuffle/SOURCES.md). Thanks to their authors.
 
-The license of this project's own code is not chosen yet.
+The code and instructions of this project are under the [MIT license](LICENSE), Copyright (c) 2026
+Romain Grandsart. The banks keep the license of their source.
