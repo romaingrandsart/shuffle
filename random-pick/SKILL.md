@@ -1,0 +1,89 @@
+---
+name: random-pick
+description: Make creative work less predictable by taking open decisions out of your hands and drawing them with real randomness (colors, palettes, fonts, words, or your own list of options). Use when the user asks for something original, unique, surprising, random or "not generic / not AI-looking", when asked to decide design or creative choices at random, and when starting an open-ended website, portfolio, landing page, game, story or naming task where the user left the style or theme free. Do not use when the user has already specified those choices.
+---
+
+# Random pick
+
+Left to yourself you converge: the same fonts, the same palette, the same layout, the same game. Choosing "randomly" in your head does not help, because that choice is not random either. This skill draws with the operating system's randomness. Your job is to **decide what to draw, accept what comes out, and make it work**.
+
+## Workflow
+
+1. **Separate fixed from open.** Fixed: what the user asked for, the project's existing design system, accessibility, facts. Never draw those. Open: every choice you would otherwise make by habit (theme, structure, palette, fonts, tone, mechanics...). Write the open list down.
+2. **Choose a source for each open decision**: a bank (below), or a list you write yourself.
+3. **Draw everything in one call**, asking for exactly the number you will use.
+4. **Apply the results** and tell the user what was drawn.
+
+## Drawing
+
+Run the script that sits next to this file (use `python` or `py` if `python3` does not exist):
+
+```bash
+python3 <this skill's folder>/scripts/pick.py SOURCE[:N] [SOURCE[:N] ...]
+```
+
+`N` is how many distinct items to draw from that source (default 1). A source is:
+
+| Source | Example |
+|---|---|
+| a bank | `palettes/dark` |
+| a folder of banks (all of them together) | `words/nouns` |
+| an inline list, comma-separated | `"top bar,side rail,no menu"` |
+| a text file, one item per line | `./ideas.txt:3` |
+
+Output is JSON, `{"draws": {"<source>": [items]}}`. Errors start with `error:`. `--list` shows every bank and its size.
+
+## Banks
+
+| Bank | Content |
+|---|---|
+| `palettes/dark`, `palettes/light` | coherent sets: background, text, accents |
+| `colors` | single named colors, `Name #hex` |
+| `colors/family/<name>` | beige, black, blue, brown, cyan, gray, green, orange, pink, purple, red, white, yellow |
+| `colors/tone/<name>` | dark, muted, pale, vivid |
+| `fonts/<category>` | Google Fonts: display, handwriting, monospace, sans-serif, serif |
+| `words` | any English word |
+| `words/nouns/<category>` | animal, artifact-like `man-made`, `natural-object`, location, person, plant, food, substance, phenomenon, feeling, event... |
+| `words/verbs/<category>` | motion, creation, change, perception, contact, social... |
+| `words/adjectives` | descriptive and relational adjectives |
+
+## Your own lists
+
+Most structural decisions have no bank: layout, navigation, interaction, animation style, game mechanic, point of view, narrative device. Write a list and draw from it. This matters most, because structure is what makes results look alike.
+
+- At least 8 options, **different in kind**, not eight shades of one idea.
+- Include options you would never propose first. A list of your favourites only randomizes your habits.
+- Write the list before drawing, and do not edit it after seeing the result.
+- Inline items cannot contain commas.
+
+## Rules
+
+- **The draw decides.** Do not draw again because you dislike a result or find it hard. That puts your habits back in charge.
+- Redraw only the item concerned if it breaks a fixed requirement or cannot technically work, and say why.
+- Do not draw spares and keep the best one.
+- Never invent a draw: if the script fails, report it.
+
+## Making the results work
+
+A random choice is a starting constraint, not a finished design.
+
+- **Words** must shape the result, not decorate it. In a game, a drawn noun or verb should change what the player does. If removing the word changes nothing, it has not been used. An obscure word is fine: find out what it means.
+- **Colors**: give each one a role (background, text, accent). Check contrast (at least 4.5:1 for body text), including in drawn palettes, and adjust lightness while keeping the hue.
+- **Fonts**: use display and handwriting fonts for headings only; take body text from `serif` or `sans-serif`. Check the weights the font actually offers.
+- **Clashes** between draws are the point. Find the idea that holds them together instead of quietly softening one.
+
+## Examples
+
+Portfolio, style left free:
+
+```bash
+python3 scripts/pick.py palettes fonts/display fonts/serif words/nouns/location "one long scroll,horizontal track,map to explore,index of cards,terminal,newspaper grid,single screen with drawers,timeline" "paper,glass,concrete,neon,cloth,ink,plastic,wood"
+```
+
+Game on a free theme:
+
+```bash
+python3 scripts/pick.py words/nouns/man-made words/verbs/motion words/adjectives/descriptive "top-down,side view,first person,cross-section,isometric,text only,seen from the enemy,one fixed screen" "one button,no text,no enemies,time runs backwards,the level shrinks,you cannot stop moving,score goes down,two things controlled at once"
+```
+
+In the reply, list each draw and say in a few words how it shaped the result.
