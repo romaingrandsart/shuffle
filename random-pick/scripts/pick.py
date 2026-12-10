@@ -5,6 +5,7 @@ Why this exists: a language model cannot pick at random (it always drifts to
 the same favourites), so the draw is done here, outside the model.
 
     pick.py colors:3 fonts               3 items from banks/colors.txt, 1 from banks/fonts.txt
+    pick.py words:3                      3 words from every bank of the banks/words folder
     pick.py ./my_list.txt:2              2 items from any text file
     pick.py "red,green,blue":2           2 items from an inline comma-separated list
     pick.py --list                       show the available banks
@@ -13,7 +14,8 @@ Each source is SOURCE[:N]: N items are drawn from it (default 1), all distinct.
 SOURCE is one of:
   - an inline list, if it contains a comma: "red,green,blue"
   - a bank, if it is a valid bank name such as "colors" or "colors/warm"
-    (read from banks/<name>.txt)
+    (read from banks/<name>.txt). A folder of banks is a bank too: "words" or
+    "words/nouns" draws from all the banks inside it, each item counted once
   - otherwise a path to a text file (write "./list.txt" for the current folder)
 
 A trailing ":digits" is always read as the count, so write the count explicitly
@@ -65,18 +67,30 @@ def load_source(name):
     if not BANK_NAME.match(name):
         return read_items(Path(name).expanduser())
     path = BANKS_DIR / f"{name}.txt"
-    if not path.is_file():
-        raise PickError(f"unknown bank '{name}' (run with --list to see the banks)")
-    return read_items(path)
+    if path.is_file():
+        return read_items(path)
+    folder = BANKS_DIR / name
+    if folder.is_dir():
+        return read_folder(folder)
+    raise PickError(f"unknown bank '{name}' (run with --list to see the banks)")
+
+
+def read_folder(folder):
+    """The unique items of every bank in a folder and its subfolders."""
+    items = (item for path in sorted(folder.rglob("*.txt")) for item in read_items(path))
+    return list(dict.fromkeys(items))
 
 
 def list_banks():
-    """Map each bank name to its number of items."""
+    """Map each bank name, folders included, to its number of items."""
     banks = {}
-    for path in sorted(BANKS_DIR.rglob("*.txt")):
+    for path in BANKS_DIR.rglob("*"):
         name = path.relative_to(BANKS_DIR).with_suffix("").as_posix()
-        banks[name] = len(read_items(path))
-    return banks
+        if path.is_dir():
+            banks[name] = len(read_folder(path))
+        elif path.suffix == ".txt":
+            banks[name] = len(read_items(path))
+    return dict(sorted(banks.items()))
 
 
 # --- Drawing ----------------------------------------------------------------
