@@ -19,3 +19,14 @@ Where each bank comes from and under which license. License texts are in `licens
 - **Changes:** one bank per category; kept Latin-alphabet families; removed utility fonts
   (barcodes, placeholders, symbols, guides) and a few overused ones (Inter, Lato, Montserrat,
   Open Sans, Playfair Display, Poppins, Roboto, Space Grotesk).
+
+## `banks/words/**/*.txt`
+
+- **Words and categories:** [WordNet 3.0](https://wordnet.princeton.edu/), Princeton University
+  ([license](licenses/WordNet.txt)).
+- **Commonness filter:** [SCOWL 2020.12.07](https://wordlist.aspell.net/) by Kevin Atkinson, level 50
+  and below, American spelling ([license](licenses/SCOWL.txt)).
+- **Offensive-word filter:** [LDNOOBW list](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words)
+  (commit `5faf2ba`, CC BY 4.0), used only to remove words, with our own additions and exceptions.
+- **Changes:** single lowercase words of 3 letters or more; offensive and sensitive words removed;
+  each word filed in one category per part of speech, with manual corrections for nouns.
