@@ -1,6 +1,7 @@
 # Bank sources
 
 The code of this skill is under the MIT license (`LICENSE`). The banks keep the license of their source.
+
 Where each bank comes from and under which license. License texts are in `licenses/`.
 
 ## `banks/colors/**/*.txt`
