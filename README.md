@@ -111,7 +111,7 @@ Known limits:
 ## Development
 
 ```text
-shuffle/          the skill: SKILL.md, scripts/, banks/, licenses/, SOURCES.md
+shuffle/          the skill: SKILL.md, scripts/, references/, banks/, licenses/, SOURCES.md
 tools/            scripts that build the banks, and their hand-made corrections
 ```
 
