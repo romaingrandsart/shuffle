@@ -655,6 +655,7 @@ diagramming
 dialysis
 dieting
 difficulty
+dig
 digging
 digression
 dilation

@@ -191,12 +191,14 @@ deconstruction
 defensive
 deftness
 deism
+demarcation
 democracy
 demographic
 demography
 denseness
 dentistry
 depicting
+derivation
 derivative
 dermatology
 descriptor
@@ -812,6 +814,7 @@ sophistication
 sophistry
 sorcery
 sort
+source
 specimen
 specter
 spiritualism
@@ -874,6 +877,7 @@ tradition
 transcendentalism
 transference
 transubstantiation
+trend
 tribalism
 trig
 trigonometry

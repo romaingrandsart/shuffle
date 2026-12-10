@@ -406,6 +406,7 @@ dance
 dare
 daring
 database
+dateline
 dative
 debate
 debenture
@@ -792,6 +793,7 @@ isolationism
 isometric
 italic
 item
+itinerary
 jabber
 jabbering
 jape
@@ -1636,6 +1638,7 @@ warning
 warrant
 warranty
 watchword
+watermark
 waving
 website
 weekly

@@ -4,21 +4,26 @@ Agbalumo
 Agu Display
 Akronim
 Aladin
+Alegreya SC
+Alegreya Sans SC
 Alfa Slab One
 Alien Block
 Alkatra
 Allan
 Almendra Display
+Almendra SC
 Alumni Sans Collegiate One
 Alumni Sans Collegiate One SC
 Alumni Sans Inline One
 Alumni Sans Pinstripe
+Alumni Sans SC
 Amarante
 Anton
 Anton SC
 Antonio
 Anybody
 Arima
+Arsenal SC
 Asset
 Astloch
 Atomic Age
@@ -35,6 +40,7 @@ Balsamiq Sans
 Bangers
 Barriecito
 Barrio
+Baskervville SC
 Baumans
 Bebas Neue
 Belanosima
@@ -72,7 +78,9 @@ Bitcount Prop Single Ink
 Bitcount Single
 Bitcount Single Ink
 Black Ops One
+Bodoni Moda SC
 Boldonse
+Bona Nova SC
 Boogaloo
 Bowlby One
 Bowlby One SC
@@ -94,6 +102,7 @@ Cabin Sketch
 Caesar Dressing
 Calistoga
 Caprasimo
+Carrois Gothic SC
 Carter One
 Castoro Titling
 Ceviche One
@@ -117,10 +126,13 @@ Concert One
 Contrail One
 Coral Pixels
 Corben
+Cormorant SC
+Cormorant Unicase
 Creepster
 Creepster Caps
 Croissant One
 Crushed
+DM Serif Display
 Diplomata
 Diplomata SC
 DynaPuff
@@ -130,6 +142,7 @@ Elsie
 Elsie Swash Caps
 Emblema One
 Emilys Candy
+Encode Sans SC
 Erica One
 Ewert
 Exile
@@ -144,6 +157,7 @@ Flavors
 Foldit
 Fontdiner Swanky
 Forum
+Fragment Mono SC
 Freckle Face
 Fredericka the Great
 Freeman
@@ -159,6 +173,7 @@ Geostar
 Geostar Fill
 Germania One
 Gideon Roman
+Gilda Display
 Girassol
 Glass Antiqua
 Gloock
@@ -176,7 +191,13 @@ Hanalei Fill
 Handjet
 Happy Monkey
 Henny Penny
+Holtwood One SC
 Honk
+IM Fell DW Pica SC
+IM Fell Double Pica SC
+IM Fell English SC
+IM Fell French Canon SC
+IM Fell Great Primer SC
 Iceberg
 Iceland
 Irish Grover
@@ -211,6 +232,7 @@ Lancelot
 Lemon
 Libertinus Keyboard
 Libertinus Serif Display
+Libre Caslon Display
 Life Savers
 Lilita One
 Lily Script One
@@ -227,7 +249,9 @@ Luxurious Roman
 Macondo
 Macondo Swash Caps
 Manufacturing Consent
+Marcellus SC
 Margarine
+Mate SC
 McLaren
 MedievalSharp
 Medula One
@@ -241,6 +265,7 @@ Miltonian
 Miltonian Tattoo
 Miniver
 Modern Antiqua
+Momo Trust Display
 Monoton
 Moo Lah Lah
 Mountains of Christmas
@@ -284,6 +309,7 @@ Pixelify Sans
 Plaster
 Playball
 Playfair
+Playfair Display SC
 Poetsen One
 Poiret One
 Poller One
@@ -300,6 +326,7 @@ Racing Sans One
 Raleway Dots
 Rammetto One
 Ranchers
+Red Hat Display
 Red Rose
 Redaction 100
 Redaction 35
@@ -345,16 +372,20 @@ Saira Stencil
 Saira Stencil One
 Salsa
 Sancreek
+Sankofa Display
 Sansita One
 Sansita Swashed
 Sarina
 Seaweed Script
+Sedan SC
 Sekuya
 Sevillana
 Shantell Sans
 Shojumaru
 Sigmar
 Sigmar One
+Signika Negative SC
+Signika SC
 Silkscreen
 Simonetta
 Sirin Stencil
@@ -367,6 +398,7 @@ Snowburst One
 Sofadi One
 Sonsie One
 Special Elite
+Spectral SC
 Spicy Rice
 Spirax
 Squada One
@@ -397,15 +429,19 @@ UnifrakturMaguntia
 Unkempt
 Unlock
 Vampiro One
+Vast Shadow
 Viaoda Libre
 Vina Sans
+Vollkorn SC
 Wallpoet
 Warnes
+Wix Madefor Display
 Yarndings 12
 Yarndings 12 Charted
 Yarndings 20
 Yarndings 20 Charted
 Yeseva One
+Ysabeau SC
 Zen Dots
 Zen Loop
 Zen Tokyo Zoo

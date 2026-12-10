@@ -1,9 +1,7 @@
 abode
 aerospace
-airhead
 airspace
 anchorage
-anomaly
 antipodes
 apex
 aphelion
@@ -11,7 +9,6 @@ archbishopric
 archdiocese
 area
 ashram
-backside
 backwoods
 bailiwick
 balk
@@ -22,7 +19,6 @@ battleground
 beachhead
 beat
 bedside
-beeline
 biosphere
 birthplace
 bishopric
@@ -34,7 +30,6 @@ borough
 bottom
 boundary
 bounds
-bowels
 bridgehead
 burg
 caliphate
@@ -55,21 +50,14 @@ commonwealth
 commune
 confluence
 conurbation
-corncob
 corner
 countryside
 county
 crawlspace
 crest
-dateline
-declination
-demarcation
 demesne
-derivation
 desert
-desktop
 destination
-dig
 diocese
 direction
 district
@@ -89,8 +77,6 @@ end
 environs
 epicenter
 equator
-equinoctial
-exaltation
 exterior
 fairground
 fairway
@@ -100,7 +86,6 @@ field
 firebreak
 fireside
 firmament
-flies
 forefront
 front
 frontier
@@ -122,7 +107,6 @@ hell
 hellhole
 hemisphere
 hemline
-here
 hideaway
 hideout
 hilltop
@@ -136,8 +120,6 @@ inferno
 inside
 interior
 ionosphere
-isobar
-itinerary
 jungle
 junkyard
 lair
@@ -152,12 +134,10 @@ locale
 locality
 locus
 longitude
-mandatory
 meadow
 mecca
 megalopolis
 meridian
-mete
 metropolis
 midair
 middle
@@ -196,7 +176,6 @@ perihelion
 piazza
 place
 playground
-polls
 port
 position
 prairie
@@ -214,7 +193,6 @@ region
 reservation
 residence
 resort
-roads
 rooftop
 rookery
 rough
@@ -229,7 +207,6 @@ schoolyard
 scour
 seaport
 seat
-see
 setting
 shantytown
 sheikdom
@@ -241,8 +218,6 @@ silhouette
 site
 skyline
 slum
-somewhere
-source
 spot
 state
 stopover
@@ -252,11 +227,8 @@ substratum
 suburb
 sultanate
 surround
-tee
 terrain
 territory
-there
-thick
 timberline
 tip
 tiptop
@@ -264,15 +236,11 @@ top
 town
 township
 tract
-trend
 tropic
 tropics
 underbelly
 underside
-unknown
-upside
 uptown
-vacuity
 vantage
 veld
 venue
@@ -280,7 +248,6 @@ vicinity
 wasteland
 waterfront
 waterline
-watermark
 watershed
 welkin
 wellspring

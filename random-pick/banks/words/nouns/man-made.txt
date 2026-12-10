@@ -918,6 +918,7 @@ derby
 derrick
 derringer
 desk
+desktop
 destroyer
 detector
 detonator
@@ -3155,6 +3156,7 @@ tearoom
 teaser
 teaspoon
 technical
+tee
 teeter
 telegraph
 telemeter

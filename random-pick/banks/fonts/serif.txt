@@ -1,12 +1,10 @@
 Adamina
 Alegreya
-Alegreya SC
 Aleo
 Alice
 Alike
 Alike Angular
 Almendra
-Almendra SC
 Amethysta
 Ancizar Serif
 Andada Pro
@@ -22,7 +20,6 @@ Average
 Bacasime Antique
 Balthazar
 Baskervville
-Baskervville SC
 Belgrano
 Bellefair
 Bentham
@@ -32,9 +29,7 @@ BioRhyme
 BioRhyme Expanded
 Bitter
 Bodoni Moda
-Bodoni Moda SC
 Bona Nova
-Bona Nova SC
 Brawler
 Bree Serif
 Brygada 1918
@@ -52,15 +47,12 @@ Copse
 Cormorant
 Cormorant Garamond
 Cormorant Infant
-Cormorant SC
-Cormorant Unicase
 Cormorant Upright
 Coustard
 Crete Round
 Crimson Pro
 Crimson Text
 Cutive
-DM Serif Display
 DM Serif Text
 Danfo
 Della Respira
@@ -82,7 +74,6 @@ Geist Serif
 Gelasio
 Gentium Book Plus
 Gentium Plus
-Gilda Display
 Glegoo
 Gloock
 Goudy Bookletter 1911
@@ -93,18 +84,12 @@ Habibi
 Headland One
 Hedvig Letters Serif
 Hepta Slab
-Holtwood One SC
 IBM Plex Serif
 IM Fell DW Pica
-IM Fell DW Pica SC
 IM Fell Double Pica
-IM Fell Double Pica SC
 IM Fell English
-IM Fell English SC
 IM Fell French Canon
-IM Fell French Canon SC
 IM Fell Great Primer
-IM Fell Great Primer SC
 Ibarra Real Nova
 Imbue
 Inika
@@ -126,7 +111,6 @@ Libertinus Serif
 Libre Baskerville
 Libre Bodoni
 Libre Caslon Condensed
-Libre Caslon Display
 Libre Caslon Text
 Linden Hill
 Literata
@@ -136,10 +120,8 @@ Lustria
 Maiden Orange
 Manuale
 Marcellus
-Marcellus SC
 Marko One
 Mate
-Mate SC
 Merriweather
 Montaga
 Montagu Slab
@@ -148,7 +130,6 @@ Neuton
 Newsreader
 Noticia Text
 Noto Serif
-Noto Serif Display
 Noto Serif Hentaigana
 Noto Serif Ottoman Siyaq
 OFL Sorts Mill Goudy TT
@@ -162,7 +143,6 @@ Petrona
 Piazzolla
 Platypi
 Playfair
-Playfair Display SC
 Podkova
 Poltawski Nowy
 Poly
@@ -185,7 +165,6 @@ STIX Two Text
 Sanchez
 Scope One
 Sedan
-Sedan SC
 Sitara
 Slabo 13px
 Slabo 27px
@@ -193,7 +172,6 @@ Solway
 Sorts Mill Goudy
 Source Serif 4
 Spectral
-Spectral SC
 Stint Ultra Condensed
 Stint Ultra Expanded
 Stoke
@@ -205,11 +183,9 @@ Trocchi
 Trykker
 Ultra
 Unna
-Vast Shadow
 Vidaloka
 Volkhov
 Vollkorn
-Vollkorn SC
 Wellfleet
 Wittgenstein
 Young Serif

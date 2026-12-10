@@ -15,15 +15,11 @@ Alatsi
 Albert Sans
 Aldrich
 Alegreya Sans
-Alegreya Sans SC
 Allerta
 Allerta Stencil
 Alumni Sans
 Alumni Sans Collegiate One
-Alumni Sans Collegiate One SC
-Alumni Sans Inline One
 Alumni Sans Pinstripe
-Alumni Sans SC
 Amaranth
 Amarna
 Anaheim
@@ -39,7 +35,6 @@ Archivo Narrow
 Arimo
 Armata
 Arsenal
-Arsenal SC
 Asap
 Asap Condensed
 Asap Sharp
@@ -77,7 +72,6 @@ Capriola
 Carlito
 Carme
 Carrois Gothic
-Carrois Gothic SC
 Cascadia Code
 Cascadia Mono
 Changa
@@ -108,7 +102,6 @@ Elms Sans
 Encode Sans
 Encode Sans Condensed
 Encode Sans Expanded
-Encode Sans SC
 Encode Sans Semi Condensed
 Encode Sans Semi Expanded
 Englebert
@@ -129,7 +122,6 @@ Fira Sans Condensed
 Fira Sans Extra Condensed
 Fjalla One
 Fragment Mono
-Fragment Mono SC
 Francois One
 Fredoka
 Fresca
@@ -220,7 +212,6 @@ Moderustic
 Mohave
 Molengo
 Momo Signature
-Momo Trust Display
 Momo Trust Sans
 Mona Sans
 Monda
@@ -241,7 +232,6 @@ Nobile
 Notable
 Noto Music
 Noto Sans
-Noto Sans Display
 Noto Sans Mayan Numerals
 Noto Sans Mono
 Noto Znamenny Musical Notation
@@ -284,7 +274,6 @@ Raleway
 Rambla
 Rationale
 Recursive
-Red Hat Display
 Red Hat Mono
 Red Hat Text
 Reddit Sans
@@ -308,7 +297,6 @@ Saira
 Saira Condensed
 Saira Extra Condensed
 Saira Semi Condensed
-Sankofa Display
 Sansation
 Sansita
 Savate
@@ -323,8 +311,6 @@ Share
 Share Tech
 Signika
 Signika Negative
-Signika Negative SC
-Signika SC
 Sintony
 Six Caps
 Smooch Sans
@@ -387,7 +373,6 @@ Wendy One
 Winky Rough
 Winky Sans
 Wire One
-Wix Madefor Display
 Wix Madefor Text
 Work Sans
 Xmind
@@ -396,7 +381,6 @@ Yanone Kaffeesatz
 Ysabeau
 Ysabeau Infant
 Ysabeau Office
-Ysabeau SC
 Zalando Sans
 Zalando Sans Expanded
 Zalando Sans SemiExpanded

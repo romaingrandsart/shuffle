@@ -9,7 +9,9 @@ bank per Google Fonts category, one family name per line:
 
     random-pick/banks/fonts/{display,handwriting,monospace,sans-serif,serif}.txt
 
-A family with two categories appears in both banks.
+A family with two categories appears in both banks. Serif and sans-serif banks
+are meant for body text: titling variants (small caps, "Display"...) go to the
+display bank instead.
 To update the banks: change COMMIT, run again, then update random-pick/SOURCES.md.
 This script is a development tool; it is not part of the published skill.
 """
@@ -31,6 +33,9 @@ CATEGORIES = {
 }
 # Fonts that are not for writing text: barcodes, placeholders, symbols, guides.
 UTILITY = re.compile(r"^(Libre Barcode|Redacted|Flow |jsMath|Linefont|Wavefont)|\b(Symbols|Math|Guides)\b")
+# Names of titling variants, unfit for body text even when serif or sans-serif.
+TITLING = re.compile(r"\b(SC|Unicase|Display|Inline|Shadow)\b")
+BODY_CATEGORIES = {"SERIF", "SANS_SERIF"}
 # The usual defaults of AI-generated designs: the very thing this skill avoids.
 OVERUSED = {
     "Inter", "Lato", "Montserrat", "Open Sans", "Playfair Display",
@@ -66,6 +71,8 @@ def build_banks(metadata_files):
         if not latin or other_script or UTILITY.search(name) or name in OVERUSED:
             continue
         for category in fields(text, "category"):
+            if category in BODY_CATEGORIES and TITLING.search(name):
+                category = "DISPLAY"
             banks[CATEGORIES[category]].add(name)  # KeyError = new category to handle
     return banks
 

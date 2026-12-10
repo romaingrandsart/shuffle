@@ -32,6 +32,7 @@ anesthesia
 aneurysm
 angina
 annoyance
+anomaly
 anonymity
 anorexia
 anthrax
@@ -272,6 +273,7 @@ equivalence
 esteem
 estrangement
 event
+exaltation
 exclusion
 exemption
 exhaustion
@@ -816,6 +818,7 @@ upset
 urbanization
 urgency
 vacancy
+vacuity
 vacuum
 vagrancy
 vapors

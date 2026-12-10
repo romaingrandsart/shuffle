@@ -19,7 +19,8 @@ Where each bank comes from and under which license. License texts are in `licens
   keeps its own license (OFL, Apache 2.0 or UFL), listed in the source repository.
 - **Changes:** one bank per category; kept Latin-alphabet families; removed utility fonts
   (barcodes, placeholders, symbols, guides) and a few overused ones (Inter, Lato, Montserrat,
-  Open Sans, Playfair Display, Poppins, Roboto, Space Grotesk).
+  Open Sans, Playfair Display, Poppins, Roboto, Space Grotesk). Titling variants of serif and
+  sans-serif fonts (SC, Unicase, Display, Inline, Shadow) are filed under display.
 
 ## `banks/words/**/*.txt`
 

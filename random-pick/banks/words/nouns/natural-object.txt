@@ -62,6 +62,7 @@ cumulus
 dale
 dander
 dandruff
+declination
 declivity
 deep
 defile
