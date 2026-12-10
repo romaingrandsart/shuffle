@@ -31,7 +31,7 @@ The level applies to the whole task. When the user asks for changes, keep the ea
 1. **Separate fixed from open.** Fixed: what the user asked for, the project's existing design system, accessibility, facts. Never draw those. Open: every choice you would otherwise make by habit (theme, structure, palette, fonts, tone, mechanics...). Write the open list down.
 2. **Choose a source for each open decision**: a bank, or a list you write yourself. Run `--list` once first: the user may have added banks of their own (`user_banks`, with their descriptions). Use them where they fit.
 3. **Draw everything the level covers**, in one call when possible, asking for exactly the number you will use.
-4. **Apply the results** and tell the user what was drawn.
+4. **Apply the results**, then end your reply with the shuffle report (below).
 
 ## Drawing
 
@@ -106,6 +106,24 @@ A random choice is a starting constraint, not a finished design.
 - **Fonts**: use display and handwriting fonts for headings only; take body text from `serif` or `sans-serif`. Check the weights the font actually offers.
 - **Clashes** between draws are the point. Find the idea that holds them together instead of quietly softening one.
 
+## Report
+
+Always end the reply with this block, after the work is done. Write it in the user's language.
+
+```text
+SHUFFLE · riffle
+Theme       lighthouse              → the portfolio is a coastline, one beam per project
+Palette     Nord (dark)             → bg #2e3440, text #e5e9f0, accent #88c0d0
+Title font  Fraunces                → headings only
+Layout      map to explore          → projects are places on a pannable map
+Tone        clinical                → short factual captions
+Changed     text color lightened to reach 4.5:1 contrast
+```
+
+- One line per draw, **every draw included**: decision, what came out, then `→` what it became in the result.
+- The outcome says what you actually built. If a draw ended up with no visible effect, write `→ not used` and why.
+- Add a `Changed` line for any adjustment or redraw, with the reason. Leave it out if there is none.
+
 ## Examples
 
 Portfolio, style left free:
@@ -119,5 +137,3 @@ Game on a free theme:
 ```bash
 python3 scripts/pick.py words/nouns/man-made words/verbs/motion words/adjectives/descriptive "top-down,side view,first person,cross-section,isometric,text only,seen from the enemy,one fixed screen" "one button,no text,no enemies,time runs backwards,the level shrinks,you cannot stop moving,score goes down,two things controlled at once"
 ```
-
-In the reply, list each draw and say in a few words how it shaped the result.
