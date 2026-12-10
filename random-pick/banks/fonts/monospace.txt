@@ -1,0 +1,51 @@
+Anonymous Pro
+Azeret Mono
+B612 Mono
+Chivo Mono
+Courier Prime
+Cousine
+Cutive Mono
+DM Mono
+Datatype
+Digital Numbers
+Fira Code
+Fira Mono
+Fragment Mono
+Fragment Mono SC
+Geist Mono
+Google Sans Code
+IBM Plex Mono
+Inconsolata
+Intel One Mono
+Iosevka Charon
+Iosevka Charon Mono
+JetBrains Mono
+Kode Mono
+Lekton
+Libertinus Mono
+Lilex
+Major Mono Display
+Martian Mono
+Monofett
+Nova Mono
+Overpass Mono
+Oxygen Mono
+PT Mono
+Red Hat Mono
+Reddit Mono
+Roboto Mono
+Share Tech Mono
+Sixtyfour
+Sixtyfour Convergence
+Sometype Mono
+Sono
+Source Code Pro
+Space Mono
+Spline Sans Mono
+Syne Mono
+Ubuntu Mono
+Ubuntu Sans Mono
+VT323
+Victor Mono
+Workbench
+Xanh Mono
