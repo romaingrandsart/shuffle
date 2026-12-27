@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="shuffle logo: three playing cards fanned out" width="280">
+</p>
+
 # shuffle
 
 **An agent skill that makes AI work less predictable, by drawing creative decisions with real randomness.**
