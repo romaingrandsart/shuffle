@@ -21,8 +21,6 @@ How much to draw: take it from the skill's argument or the user's words, otherwi
 
 - **Other kinds of work** (story, naming, slides...): same logic, identity, then structure, then details.
 - **At `52-pickup`**, draw every creative decision you can name, not only those in the table. Draw in several calls when a choice depends on an earlier one (the animation depends on the layout), then find the one idea that ties everything together.
-- **Never draw technical choices**: code, accessibility, correctness and the user's requirements are not random.
-- **When the user asks for changes**, keep the earlier draws and draw only for what is new.
 
 ## Workflow
 
@@ -96,7 +94,7 @@ Most structural decisions (layout, navigation, animation, point of view...) have
 
 A random choice is a starting constraint, not a finished design.
 
-- **Words** must shape the result, not decorate it. In a game, a drawn noun or verb should change what the player does. If removing the word changes nothing, it has not been used. An obscure word is fine: find out what it means.
+- **Words** must shape the result, not decorate it. In a game, a drawn noun or verb should change what the player does. If removing the word changes nothing, it has not been used.
 - **Colors**: give each one a role (background, text, accent). Check contrast (at least 4.5:1 for body text), including in drawn palettes, and adjust lightness while keeping the hue.
 - **Fonts**: use display and handwriting fonts for headings only; take body text from `serif` or `sans-serif`. Check the weights the font actually offers.
 - **Clashes** between draws are the point. Find the idea that holds them together instead of quietly softening one.
@@ -106,7 +104,7 @@ A random choice is a starting constraint, not a finished design.
 Always end the reply with this block, after the work is done, in the user's language:
 
 ```text
-SHUFFLE · riffle
+SHUFFLE - riffle
 Theme       lighthouse, patient     → the portfolio is a coastline, one slow beam per project
 Palette     Nord (dark)             → bg #2e3440, text #e5e9f0, accent #88c0d0
 Title font  Fraunces                → headings only
