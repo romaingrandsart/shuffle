@@ -19,8 +19,8 @@ to work with Claude Code, Antigravity, Codex, and other agents that support it.
 With the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add <user>/<repo>        # current project
-npx skills add <user>/<repo> -g     # all your projects
+npx skills add romaingrandsart/shuffle        # current project
+npx skills add romaingrandsart/shuffle -g     # all your projects
 ```
 
 Or copy the `shuffle/` folder into your agent's skills folder.
@@ -94,7 +94,7 @@ python3 shuffle/scripts/pick.py --list
 ## Issues
 
 The banks are built automatically from public data and only partly reviewed by hand, so they have
-flaws. **Please [open an issue](https://github.com/<user>/<repo>/issues) if you find:**
+flaws. **Please [open an issue](https://github.com/romaingrandsart/shuffle/issues) if you find:**
 
 - an offensive or inappropriate item that got through the filters;
 - an obscure or unusable word;
