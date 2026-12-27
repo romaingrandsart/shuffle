@@ -30,7 +30,7 @@ You need Python 3.8 or later. No package to install.
 
 ## Use
 
-Ask for something original, unpredictable or "not generic", or call the skill by name. In Claude Code:
+Ask for something original, unpredictable or "not generic", or call the skill by name. For example:
 
 ```text
 /shuffle make my portfolio
@@ -45,14 +45,12 @@ Ask for something original, unpredictable or "not generic", or call the skill by
 | `riffle` (default) | + the structure: layout, navigation, visual style, signature element |
 | `52-pickup` | + the details: every creative decision the agent can name |
 
-Technical choices (code, accessibility, your requirements) are never drawn.
-
 ### The report
 
 The agent ends its reply with every draw and what it became, for example:
 
 ```text
-SHUFFLE · riffle
+SHUFFLE - riffle
 Theme       lighthouse        → the portfolio is a coastline, one beam per project
 Palette     Nord (dark)       → bg #2e3440, text #e5e9f0, accent #88c0d0
 Title font  Fraunces          → headings only
@@ -94,7 +92,7 @@ python3 shuffle/scripts/pick.py colors:3 fonts/serif "dark,light"
 python3 shuffle/scripts/pick.py --list
 ```
 
-## Report a problem
+## Issues
 
 The banks are built automatically from public data and only partly reviewed by hand, so they have
 flaws. **Please [open an issue](https://github.com/<user>/<repo>/issues) if you find:**
@@ -108,12 +106,8 @@ flaws. **Please [open an issue](https://github.com/<user>/<repo>/issues) if you 
 
 Include the bank name and the item, or what you asked the agent and what it did.
 
-Known limits:
-
-- Draws are independent: two projects can get the same item.
-- A random result is not a good design by itself; the quality still depends on the agent.
-- Some palettes have low text contrast. The agent is told to check and adjust it.
-- Word categories come from WordNet, where many words have several meanings.
+Issues are not only for bugs: feel free to open one for anything else, such as a question, an
+idea or a bank you would like to see.
 
 ## Development
 
