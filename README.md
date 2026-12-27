@@ -12,7 +12,7 @@ Asking it to "be creative" or to "pick at random" does not help much: its random
 banks (or from lists found online or written for your case), and the agent then has to make the result work.
 
 It follows the [Agent Skills](https://agentskills.io) format (a `SKILL.md` folder), so it is meant
-to work with Claude Code, Codex, Antigravity and other agents that support it.
+to work with Claude Code, Antigravity, Codex, and other agents that support it.
 
 ## Install
 
@@ -23,8 +23,7 @@ npx skills add <user>/<repo>        # current project
 npx skills add <user>/<repo> -g     # all your projects
 ```
 
-Or copy the `shuffle/` folder into your agent's skills folder, for example `~/.claude/skills/`
-for Claude Code or `.agents/skills/` inside a project for several other agents.
+Or copy the `shuffle/` folder into your agent's skills folder.
 
 You need Python 3.8 or later. No package to install.
 
