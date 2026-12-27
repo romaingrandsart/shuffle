@@ -109,24 +109,6 @@ Include the bank name and the item, or what you asked the agent and what it did.
 Issues are not only for bugs: feel free to open one for anything else, such as a question, an
 idea or a bank you would like to see.
 
-## Development
-
-```text
-shuffle/          the skill: SKILL.md, scripts/, references/, banks/, licenses/, SOURCES.md
-tools/            scripts that build the banks, and their hand-made corrections
-```
-
-The banks are generated: do not edit them by hand, change the build script or the correction files
-and run it again (network access needed, and `git` for fonts and palettes).
-
-```bash
-python3 tools/build_colors.py
-python3 tools/build_fonts.py
-python3 tools/build_palettes.py
-python3 tools/build_words.py     # corrections: tools/words_{overrides,blocklist,allowlist}.txt
-python3 tools/build_design.py    # corrections: tools/design_exclude.txt
-```
-
 ## Credits and license
 
 The data in the banks comes from other projects, each under its own license: see
