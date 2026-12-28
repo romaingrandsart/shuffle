@@ -86,7 +86,7 @@ Most structural decisions (layout, navigation, animation, point of view...) have
 ## Rules
 
 - **The draw decides.** Do not draw again because you dislike a result or find it hard. That puts your habits back in charge.
-- Redraw only the item concerned if it breaks a fixed requirement or cannot technically work, and say why.
+- Redraw only the item concerned if it breaks a fixed requirement or cannot technically work, and say why. Not recognizing an item is not a reason: an unfamiliar font, word or style still exists, so use it as drawn.
 - Do not draw spares and keep the best one.
 - Never invent a draw: if the script fails, report it.
 
@@ -96,7 +96,7 @@ A random choice is a starting constraint, not a finished design.
 
 - **Words** must shape the result, not decorate it. In a game, a drawn noun or verb should change what the player does. If removing the word changes nothing, it has not been used.
 - **Colors**: give each one a role (background, text, accent). Check contrast (at least 4.5:1 for body text), including in drawn palettes, and adjust lightness while keeping the hue.
-- **Fonts**: use display and handwriting fonts for headings only; take body text from `serif` or `sans-serif`. Check the weights the font actually offers.
+- **Fonts**: every font in the `fonts` banks is on Google Fonts under the name drawn: use it even if you do not know it. Use display and handwriting fonts for headings only; take body text from `serif` or `sans-serif`. Check the weights the font actually offers.
 - **Clashes** between draws are the point. Find the idea that holds them together instead of quietly softening one.
 
 ## Report
