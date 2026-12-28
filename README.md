@@ -64,11 +64,11 @@ We asked an agent for the first screen of "the portfolio page of John Doe, a com
 - **"Be original":** the same request plus "Make it original and unexpected." (still no skill).
 - **With shuffle:** `/shuffle` plus the same request, at the default `riffle` level.
 
+![Eight pages from each group: no skill, "be original", with shuffle](assets/readme/comparison.jpg)
+
 ![Fonts used, by number of pages](assets/readme/fonts.png)
 
 ![Color palettes of the 75 pages](assets/readme/palettes.png)
-
-![Eight pages from each group: no skill, "be original", with shuffle](assets/readme/comparison.jpg)
 
 ## Banks
 
