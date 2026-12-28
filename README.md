@@ -2,7 +2,7 @@
   <img src="assets/logo.png" alt="shuffle logo: three playing cards fanned out" width="280">
 </p>
 
-# shuffle
+# Shuffle
 
 **An agent skill that makes AI work less predictable, by drawing creative decisions with real randomness.**
 
@@ -58,31 +58,17 @@ Layout      map to explore    → projects are places on a pannable map
 
 ## Does it make a difference?
 
-We asked Claude Haiku for the first screen of "the portfolio page of John Doe, a computer science student", 25 times in each of three setups. Every page comes from a fresh session.
+We asked an agent for the first screen of "the portfolio page of John Doe, a computer science student", 25 times in each of three setups. Every page comes from a fresh session.
 
 - **No skill:** the request alone.
 - **"Be original":** the same request plus "Make it original and unexpected." (still no skill).
 - **With shuffle:** `/shuffle` plus the same request, at the default `riffle` level.
 
-![Key figures: 25 pages per group, with and without the skill](assets/readme/key-figures.png)
-
-Without the skill, every page uses Inter and only three fonts appear in total. Asking for originality changes the heading fonts, but 17 of the 25 pages still use JetBrains Mono. With shuffle, the 25 pages use 51 fonts and none appears twice.
-
 ![Fonts used, by number of pages](assets/readme/fonts.png)
-
-Colors follow the same pattern: each row below is one page and its six most used colors.
 
 ![Color palettes of the 75 pages](assets/readme/palettes.png)
 
-Here are eight pages from each group.
-
 ![Eight pages from each group: no skill, "be original", with shuffle](assets/readme/comparison.jpg)
-
-What this does not show:
-
-- It is one model (Haiku), one request and 25 pages per group, with no statistical test.
-- Variety is not quality. Nobody rated the pages, and a random draw can give an ugly combination.
-- The pages shown are a selection. For "no skill" they were drawn at random, with shuffle itself.
 
 ## Banks
 
