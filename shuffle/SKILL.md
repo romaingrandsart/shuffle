@@ -36,14 +36,14 @@ Run the script that sits next to this file (use `python` or `py` if `python3` do
 
 ```bash
 python3 <this skill's folder>/scripts/pick.py SOURCE[:N] [SOURCE[:N] ...]
-python3 <this skill's folder>/scripts/pick.py palettes/dark words/nouns:2 "a,b,c"
+python3 <this skill's folder>/scripts/pick.py palettes words/nouns:2 "a,b,c"
 ```
 
 `N` is the number of distinct items to draw (default 1): ask for exactly what you will use. The output is JSON, and errors start with `error:`. A source can be:
 
 | Source | Example |
 |---|---|
-| a bank | `palettes/dark` |
+| a bank | `art-movements` |
 | a folder of banks, drawn together | `words/nouns` |
 | a comma-separated list | `"a,b,c"` |
 | a text file, one item per line | `./ideas.txt` |
